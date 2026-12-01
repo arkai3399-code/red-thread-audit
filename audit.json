@@ -9407,7 +9407,7 @@
       "startedAt": "2026-12-01T00:36:29.133Z",
       "total": 25,
       "passed": 11,
-      "failed": 3,
+      "failed": 4,
       "failures": [
         {
           "name": "tests/browser-layout.cjs",
@@ -9432,11 +9432,19 @@
             "line": 1
           },
           "reason": "ブラウザ検証が失敗しました"
+        },
+        {
+          "name": "tests/browser-partner-profile.cjs",
+          "source": {
+            "file": "tests/browser-partner-profile.cjs",
+            "line": 1
+          },
+          "reason": "ブラウザ検証が失敗しました"
         }
       ],
-      "completed": 14
+      "completed": 15
     }
   },
-  "heartbeatAt": "2026-12-01T00:51:13.455Z",
+  "heartbeatAt": "2026-12-01T00:51:27.818Z",
   "publishError": null
 }
