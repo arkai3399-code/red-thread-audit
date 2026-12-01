@@ -9407,11 +9407,20 @@
       "startedAt": "2026-12-01T00:36:29.133Z",
       "total": 25,
       "passed": 9,
-      "failed": 0,
-      "failures": [],
-      "completed": 9
+      "failed": 1,
+      "failures": [
+        {
+          "name": "tests/browser-layout.cjs",
+          "source": {
+            "file": "tests/browser-layout.cjs",
+            "line": 1
+          },
+          "reason": "ブラウザ検証が失敗しました"
+        }
+      ],
+      "completed": 10
     }
   },
-  "heartbeatAt": "2026-12-01T00:44:55.754Z",
+  "heartbeatAt": "2026-12-01T00:45:25.286Z",
   "publishError": null
 }
