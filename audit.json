@@ -9415,8 +9415,8 @@
       "fingerprint": "6fa4ef5ec4dc9abece220f0e249de4ed613dbad6ff9967a49e5bdcca92ef65ce",
       "startedAt": "2026-12-03T08:40:51.520Z",
       "total": 25,
-      "passed": 8,
-      "failed": 5,
+      "passed": 9,
+      "failed": 6,
       "failures": [
         {
           "name": "tests/browser-help.cjs",
@@ -9457,11 +9457,19 @@
             "line": 1
           },
           "reason": "実行時間の上限を超えました"
+        },
+        {
+          "name": "tests/browser-partner-profile.cjs",
+          "source": {
+            "file": "tests/browser-partner-profile.cjs",
+            "line": 1
+          },
+          "reason": "ブラウザ検証が失敗しました"
         }
       ],
-      "completed": 13
+      "completed": 15
     }
   },
-  "heartbeatAt": "2026-12-03T08:56:21.630Z",
+  "heartbeatAt": "2026-12-03T08:57:07.665Z",
   "publishError": null
 }
