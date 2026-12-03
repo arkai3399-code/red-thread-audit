@@ -9408,12 +9408,12 @@
       "fingerprint": "c4a4982224d60dfe5bf24915c18642c983c4b451fbafdcccd49c4c4822cae439",
       "startedAt": "2026-12-03T08:19:39.666Z",
       "total": 25,
-      "passed": 1,
+      "passed": 2,
       "failed": 0,
       "failures": [],
-      "completed": 1
+      "completed": 2
     }
   },
-  "heartbeatAt": "2026-12-03T08:20:44.439Z",
+  "heartbeatAt": "2026-12-03T08:22:31.199Z",
   "publishError": null
 }
