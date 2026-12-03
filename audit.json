@@ -9416,11 +9416,20 @@
       "startedAt": "2026-12-03T12:57:09.309Z",
       "total": 25,
       "passed": 1,
-      "failed": 0,
-      "failures": [],
-      "completed": 1
+      "failed": 1,
+      "failures": [
+        {
+          "name": "tests/browser-chat-layout.cjs",
+          "source": {
+            "file": "tests/browser-chat-layout.cjs",
+            "line": 1
+          },
+          "reason": "ブラウザ検証が失敗しました"
+        }
+      ],
+      "completed": 2
     }
   },
-  "heartbeatAt": "2026-12-03T12:58:14.271Z",
+  "heartbeatAt": "2026-12-03T12:59:13.513Z",
   "publishError": null
 }
