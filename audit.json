@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "title": "赤い糸 / 全経路点検",
-  "fingerprint": "c4a4982224d60dfe5bf24915c18642c983c4b451fbafdcccd49c4c4822cae439",
+  "fingerprint": "6fa4ef5ec4dc9abece220f0e249de4ed613dbad6ff9967a49e5bdcca92ef65ce",
   "toolHash": "b163787541e1ee78d3ba95cf8b20378541aabc2e4426f77b3201b0f683625235",
-  "checkedAt": "2026-12-03T08:19:20.162Z",
-  "workerStatus": "testing",
+  "checkedAt": "2026-12-03T08:29:27.320Z",
+  "workerStatus": "queued",
   "syncMode": "local",
   "source": {
     "commit": "b87fa5af46657ba429cc79195026edc5aa9ed018",
@@ -21,6 +21,7 @@
       "dist/help-ui.js": false,
       "dist/identity-submission.js": false,
       "dist/index.html": false,
+      "dist/ito-theme.css": false,
       "dist/model.js": false,
       "dist/panda-personality/compatibility-source-manifest.js": false,
       "dist/panda-personality/source-manifest.js": false,
@@ -6838,6 +6839,11 @@
         },
         {
           "file": "dist/app.js",
+          "line": 520,
+          "owner": "discoverView"
+        },
+        {
+          "file": "dist/app.js",
           "line": 551,
           "owner": "detailView"
         },
@@ -9272,18 +9278,24 @@
     "baseline": false,
     "added": 0,
     "removed": 0,
-    "files": [],
+    "files": [
+      "dist/app.js",
+      "dist/index.html",
+      "dist/ito-theme.css",
+      "dist/welcome-ito.css"
+    ],
     "removedFiles": []
   },
   "fileHashes": {
-    "dist/app.js": "d7b0b3532cc9b4c53bafc890468a262b9ec159a3873eeb1da3e4be9812cb38fb",
+    "dist/app.js": "13712b9fb2abe9773e2b9082e4e6d4f0324a62327797538cd8a9679edeb841bc",
     "dist/compatibility.js": "b3b9264cac766f8a3fd87a676960b2ac9112263fefdbbb8c13c053d246a42b48",
     "dist/data.js": "84f3beffe00e497a5bb08028b22cfc91a6807b7aa2b0e512b2de26ff55b7f752",
     "dist/demo-public-profiles.js": "c96d141023e116fd27cbf31f3150aebe9d86e778e350f8b817510dc4f40a7ae8",
     "dist/domain.js": "efd46f69891219e82fc4177ceada50c278edcf7009c234934dd4cbea4d1af216",
     "dist/help-ui.js": "2bb57fb6dfcd518519362b630d893633f8bc135f8a995cfe407315c3dd7e0ad1",
     "dist/identity-submission.js": "f3d8f4130e4b084104d3c1874fc8e38f1a9cd2ecb0257d85bfaf116643467c83",
-    "dist/index.html": "47df5069fd0eddae01eccbbad39c670c5d18f8cb4dbea3f193496c2d356c20a4",
+    "dist/index.html": "b59078c2fd7be97caa09864e48e2a15e7e65f21726077f7356b132e7b9c8d953",
+    "dist/ito-theme.css": "785bc2670b7d2d6e20805bda9684ce4c3df162997ebacc05cf3e45809b8bb743",
     "dist/model.js": "b4c2b65440af6bdca7a894842f924cd66653864dd2d0b0c4e2485daad71d40f9",
     "dist/panda-personality/compatibility-source-manifest.js": "0077483da4b7befe17aaa4943cdff0398c3b5f9261586bc7b5b40692d2fff259",
     "dist/panda-personality/source-manifest.js": "ae9d57516731bf5c7dc529d90ab97ac6d6616f59f2002158991420063e003058",
@@ -9303,7 +9315,7 @@
     "dist/search.js": "bc51361f5ae9d153712227ee0cd5a5e86fe8ff7ddaa8205a357eaa14e3e9b6aa",
     "dist/styles.css": "08d6fbc218e6113ac5db6e99f384850c578b80b4d57523a1ce591507e5bd6a44",
     "dist/test-scenarios.js": "895f84e1097cd2200a26e05c036667b3853293335b7b52a16a96c81fa9f5c894",
-    "dist/welcome-ito.css": "053913d443d87ff3907582956c63cdec17fa79a9789467961d6cce04b1680267",
+    "dist/welcome-ito.css": "720d8952f66645d0f42f34b9edcabce69c4d2428fe045dd44fb7578019a81ea8",
     "package.json": "be7e5f884e3f95253ff0e36590ae82c83ae1c5cbcf255f14bd7794f7332b9df0",
     "server.mjs": "36d13eabc3a4618985da9be7f2a7b5659a7d8a165da009a4d08df25b0e0d6664",
     "tests/account-coverage.test.mjs": "b0893949b7eac23f22e17d82f495c226d88f988c9ab963160e92333f6e3b4ec5",
@@ -9368,7 +9380,7 @@
     "tests/test-scenarios.test.mjs": "f3a697f3b75efc5d61821c16fc774c22b1cb468465ce1c72fda6dd9fb58783c4"
   },
   "coverage": {
-    "files": 90,
+    "files": 91,
     "parsed": 86,
     "operations": 253,
     "screens": 29,
@@ -9392,37 +9404,15 @@
   ],
   "tests": {
     "unit": {
-      "status": "passed",
-      "fingerprint": "c4a4982224d60dfe5bf24915c18642c983c4b451fbafdcccd49c4c4822cae439",
-      "startedAt": "2026-12-03T08:19:26.111Z",
-      "finishedAt": "2026-12-03T08:19:39.657Z",
-      "total": 2346,
-      "passed": 2346,
-      "failed": 0,
-      "skipped": 0,
-      "failures": [],
-      "reason": null
+      "status": "pending",
+      "fingerprint": "6fa4ef5ec4dc9abece220f0e249de4ed613dbad6ff9967a49e5bdcca92ef65ce"
     },
     "browser": {
-      "status": "running",
-      "fingerprint": "c4a4982224d60dfe5bf24915c18642c983c4b451fbafdcccd49c4c4822cae439",
-      "startedAt": "2026-12-03T08:19:39.666Z",
-      "total": 25,
-      "passed": 9,
-      "failed": 1,
-      "failures": [
-        {
-          "name": "tests/browser-layout.cjs",
-          "source": {
-            "file": "tests/browser-layout.cjs",
-            "line": 1
-          },
-          "reason": "ブラウザ検証が失敗しました"
-        }
-      ],
-      "completed": 10
+      "status": "pending",
+      "fingerprint": "6fa4ef5ec4dc9abece220f0e249de4ed613dbad6ff9967a49e5bdcca92ef65ce"
     }
   },
-  "heartbeatAt": "2026-12-03T08:27:41.796Z",
-  "publishError": null
+  "heartbeatAt": "2026-12-03T08:29:31.405Z",
+  "publishError": null,
+  "pendingSource": true
 }
