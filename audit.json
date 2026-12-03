@@ -9413,9 +9413,23 @@
     "browser": {
       "status": "running",
       "fingerprint": "6fa4ef5ec4dc9abece220f0e249de4ed613dbad6ff9967a49e5bdcca92ef65ce",
-      "total": 0,
-      "completed": 0
+      "startedAt": "2026-12-03T21:32:37.511Z",
+      "total": 25,
+      "passed": 0,
+      "failed": 1,
+      "failures": [
+        {
+          "name": "tests/browser-billing-footprints-quota.cjs",
+          "source": {
+            "file": "tests/browser-billing-footprints-quota.cjs",
+            "line": 1
+          },
+          "reason": "実行時間の上限を超えました"
+        }
+      ],
+      "completed": 1
     }
   },
-  "heartbeatAt": "2026-12-03T21:32:37.504Z"
+  "heartbeatAt": "2026-12-03T21:34:37.527Z",
+  "publishError": null
 }
