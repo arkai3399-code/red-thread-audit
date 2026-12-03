@@ -9413,8 +9413,8 @@
       "fingerprint": "c4a4982224d60dfe5bf24915c18642c983c4b451fbafdcccd49c4c4822cae439",
       "startedAt": "2026-12-03T06:54:57.101Z",
       "total": 25,
-      "passed": 10,
-      "failed": 4,
+      "passed": 11,
+      "failed": 5,
       "failures": [
         {
           "name": "tests/browser-chat-layout.cjs",
@@ -9447,11 +9447,19 @@
             "line": 1
           },
           "reason": "実行時間の上限を超えました"
+        },
+        {
+          "name": "tests/browser-partner-profile.cjs",
+          "source": {
+            "file": "tests/browser-partner-profile.cjs",
+            "line": 1
+          },
+          "reason": "ブラウザ検証が失敗しました"
         }
       ],
-      "completed": 14
+      "completed": 16
     }
   },
-  "heartbeatAt": "2026-12-03T07:10:50.789Z",
+  "heartbeatAt": "2026-12-03T07:11:43.883Z",
   "publishError": null
 }
