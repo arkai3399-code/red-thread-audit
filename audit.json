@@ -9411,9 +9411,14 @@
     "browser": {
       "status": "running",
       "fingerprint": "c4a4982224d60dfe5bf24915c18642c983c4b451fbafdcccd49c4c4822cae439",
-      "total": 0,
-      "completed": 0
+      "startedAt": "2026-12-03T06:54:57.101Z",
+      "total": 25,
+      "passed": 1,
+      "failed": 0,
+      "failures": [],
+      "completed": 1
     }
   },
-  "heartbeatAt": "2026-12-03T06:54:57.088Z"
+  "heartbeatAt": "2026-12-03T06:55:49.043Z",
+  "publishError": null
 }
