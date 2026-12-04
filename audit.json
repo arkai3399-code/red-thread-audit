@@ -3,8 +3,8 @@
   "title": "赤い糸 / 全経路点検",
   "fingerprint": "689ac923f1c160cba4e5e6187be27df7dfc08b92d11c999c479c595451cd64a1",
   "toolHash": "b163787541e1ee78d3ba95cf8b20378541aabc2e4426f77b3201b0f683625235",
-  "checkedAt": "2026-12-04T04:39:40.299Z",
-  "workerStatus": "queued",
+  "checkedAt": "2026-12-04T04:40:49.267Z",
+  "workerStatus": "testing",
   "syncMode": "local",
   "source": {
     "commit": "b87fa5af46657ba429cc79195026edc5aa9ed018",
@@ -9286,10 +9286,7 @@
     "baseline": false,
     "added": 0,
     "removed": 0,
-    "files": [
-      "dist/ito-theme.css",
-      "tests/browser-face-silhouette.cjs"
-    ],
+    "files": [],
     "removedFiles": []
   },
   "fileHashes": {
@@ -9413,15 +9410,31 @@
   ],
   "tests": {
     "unit": {
-      "status": "pending",
-      "fingerprint": "689ac923f1c160cba4e5e6187be27df7dfc08b92d11c999c479c595451cd64a1"
+      "status": "failed",
+      "fingerprint": "689ac923f1c160cba4e5e6187be27df7dfc08b92d11c999c479c595451cd64a1",
+      "startedAt": "2026-12-04T04:40:53.576Z",
+      "finishedAt": "2026-12-04T04:41:01.431Z",
+      "total": 2352,
+      "passed": 2351,
+      "failed": 1,
+      "skipped": 0,
+      "failures": [
+        {
+          "name": "each of the twenty numbered pictures is shipped and named by the search-card style",
+          "source": {
+            "file": "tests/face-silhouette.test.mjs",
+            "line": 47
+          }
+        }
+      ],
+      "reason": null
     },
     "browser": {
-      "status": "pending",
-      "fingerprint": "689ac923f1c160cba4e5e6187be27df7dfc08b92d11c999c479c595451cd64a1"
+      "status": "running",
+      "fingerprint": "689ac923f1c160cba4e5e6187be27df7dfc08b92d11c999c479c595451cd64a1",
+      "total": 0,
+      "completed": 0
     }
   },
-  "heartbeatAt": "2026-12-04T04:39:47.294Z",
-  "publishError": null,
-  "pendingSource": true
+  "heartbeatAt": "2026-12-04T04:41:01.438Z"
 }
