@@ -9442,7 +9442,7 @@
       "startedAt": "2026-12-04T04:17:05.971Z",
       "total": 26,
       "passed": 9,
-      "failed": 2,
+      "failed": 3,
       "failures": [
         {
           "name": "tests/browser-face-silhouette.cjs",
@@ -9459,11 +9459,19 @@
             "line": 1
           },
           "reason": "ブラウザ検証が失敗しました"
+        },
+        {
+          "name": "tests/browser-message-access.cjs",
+          "source": {
+            "file": "tests/browser-message-access.cjs",
+            "line": 1
+          },
+          "reason": "実行時間の上限を超えました"
         }
       ],
-      "completed": 11
+      "completed": 12
     }
   },
-  "heartbeatAt": "2026-12-04T04:25:34.516Z",
+  "heartbeatAt": "2026-12-04T04:27:34.735Z",
   "publishError": null
 }
