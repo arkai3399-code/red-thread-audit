@@ -3,7 +3,7 @@
   "title": "赤い糸 / 全経路点検",
   "fingerprint": "6fa4ef5ec4dc9abece220f0e249de4ed613dbad6ff9967a49e5bdcca92ef65ce",
   "toolHash": "b163787541e1ee78d3ba95cf8b20378541aabc2e4426f77b3201b0f683625235",
-  "checkedAt": "2026-12-03T21:32:20.376Z",
+  "checkedAt": "2026-12-04T03:17:45.392Z",
   "workerStatus": "idle",
   "syncMode": "local",
   "source": {
@@ -8983,7 +8983,7 @@
       "title": "ブラウザ操作のテストが失敗",
       "description": "7件の失敗を検出しました。テスト欄の失敗箇所を確認してください。",
       "source": {
-        "file": "tests/browser-billing-footprints-quota.cjs",
+        "file": "tests/browser-chat-layout.cjs",
         "line": 1
       }
     }
@@ -9413,8 +9413,8 @@
     "unit": {
       "status": "passed",
       "fingerprint": "6fa4ef5ec4dc9abece220f0e249de4ed613dbad6ff9967a49e5bdcca92ef65ce",
-      "startedAt": "2026-12-03T21:32:26.959Z",
-      "finishedAt": "2026-12-03T21:32:37.495Z",
+      "startedAt": "2026-12-04T03:17:51.945Z",
+      "finishedAt": "2026-12-04T03:18:02.726Z",
       "total": 2346,
       "passed": 2346,
       "failed": 0,
@@ -9425,19 +9425,11 @@
     "browser": {
       "status": "failed",
       "fingerprint": "6fa4ef5ec4dc9abece220f0e249de4ed613dbad6ff9967a49e5bdcca92ef65ce",
-      "startedAt": "2026-12-03T21:32:37.511Z",
+      "startedAt": "2026-12-04T03:18:02.742Z",
       "total": 25,
       "passed": 18,
       "failed": 7,
       "failures": [
-        {
-          "name": "tests/browser-billing-footprints-quota.cjs",
-          "source": {
-            "file": "tests/browser-billing-footprints-quota.cjs",
-            "line": 1
-          },
-          "reason": "実行時間の上限を超えました"
-        },
         {
           "name": "tests/browser-chat-layout.cjs",
           "source": {
@@ -9461,6 +9453,14 @@
             "line": 1
           },
           "reason": "実行時間の上限を超えました"
+        },
+        {
+          "name": "tests/browser-message-sections.cjs",
+          "source": {
+            "file": "tests/browser-message-sections.cjs",
+            "line": 1
+          },
+          "reason": "ブラウザ検証が失敗しました"
         },
         {
           "name": "tests/browser-partner-profile.cjs",
@@ -9488,10 +9488,10 @@
         }
       ],
       "completed": 25,
-      "finishedAt": "2026-12-03T21:59:27.017Z"
+      "finishedAt": "2026-12-04T03:44:07.921Z"
     }
   },
-  "heartbeatAt": "2026-12-03T21:59:27.017Z",
+  "heartbeatAt": "2026-12-04T03:58:34.168Z",
   "publishError": null,
   "pendingSource": false
 }
