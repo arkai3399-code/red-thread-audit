@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "title": "赤い糸 / 全経路点検",
-  "fingerprint": "226f0295e3514e825f6e36939122fa96a01109756ea49380c14a09c76283222e",
+  "fingerprint": "689ac923f1c160cba4e5e6187be27df7dfc08b92d11c999c479c595451cd64a1",
   "toolHash": "b163787541e1ee78d3ba95cf8b20378541aabc2e4426f77b3201b0f683625235",
-  "checkedAt": "2026-12-04T04:16:43.652Z",
-  "workerStatus": "testing",
+  "checkedAt": "2026-12-04T04:39:40.299Z",
+  "workerStatus": "queued",
   "syncMode": "local",
   "source": {
     "commit": "b87fa5af46657ba429cc79195026edc5aa9ed018",
@@ -9287,12 +9287,8 @@
     "added": 0,
     "removed": 0,
     "files": [
-      "dist/app.js",
-      "dist/face-silhouette.js",
       "dist/ito-theme.css",
-      "package.json",
-      "tests/browser-face-silhouette.cjs",
-      "tests/face-silhouette.test.mjs"
+      "tests/browser-face-silhouette.cjs"
     ],
     "removedFiles": []
   },
@@ -9306,7 +9302,7 @@
     "dist/help-ui.js": "2bb57fb6dfcd518519362b630d893633f8bc135f8a995cfe407315c3dd7e0ad1",
     "dist/identity-submission.js": "f3d8f4130e4b084104d3c1874fc8e38f1a9cd2ecb0257d85bfaf116643467c83",
     "dist/index.html": "b59078c2fd7be97caa09864e48e2a15e7e65f21726077f7356b132e7b9c8d953",
-    "dist/ito-theme.css": "18020191db184268d32922de5ab9af07b493086f388eacc64d800dbc9424133b",
+    "dist/ito-theme.css": "676e0beeb14d1d3e354279bff117c3ac0b2ab6e2ef59c829652232a50ac13dd8",
     "dist/model.js": "b4c2b65440af6bdca7a894842f924cd66653864dd2d0b0c4e2485daad71d40f9",
     "dist/panda-personality/compatibility-source-manifest.js": "0077483da4b7befe17aaa4943cdff0398c3b5f9261586bc7b5b40692d2fff259",
     "dist/panda-personality/source-manifest.js": "ae9d57516731bf5c7dc529d90ab97ac6d6616f59f2002158991420063e003058",
@@ -9336,7 +9332,7 @@
     "tests/browser-diagnosis.cjs": "e91dd0a95613ff455767af1d4652dc3c4fa8e1f16c95a67152f15d1431651b45",
     "tests/browser-endless.cjs": "bbaf8c814dbee16a6df658ffc6f00aa1125f4dd51a6b27338bbd0d88d05dbb5f",
     "tests/browser-entry.cjs": "1b1bcfd52b3d9ec9100885b9f6276f9d0666f33aa4f31f025fc12cc56b8bb6f1",
-    "tests/browser-face-silhouette.cjs": "2a89a3a4c0b9e3d5654d0905b966a2dbd8ecd73fece75b43d848e0f69fb06567",
+    "tests/browser-face-silhouette.cjs": "d2d8bf3fef9ca0535ea6133da9585541c340d8d8fb33fa5cb0c60a38ec5cc646",
     "tests/browser-help.cjs": "b8a10b9439ae4c3c1baa208ba53ee579e68791455fd1826e8c6f9d78c5f3b059",
     "tests/browser-identity-submission.cjs": "694d37694c71931823a244d9b74fc2898803e6c1620b4fecd018caccaa34a934",
     "tests/browser-journey.cjs": "652d63b771aba636b9eec8ec1263872e10484fdeb90877d424b93d4647d5d0e3",
@@ -9417,85 +9413,15 @@
   ],
   "tests": {
     "unit": {
-      "status": "failed",
-      "fingerprint": "226f0295e3514e825f6e36939122fa96a01109756ea49380c14a09c76283222e",
-      "startedAt": "2026-12-04T04:16:51.635Z",
-      "finishedAt": "2026-12-04T04:17:05.955Z",
-      "total": 2352,
-      "passed": 2351,
-      "failed": 1,
-      "skipped": 0,
-      "failures": [
-        {
-          "name": "each of the twenty numbered pictures is shipped and named by the search-card style",
-          "source": {
-            "file": "tests/face-silhouette.test.mjs",
-            "line": 47
-          }
-        }
-      ],
-      "reason": null
+      "status": "pending",
+      "fingerprint": "689ac923f1c160cba4e5e6187be27df7dfc08b92d11c999c479c595451cd64a1"
     },
     "browser": {
-      "status": "running",
-      "fingerprint": "226f0295e3514e825f6e36939122fa96a01109756ea49380c14a09c76283222e",
-      "startedAt": "2026-12-04T04:17:05.971Z",
-      "total": 26,
-      "passed": 19,
-      "failed": 6,
-      "failures": [
-        {
-          "name": "tests/browser-face-silhouette.cjs",
-          "source": {
-            "file": "tests/browser-face-silhouette.cjs",
-            "line": 1
-          },
-          "reason": "ブラウザ検証が失敗しました"
-        },
-        {
-          "name": "tests/browser-layout.cjs",
-          "source": {
-            "file": "tests/browser-layout.cjs",
-            "line": 1
-          },
-          "reason": "ブラウザ検証が失敗しました"
-        },
-        {
-          "name": "tests/browser-message-access.cjs",
-          "source": {
-            "file": "tests/browser-message-access.cjs",
-            "line": 1
-          },
-          "reason": "実行時間の上限を超えました"
-        },
-        {
-          "name": "tests/browser-message-approval.cjs",
-          "source": {
-            "file": "tests/browser-message-approval.cjs",
-            "line": 1
-          },
-          "reason": "実行時間の上限を超えました"
-        },
-        {
-          "name": "tests/browser-partner-profile.cjs",
-          "source": {
-            "file": "tests/browser-partner-profile.cjs",
-            "line": 1
-          },
-          "reason": "ブラウザ検証が失敗しました"
-        },
-        {
-          "name": "tests/browser-prematch.cjs",
-          "source": {
-            "file": "tests/browser-prematch.cjs",
-            "line": 1
-          },
-          "reason": "実行時間の上限を超えました"
-        }
-      ],
-      "completed": 25
+      "status": "pending",
+      "fingerprint": "689ac923f1c160cba4e5e6187be27df7dfc08b92d11c999c479c595451cd64a1"
     }
   },
-  "heartbeatAt": "2026-12-04T04:38:47.164Z",
-  "publishError": null
+  "heartbeatAt": "2026-12-04T04:39:47.294Z",
+  "publishError": null,
+  "pendingSource": true
 }
