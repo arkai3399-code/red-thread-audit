@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "title": "赤い糸 / 全経路点検",
-  "fingerprint": "689ac923f1c160cba4e5e6187be27df7dfc08b92d11c999c479c595451cd64a1",
+  "fingerprint": "c1eaa36ad1581ee34ac838978eb4a72d622f29b4f18151d40a3cabae91e1c7ea",
   "toolHash": "b163787541e1ee78d3ba95cf8b20378541aabc2e4426f77b3201b0f683625235",
-  "checkedAt": "2026-12-04T07:30:18.343Z",
-  "workerStatus": "testing",
+  "checkedAt": "2026-12-04T07:50:08.212Z",
+  "workerStatus": "queued",
   "syncMode": "local",
   "source": {
     "commit": "b87fa5af46657ba429cc79195026edc5aa9ed018",
@@ -15,6 +15,7 @@
     "cleanFiles": {
       "dist/app.js": false,
       "dist/compatibility.js": false,
+      "dist/cover-ito.css": false,
       "dist/data.js": false,
       "dist/demo-public-profiles.js": false,
       "dist/domain.js": false,
@@ -49,6 +50,7 @@
       "tests/browser-billing-footprints-quota.cjs": false,
       "tests/browser-chat-layout.cjs": false,
       "tests/browser-compatibility.cjs": false,
+      "tests/browser-cover.cjs": false,
       "tests/browser-diagnosis.cjs": false,
       "tests/browser-endless.cjs": false,
       "tests/browser-entry.cjs": false,
@@ -74,6 +76,8 @@
       "tests/browser-upgrade-matches-counts.cjs": false,
       "tests/compatibility-model.test.mjs": false,
       "tests/compatibility.test.mjs": false,
+      "tests/cover-controls.cjs": false,
+      "tests/cover.test.mjs": false,
       "tests/demo-public-profiles.test.mjs": false,
       "tests/diagnosis-values.test.mjs": false,
       "tests/endless-candidates.test.mjs": false,
@@ -116,12 +120,29 @@
       "fn": "startView",
       "source": {
         "file": "dist/app.js",
-        "line": 808
+        "line": 828
       },
       "ops": [
         {
           "file": "dist/app.js",
-          "line": 322,
+          "line": 342,
+          "owner": "startView",
+          "kind": "navigation",
+          "target": "cover",
+          "label": "戻る",
+          "dynamic": false,
+          "id": "28f108fbe3e0e9c3",
+          "source": {
+            "file": "dist/app.js",
+            "line": 342
+          },
+          "handler": null,
+          "effects": [],
+          "group": "start"
+        },
+        {
+          "file": "dist/app.js",
+          "line": 342,
           "owner": "startView",
           "kind": "action",
           "target": "select-account",
@@ -130,11 +151,11 @@
           "id": "f421133a63806495",
           "source": {
             "file": "dist/app.js",
-            "line": 322
+            "line": 342
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 949,
+            "line": 979,
             "effects": []
           },
           "effects": [],
@@ -142,7 +163,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 322,
+          "line": 342,
           "owner": "startView",
           "kind": "navigation",
           "target": "login",
@@ -151,7 +172,7 @@
           "id": "69a383f83969ee77",
           "source": {
             "file": "dist/app.js",
-            "line": 322
+            "line": 342
           },
           "handler": null,
           "effects": [],
@@ -159,7 +180,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 322,
+          "line": 342,
           "owner": "startView",
           "kind": "action",
           "target": "registration-open",
@@ -168,11 +189,11 @@
           "id": "b70279631ce6cfcc",
           "source": {
             "file": "dist/app.js",
-            "line": 322
+            "line": 342
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 875,
+            "line": 905,
             "effects": []
           },
           "effects": [],
@@ -330,7 +351,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 883,
+            "line": 913,
             "effects": []
           },
           "effects": [],
@@ -351,7 +372,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 883,
+            "line": 913,
             "effects": []
           },
           "effects": [],
@@ -414,7 +435,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1534,
+            "line": 1564,
             "effects": []
           },
           "effects": [],
@@ -435,7 +456,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1534,
+            "line": 1564,
             "effects": []
           },
           "effects": [],
@@ -456,7 +477,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1534,
+            "line": 1564,
             "effects": []
           },
           "effects": [],
@@ -477,7 +498,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1534,
+            "line": 1564,
             "effects": []
           },
           "effects": [],
@@ -498,7 +519,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1534,
+            "line": 1564,
             "effects": []
           },
           "effects": [],
@@ -519,7 +540,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1534,
+            "line": 1564,
             "effects": []
           },
           "effects": [],
@@ -540,7 +561,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1534,
+            "line": 1564,
             "effects": []
           },
           "effects": [],
@@ -582,7 +603,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 883,
+            "line": 913,
             "effects": []
           },
           "effects": [],
@@ -645,7 +666,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1534,
+            "line": 1564,
             "effects": []
           },
           "effects": [],
@@ -666,7 +687,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1534,
+            "line": 1564,
             "effects": []
           },
           "effects": [],
@@ -687,7 +708,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 883,
+            "line": 913,
             "effects": []
           },
           "effects": [],
@@ -729,7 +750,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 883,
+            "line": 913,
             "effects": []
           },
           "effects": [],
@@ -771,7 +792,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 892,
+            "line": 922,
             "effects": []
           },
           "effects": [],
@@ -792,7 +813,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 891,
+            "line": 921,
             "effects": []
           },
           "effects": [],
@@ -813,7 +834,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 883,
+            "line": 913,
             "effects": []
           },
           "effects": [],
@@ -848,21 +869,21 @@
       "fn": "loginView",
       "source": {
         "file": "dist/app.js",
-        "line": 808
+        "line": 828
       },
       "ops": [
         {
           "file": "dist/app.js",
-          "line": 326,
+          "line": 346,
           "owner": "loginView",
           "kind": "navigation",
-          "target": "start",
+          "target": null,
           "label": "戻る",
-          "dynamic": false,
-          "id": "cf9f6d02e304b25e",
+          "dynamic": true,
+          "id": "a57e2b6442476391",
           "source": {
             "file": "dist/app.js",
-            "line": 326
+            "line": 346
           },
           "handler": null,
           "effects": [],
@@ -870,7 +891,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 326,
+          "line": 346,
           "owner": "loginView",
           "kind": "form",
           "target": "login",
@@ -879,11 +900,11 @@
           "id": "1f116572a6a13046",
           "source": {
             "file": "dist/app.js",
-            "line": 326
+            "line": 346
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1283,
+            "line": 1313,
             "effects": [
               "complete",
               "startAuth"
@@ -897,7 +918,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 326,
+          "line": 346,
           "owner": "loginView",
           "kind": "input",
           "target": "phone",
@@ -906,11 +927,11 @@
           "id": "5bf7af112feb663f",
           "source": {
             "file": "dist/app.js",
-            "line": 326
+            "line": 346
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1526,
+            "line": 1556,
             "effects": []
           },
           "effects": [],
@@ -924,12 +945,12 @@
       "fn": "smsView",
       "source": {
         "file": "dist/app.js",
-        "line": 808
+        "line": 828
       },
       "ops": [
         {
           "file": "dist/app.js",
-          "line": 329,
+          "line": 349,
           "owner": "smsView",
           "kind": "navigation",
           "target": null,
@@ -938,7 +959,7 @@
           "id": "b42aca743b0898af",
           "source": {
             "file": "dist/app.js",
-            "line": 329
+            "line": 349
           },
           "handler": null,
           "effects": [],
@@ -946,7 +967,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 329,
+          "line": 349,
           "owner": "smsView",
           "kind": "form",
           "target": "sms",
@@ -955,11 +976,11 @@
           "id": "1e4495787c69d05b",
           "source": {
             "file": "dist/app.js",
-            "line": 329
+            "line": 349
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1302,
+            "line": 1332,
             "effects": [
               "verifyAuth"
             ]
@@ -971,7 +992,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 329,
+          "line": 349,
           "owner": "smsView",
           "kind": "input",
           "target": "code",
@@ -980,11 +1001,11 @@
           "id": "ef1ba0bcff2b953d",
           "source": {
             "file": "dist/app.js",
-            "line": 329
+            "line": 349
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1526,
+            "line": 1556,
             "effects": []
           },
           "effects": [],
@@ -992,7 +1013,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 329,
+          "line": 349,
           "owner": "smsView",
           "kind": "action",
           "target": "resend-sms",
@@ -1001,11 +1022,11 @@
           "id": "c1848e933711dd2e",
           "source": {
             "file": "dist/app.js",
-            "line": 329
+            "line": 349
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 984,
+            "line": 1014,
             "effects": [
               "startAuth"
             ]
@@ -1023,12 +1044,12 @@
       "fn": "discoverView",
       "source": {
         "file": "dist/app.js",
-        "line": 808
+        "line": 828
       },
       "ops": [
         {
           "file": "dist/app.js",
-          "line": 512,
+          "line": 532,
           "owner": "discoverView",
           "kind": "action",
           "target": "go",
@@ -1037,11 +1058,11 @@
           "id": "169270bb344f4f14",
           "source": {
             "file": "dist/app.js",
-            "line": 512
+            "line": 532
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 940,
+            "line": 970,
             "effects": []
           },
           "effects": [],
@@ -1049,7 +1070,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 512,
+          "line": 532,
           "owner": "discoverView",
           "kind": "navigation",
           "target": "plans",
@@ -1058,7 +1079,7 @@
           "id": "49a0fbe30645d4b1",
           "source": {
             "file": "dist/app.js",
-            "line": 512
+            "line": 532
           },
           "handler": null,
           "effects": [],
@@ -1066,7 +1087,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 517,
+          "line": 537,
           "owner": "discoverView",
           "kind": "input",
           "target": null,
@@ -1075,11 +1096,11 @@
           "id": "1d4828acd1cae236",
           "source": {
             "file": "dist/app.js",
-            "line": 517
+            "line": 537
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1526,
+            "line": 1556,
             "effects": []
           },
           "effects": [],
@@ -1087,7 +1108,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 517,
+          "line": 537,
           "owner": "discoverView",
           "kind": "input",
           "target": "minHeight",
@@ -1096,11 +1117,11 @@
           "id": "39bdb8066de17e46",
           "source": {
             "file": "dist/app.js",
-            "line": 517
+            "line": 537
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1526,
+            "line": 1556,
             "effects": []
           },
           "effects": [],
@@ -1108,7 +1129,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 517,
+          "line": 537,
           "owner": "discoverView",
           "kind": "input",
           "target": "maxHeight",
@@ -1117,11 +1138,11 @@
           "id": "768ccd3c2aba4a06",
           "source": {
             "file": "dist/app.js",
-            "line": 517
+            "line": 537
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1526,
+            "line": 1556,
             "effects": []
           },
           "effects": [],
@@ -1129,7 +1150,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 517,
+          "line": 537,
           "owner": "discoverView",
           "kind": "input",
           "target": "incomeVerified",
@@ -1138,11 +1159,11 @@
           "id": "f7fecc88a9198f16",
           "source": {
             "file": "dist/app.js",
-            "line": 517
+            "line": 537
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1526,
+            "line": 1556,
             "effects": []
           },
           "effects": [],
@@ -1150,7 +1171,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 518,
+          "line": 538,
           "owner": "discoverView",
           "kind": "input",
           "target": "sort",
@@ -1159,11 +1180,11 @@
           "id": "047cdbacd841a649",
           "source": {
             "file": "dist/app.js",
-            "line": 518
+            "line": 538
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1526,
+            "line": 1556,
             "effects": []
           },
           "effects": [],
@@ -1171,7 +1192,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 519,
+          "line": 539,
           "owner": "discoverView",
           "kind": "form",
           "target": "search",
@@ -1180,11 +1201,11 @@
           "id": "6d6cb172e9d0122d",
           "source": {
             "file": "dist/app.js",
-            "line": 519
+            "line": 539
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1386,
+            "line": 1416,
             "effects": [
               "searchPreferences",
               "saveSearchPreferences"
@@ -1198,7 +1219,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 519,
+          "line": 539,
           "owner": "discoverView",
           "kind": "input",
           "target": "region",
@@ -1207,11 +1228,11 @@
           "id": "92fc141f7f3b7d95",
           "source": {
             "file": "dist/app.js",
-            "line": 519
+            "line": 539
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1526,
+            "line": 1556,
             "effects": []
           },
           "effects": [],
@@ -1219,7 +1240,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 519,
+          "line": 539,
           "owner": "discoverView",
           "kind": "input",
           "target": "minAge",
@@ -1228,11 +1249,11 @@
           "id": "f8e79ef99afb3e1b",
           "source": {
             "file": "dist/app.js",
-            "line": 519
+            "line": 539
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1526,
+            "line": 1556,
             "effects": []
           },
           "effects": [],
@@ -1240,7 +1261,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 519,
+          "line": 539,
           "owner": "discoverView",
           "kind": "input",
           "target": "maxAge",
@@ -1249,11 +1270,11 @@
           "id": "a1b06405aab66118",
           "source": {
             "file": "dist/app.js",
-            "line": 519
+            "line": 539
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1526,
+            "line": 1556,
             "effects": []
           },
           "effects": [],
@@ -1261,7 +1282,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 519,
+          "line": 539,
           "owner": "discoverView",
           "kind": "navigation",
           "target": "plans",
@@ -1270,7 +1291,7 @@
           "id": "b80f6b79885fd59b",
           "source": {
             "file": "dist/app.js",
-            "line": 519
+            "line": 539
           },
           "handler": null,
           "effects": [],
@@ -1278,7 +1299,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 520,
+          "line": 540,
           "owner": "discoverView",
           "kind": "action",
           "target": "clear-search",
@@ -1287,11 +1308,11 @@
           "id": "e0da703c4384734a",
           "source": {
             "file": "dist/app.js",
-            "line": 520
+            "line": 540
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 922,
+            "line": 952,
             "effects": [
               "clearUnavailableSearch"
             ]
@@ -1303,7 +1324,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 520,
+          "line": 540,
           "owner": "discoverView",
           "kind": "navigation",
           "target": "plans",
@@ -1312,7 +1333,7 @@
           "id": "09c10a7b5649792d",
           "source": {
             "file": "dist/app.js",
-            "line": 520
+            "line": 540
           },
           "handler": null,
           "effects": [],
@@ -1320,7 +1341,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 521,
+          "line": 541,
           "owner": "discoverView",
           "kind": "navigation",
           "target": "auth",
@@ -1329,7 +1350,7 @@
           "id": "ad2e9f2691e4a8d4",
           "source": {
             "file": "dist/app.js",
-            "line": 521
+            "line": 541
           },
           "handler": null,
           "effects": [],
@@ -1337,7 +1358,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 521,
+          "line": 541,
           "owner": "discoverView",
           "kind": "navigation",
           "target": "diagnosis",
@@ -1346,7 +1367,7 @@
           "id": "85724e5c8e4d3e78",
           "source": {
             "file": "dist/app.js",
-            "line": 521
+            "line": 541
           },
           "handler": null,
           "effects": [],
@@ -1354,7 +1375,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 521,
+          "line": 541,
           "owner": "discoverView",
           "kind": "action",
           "target": "detail",
@@ -1363,11 +1384,11 @@
           "id": "756f47801118f7ed",
           "source": {
             "file": "dist/app.js",
-            "line": 521
+            "line": 541
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1026,
+            "line": 1056,
             "effects": [
               "visit"
             ]
@@ -1379,7 +1400,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 521,
+          "line": 541,
           "owner": "discoverView",
           "kind": "action",
           "target": "skip",
@@ -1388,11 +1409,11 @@
           "id": "5683257cd79ae5d0",
           "source": {
             "file": "dist/app.js",
-            "line": 521
+            "line": 541
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1034,
+            "line": 1064,
             "effects": [
               "skip"
             ]
@@ -1404,7 +1425,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 521,
+          "line": 541,
           "owner": "discoverView",
           "kind": "action",
           "target": null,
@@ -1413,7 +1434,7 @@
           "id": "5d4dd55609d557cd",
           "source": {
             "file": "dist/app.js",
-            "line": 521
+            "line": 541
           },
           "handler": null,
           "effects": [],
@@ -1427,12 +1448,12 @@
       "fn": "detailView",
       "source": {
         "file": "dist/app.js",
-        "line": 808
+        "line": 828
       },
       "ops": [
         {
           "file": "dist/app.js",
-          "line": 195,
+          "line": 196,
           "owner": "safetyActions",
           "kind": "action",
           "target": "hide",
@@ -1441,11 +1462,11 @@
           "id": "41aecb64b2e7afe7",
           "source": {
             "file": "dist/app.js",
-            "line": 195
+            "line": 196
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1111,
+            "line": 1141,
             "effects": []
           },
           "effects": [],
@@ -1453,7 +1474,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 195,
+          "line": 196,
           "owner": "safetyActions",
           "kind": "action",
           "target": "block",
@@ -1462,11 +1483,11 @@
           "id": "78aecd28578efccd",
           "source": {
             "file": "dist/app.js",
-            "line": 195
+            "line": 196
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1124,
+            "line": 1154,
             "effects": []
           },
           "effects": [],
@@ -1474,7 +1495,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 195,
+          "line": 196,
           "owner": "safetyActions",
           "kind": "navigation",
           "target": "report",
@@ -1483,7 +1504,7 @@
           "id": "d38a28f9448eb7a2",
           "source": {
             "file": "dist/app.js",
-            "line": 195
+            "line": 196
           },
           "handler": null,
           "effects": [],
@@ -1491,7 +1512,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 548,
+          "line": 568,
           "owner": "detailView",
           "kind": "navigation",
           "target": "discover",
@@ -1500,7 +1521,7 @@
           "id": "02d0ff86a52785f4",
           "source": {
             "file": "dist/app.js",
-            "line": 548
+            "line": 568
           },
           "handler": null,
           "effects": [],
@@ -1508,7 +1529,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 552,
+          "line": 572,
           "owner": "detailView",
           "kind": "action",
           "target": "chat",
@@ -1517,11 +1538,11 @@
           "id": "ecd99bf15515254e",
           "source": {
             "file": "dist/app.js",
-            "line": 552
+            "line": 572
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1067,
+            "line": 1097,
             "effects": []
           },
           "effects": [],
@@ -1529,7 +1550,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 552,
+          "line": 572,
           "owner": "detailView",
           "kind": "action",
           "target": null,
@@ -1538,7 +1559,7 @@
           "id": "97d7244bf69fcdf7",
           "source": {
             "file": "dist/app.js",
-            "line": 552
+            "line": 572
           },
           "handler": null,
           "effects": [],
@@ -1546,7 +1567,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 553,
+          "line": 573,
           "owner": "detailView",
           "kind": "navigation",
           "target": null,
@@ -1555,7 +1576,7 @@
           "id": "4524772de16f5bcf",
           "source": {
             "file": "dist/app.js",
-            "line": 553
+            "line": 573
           },
           "handler": null,
           "effects": [],
@@ -1563,7 +1584,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 554,
+          "line": 574,
           "owner": "detailView",
           "kind": "action",
           "target": "compat",
@@ -1572,11 +1593,11 @@
           "id": "2501afb6072835c7",
           "source": {
             "file": "dist/app.js",
-            "line": 554
+            "line": 574
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1031,
+            "line": 1061,
             "effects": []
           },
           "effects": [],
@@ -1590,12 +1611,12 @@
       "fn": "likesView",
       "source": {
         "file": "dist/app.js",
-        "line": 808
+        "line": 828
       },
       "ops": [
         {
           "file": "dist/app.js",
-          "line": 566,
+          "line": 586,
           "owner": "row",
           "kind": "action",
           "target": "detail",
@@ -1604,11 +1625,11 @@
           "id": "0c96e10edc5e1ccf",
           "source": {
             "file": "dist/app.js",
-            "line": 566
+            "line": 586
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1026,
+            "line": 1056,
             "effects": [
               "visit"
             ]
@@ -1620,7 +1641,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 566,
+          "line": 586,
           "owner": "row",
           "kind": "action",
           "target": "accept",
@@ -1629,11 +1650,11 @@
           "id": "7a2cf9e4c5d47d9c",
           "source": {
             "file": "dist/app.js",
-            "line": 566
+            "line": 586
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1077,
+            "line": 1107,
             "effects": [
               "acceptLike",
               "rollbackLikeAcceptance"
@@ -1647,7 +1668,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 566,
+          "line": 586,
           "owner": "row",
           "kind": "navigation",
           "target": "plans",
@@ -1656,7 +1677,7 @@
           "id": "ada1bf1ce8a15e3b",
           "source": {
             "file": "dist/app.js",
-            "line": 566
+            "line": 586
           },
           "handler": null,
           "effects": [],
@@ -1664,7 +1685,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 567,
+          "line": 587,
           "owner": "likesView",
           "kind": "navigation",
           "target": "footprints",
@@ -1673,7 +1694,7 @@
           "id": "e008b8024b3cd89e",
           "source": {
             "file": "dist/app.js",
-            "line": 567
+            "line": 587
           },
           "handler": null,
           "effects": [],
@@ -1681,7 +1702,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 575,
+          "line": 595,
           "owner": "row",
           "kind": "navigation",
           "target": "plans",
@@ -1690,7 +1711,7 @@
           "id": "74aa5a06021fd508",
           "source": {
             "file": "dist/app.js",
-            "line": 575
+            "line": 595
           },
           "handler": null,
           "effects": [],
@@ -1698,7 +1719,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 579,
+          "line": 599,
           "owner": "row",
           "kind": "action",
           "target": "chat",
@@ -1707,11 +1728,11 @@
           "id": "98cba5c110bc2e00",
           "source": {
             "file": "dist/app.js",
-            "line": 579
+            "line": 599
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1067,
+            "line": 1097,
             "effects": []
           },
           "effects": [],
@@ -1725,12 +1746,12 @@
       "fn": "footprintsView",
       "source": {
         "file": "dist/app.js",
-        "line": 808
+        "line": 828
       },
       "ops": [
         {
           "file": "dist/app.js",
-          "line": 745,
+          "line": 765,
           "owner": "footprintsView",
           "kind": "action",
           "target": "go",
@@ -1739,11 +1760,11 @@
           "id": "c15c5bd764d43f34",
           "source": {
             "file": "dist/app.js",
-            "line": 745
+            "line": 765
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 940,
+            "line": 970,
             "effects": []
           },
           "effects": [],
@@ -1751,7 +1772,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 745,
+          "line": 765,
           "owner": "footprintsView",
           "kind": "navigation",
           "target": "plans",
@@ -1760,7 +1781,7 @@
           "id": "4cb7b801aca5e96e",
           "source": {
             "file": "dist/app.js",
-            "line": 745
+            "line": 765
           },
           "handler": null,
           "effects": [],
@@ -1768,7 +1789,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 746,
+          "line": 766,
           "owner": "footprintsView",
           "kind": "action",
           "target": "go",
@@ -1777,11 +1798,11 @@
           "id": "8fdf53ce19b8418c",
           "source": {
             "file": "dist/app.js",
-            "line": 746
+            "line": 766
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 940,
+            "line": 970,
             "effects": []
           },
           "effects": [],
@@ -1789,7 +1810,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 746,
+          "line": 766,
           "owner": "footprintsView",
           "kind": "action",
           "target": "detail",
@@ -1798,11 +1819,11 @@
           "id": "c72cf45608faa29f",
           "source": {
             "file": "dist/app.js",
-            "line": 746
+            "line": 766
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1026,
+            "line": 1056,
             "effects": [
               "visit"
             ]
@@ -1820,12 +1841,12 @@
       "fn": "messagesView",
       "source": {
         "file": "dist/app.js",
-        "line": 808
+        "line": 828
       },
       "ops": [
         {
           "file": "dist/app.js",
-          "line": 571,
+          "line": 591,
           "owner": "messagesView",
           "kind": "action",
           "target": "message-section",
@@ -1834,11 +1855,11 @@
           "id": "f94d48e98e9440d6",
           "source": {
             "file": "dist/app.js",
-            "line": 571
+            "line": 591
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1064,
+            "line": 1094,
             "effects": []
           },
           "effects": [],
@@ -1852,12 +1873,12 @@
       "fn": "chatView",
       "source": {
         "file": "dist/app.js",
-        "line": 808
+        "line": 828
       },
       "ops": [
         {
           "file": "dist/app.js",
-          "line": 591,
+          "line": 611,
           "owner": "messageHistory",
           "kind": "action",
           "target": "message-review",
@@ -1866,11 +1887,11 @@
           "id": "e777ae752f9a3448",
           "source": {
             "file": "dist/app.js",
-            "line": 591
+            "line": 611
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 995,
+            "line": 1025,
             "effects": []
           },
           "effects": [],
@@ -1878,7 +1899,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 599,
+          "line": 619,
           "owner": "chatView",
           "kind": "navigation",
           "target": "messages",
@@ -1887,7 +1908,7 @@
           "id": "f2e2fe09d0812be8",
           "source": {
             "file": "dist/app.js",
-            "line": 599
+            "line": 619
           },
           "handler": null,
           "effects": [],
@@ -1895,7 +1916,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 601,
+          "line": 621,
           "owner": "chatView",
           "kind": "navigation",
           "target": "messages",
@@ -1904,7 +1925,7 @@
           "id": "f2e2fe09d0812be8",
           "source": {
             "file": "dist/app.js",
-            "line": 601
+            "line": 621
           },
           "handler": null,
           "effects": [],
@@ -1912,7 +1933,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 614,
+          "line": 634,
           "owner": "chatView",
           "kind": "navigation",
           "target": null,
@@ -1921,7 +1942,7 @@
           "id": "b65061df9fe51e47",
           "source": {
             "file": "dist/app.js",
-            "line": 614
+            "line": 634
           },
           "handler": null,
           "effects": [],
@@ -1929,7 +1950,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 615,
+          "line": 635,
           "owner": "chatView",
           "kind": "navigation",
           "target": "plans",
@@ -1938,7 +1959,7 @@
           "id": "bb00dc30fd6237d9",
           "source": {
             "file": "dist/app.js",
-            "line": 615
+            "line": 635
           },
           "handler": null,
           "effects": [],
@@ -1946,7 +1967,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 617,
+          "line": 637,
           "owner": "chatView",
           "kind": "input",
           "target": "text",
@@ -1955,11 +1976,11 @@
           "id": "21a996d1ecd2b579",
           "source": {
             "file": "dist/app.js",
-            "line": 617
+            "line": 637
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1526,
+            "line": 1556,
             "effects": []
           },
           "effects": [],
@@ -1967,7 +1988,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 617,
+          "line": 637,
           "owner": "chatView",
           "kind": "action",
           "target": "example",
@@ -1976,11 +1997,11 @@
           "id": "5da14eae0c7902d7",
           "source": {
             "file": "dist/app.js",
-            "line": 617
+            "line": 637
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1104,
+            "line": 1134,
             "effects": [
               "messageStats"
             ]
@@ -1992,7 +2013,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 619,
+          "line": 639,
           "owner": "chatView",
           "kind": "action",
           "target": "message-block",
@@ -2001,11 +2022,11 @@
           "id": "1a86ab6c31ec6674",
           "source": {
             "file": "dist/app.js",
-            "line": 619
+            "line": 639
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1127,
+            "line": 1157,
             "effects": [
               "pendingMessageApproval"
             ]
@@ -2017,7 +2038,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 619,
+          "line": 639,
           "owner": "chatView",
           "kind": "action",
           "target": "approve-message",
@@ -2026,11 +2047,11 @@
           "id": "bbc2e33b134e64b8",
           "source": {
             "file": "dist/app.js",
-            "line": 619
+            "line": 639
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1088,
+            "line": 1118,
             "effects": [
               "acceptMessage",
               "rollbackMessageAcceptance"
@@ -2044,7 +2065,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 620,
+          "line": 640,
           "owner": "chatView",
           "kind": "action",
           "target": "accept",
@@ -2053,11 +2074,11 @@
           "id": "5c58d7cb5b3cc1bd",
           "source": {
             "file": "dist/app.js",
-            "line": 620
+            "line": 640
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1077,
+            "line": 1107,
             "effects": [
               "acceptLike",
               "rollbackLikeAcceptance"
@@ -2071,7 +2092,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 623,
+          "line": 643,
           "owner": "chatView",
           "kind": "action",
           "target": "chat-back",
@@ -2080,11 +2101,11 @@
           "id": "01434308d03af025",
           "source": {
             "file": "dist/app.js",
-            "line": 623
+            "line": 643
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1057,
+            "line": 1087,
             "effects": []
           },
           "effects": [],
@@ -2092,7 +2113,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 623,
+          "line": 643,
           "owner": "chatView",
           "kind": "action",
           "target": "detail",
@@ -2101,11 +2122,11 @@
           "id": "e58c4ed05d12edbf",
           "source": {
             "file": "dist/app.js",
-            "line": 623
+            "line": 643
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1026,
+            "line": 1056,
             "effects": [
               "visit"
             ]
@@ -2117,7 +2138,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 624,
+          "line": 644,
           "owner": "chatView",
           "kind": "navigation",
           "target": "schedule",
@@ -2126,7 +2147,7 @@
           "id": "5f408616bfd535b1",
           "source": {
             "file": "dist/app.js",
-            "line": 624
+            "line": 644
           },
           "handler": null,
           "effects": [],
@@ -2134,7 +2155,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 624,
+          "line": 644,
           "owner": "chatView",
           "kind": "action",
           "target": "swap",
@@ -2143,11 +2164,11 @@
           "id": "2e3babdae121c61d",
           "source": {
             "file": "dist/app.js",
-            "line": 624
+            "line": 644
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1071,
+            "line": 1101,
             "effects": []
           },
           "effects": [],
@@ -2161,12 +2182,12 @@
       "fn": "scheduleView",
       "source": {
         "file": "dist/app.js",
-        "line": 808
+        "line": 828
       },
       "ops": [
         {
           "file": "dist/app.js",
-          "line": 628,
+          "line": 648,
           "owner": "scheduleView",
           "kind": "navigation",
           "target": "chat",
@@ -2175,11 +2196,11 @@
           "id": "0ab37e15a39d592b",
           "source": {
             "file": "dist/app.js",
-            "line": 628
+            "line": 648
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1067,
+            "line": 1097,
             "effects": []
           },
           "effects": [],
@@ -2187,7 +2208,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 630,
+          "line": 650,
           "owner": "scheduleView",
           "kind": "navigation",
           "target": "chat",
@@ -2196,11 +2217,11 @@
           "id": "0ab37e15a39d592b",
           "source": {
             "file": "dist/app.js",
-            "line": 630
+            "line": 650
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1067,
+            "line": 1097,
             "effects": []
           },
           "effects": [],
@@ -2208,7 +2229,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 630,
+          "line": 650,
           "owner": "scheduleView",
           "kind": "navigation",
           "target": "plans",
@@ -2217,7 +2238,7 @@
           "id": "3e0baf107c11e22b",
           "source": {
             "file": "dist/app.js",
-            "line": 630
+            "line": 650
           },
           "handler": null,
           "effects": [],
@@ -2225,7 +2246,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 630,
+          "line": 650,
           "owner": "scheduleView",
           "kind": "form",
           "target": "candidate",
@@ -2234,11 +2255,11 @@
           "id": "22c445b422047732",
           "source": {
             "file": "dist/app.js",
-            "line": 630
+            "line": 650
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1410,
+            "line": 1440,
             "effects": [
               "addCandidate"
             ]
@@ -2250,7 +2271,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 630,
+          "line": 650,
           "owner": "scheduleView",
           "kind": "input",
           "target": "at",
@@ -2259,11 +2280,11 @@
           "id": "b9448594194d795f",
           "source": {
             "file": "dist/app.js",
-            "line": 630
+            "line": 650
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1526,
+            "line": 1556,
             "effects": []
           },
           "effects": [],
@@ -2271,7 +2292,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 630,
+          "line": 650,
           "owner": "scheduleView",
           "kind": "action",
           "target": "choose",
@@ -2280,11 +2301,11 @@
           "id": "4d55c3f63f796c9b",
           "source": {
             "file": "dist/app.js",
-            "line": 630
+            "line": 650
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1156,
+            "line": 1186,
             "effects": [
               "chooseCandidate"
             ]
@@ -2296,7 +2317,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 630,
+          "line": 650,
           "owner": "scheduleView",
           "kind": "action",
           "target": "propose",
@@ -2305,11 +2326,11 @@
           "id": "21d58a8ecb19f374",
           "source": {
             "file": "dist/app.js",
-            "line": 630
+            "line": 650
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1164,
+            "line": 1194,
             "effects": [
               "propose"
             ]
@@ -2321,7 +2342,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 630,
+          "line": 650,
           "owner": "scheduleView",
           "kind": "action",
           "target": "extend",
@@ -2330,11 +2351,11 @@
           "id": "95e3b71695254d1c",
           "source": {
             "file": "dist/app.js",
-            "line": 630
+            "line": 650
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1160,
+            "line": 1190,
             "effects": [
               "extendSchedule"
             ]
@@ -2346,7 +2367,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 630,
+          "line": 650,
           "owner": "scheduleView",
           "kind": "action",
           "target": "approve-date",
@@ -2355,11 +2376,11 @@
           "id": "8a2518a67c93a2e3",
           "source": {
             "file": "dist/app.js",
-            "line": 630
+            "line": 650
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1168,
+            "line": 1198,
             "effects": [
               "approveProposal"
             ]
@@ -2371,7 +2392,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 630,
+          "line": 650,
           "owner": "scheduleView",
           "kind": "form",
           "target": "preferences",
@@ -2380,11 +2401,11 @@
           "id": "5556c700624a20e8",
           "source": {
             "file": "dist/app.js",
-            "line": 630
+            "line": 650
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1417,
+            "line": 1447,
             "effects": [
               "savePreferences"
             ]
@@ -2396,7 +2417,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 630,
+          "line": 650,
           "owner": "scheduleView",
           "kind": "input",
           "target": null,
@@ -2405,11 +2426,11 @@
           "id": "e4823fe48bb12223",
           "source": {
             "file": "dist/app.js",
-            "line": 630
+            "line": 650
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1526,
+            "line": 1556,
             "effects": []
           },
           "effects": [],
@@ -2417,7 +2438,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 630,
+          "line": 650,
           "owner": "scheduleView",
           "kind": "input",
           "target": "stations",
@@ -2426,11 +2447,11 @@
           "id": "ba35f53cfdd2754a",
           "source": {
             "file": "dist/app.js",
-            "line": 630
+            "line": 650
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1526,
+            "line": 1556,
             "effects": []
           },
           "effects": [],
@@ -2444,12 +2465,12 @@
       "fn": "settingsView",
       "source": {
         "file": "dist/app.js",
-        "line": 808
+        "line": 828
       },
       "ops": [
         {
           "file": "dist/app.js",
-          "line": 638,
+          "line": 658,
           "owner": "ownPhoto",
           "kind": "action",
           "target": "go",
@@ -2458,11 +2479,11 @@
           "id": "35c9e42a144d7d32",
           "source": {
             "file": "dist/app.js",
-            "line": 638
+            "line": 658
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 940,
+            "line": 970,
             "effects": []
           },
           "effects": [],
@@ -2470,7 +2491,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 642,
+          "line": 662,
           "owner": "statusControl",
           "kind": "action",
           "target": "go",
@@ -2479,11 +2500,11 @@
           "id": "ceb0be72ba24c7f7",
           "source": {
             "file": "dist/app.js",
-            "line": 642
+            "line": 662
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 940,
+            "line": 970,
             "effects": []
           },
           "effects": [],
@@ -2491,7 +2512,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 645,
+          "line": 665,
           "owner": "settingsView",
           "kind": "navigation",
           "target": "settings-menu",
@@ -2500,7 +2521,7 @@
           "id": "3171ccdb0226c7c7",
           "source": {
             "file": "dist/app.js",
-            "line": 645
+            "line": 665
           },
           "handler": null,
           "effects": [],
@@ -2508,7 +2529,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 645,
+          "line": 665,
           "owner": "settingsView",
           "kind": "navigation",
           "target": "profile",
@@ -2517,7 +2538,7 @@
           "id": "88a4cb0847fafbfd",
           "source": {
             "file": "dist/app.js",
-            "line": 645
+            "line": 665
           },
           "handler": null,
           "effects": [],
@@ -2525,7 +2546,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 645,
+          "line": 665,
           "owner": "settingsView",
           "kind": "navigation",
           "target": "diagnosis",
@@ -2534,7 +2555,7 @@
           "id": "9d31a738ff7c8d39",
           "source": {
             "file": "dist/app.js",
-            "line": 645
+            "line": 665
           },
           "handler": null,
           "effects": [],
@@ -2548,12 +2569,12 @@
       "fn": "profileView",
       "source": {
         "file": "dist/app.js",
-        "line": 808
+        "line": 828
       },
       "ops": [
         {
           "file": "dist/app.js",
-          "line": 352,
+          "line": 372,
           "owner": "photoEditor",
           "kind": "form",
           "target": "face-review-form",
@@ -2562,11 +2583,11 @@
           "id": "3f1e91bfaf29dc3b",
           "source": {
             "file": "dist/app.js",
-            "line": 352
+            "line": 372
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1309,
+            "line": 1339,
             "effects": [
               "submitFacePhoto"
             ]
@@ -2578,7 +2599,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 352,
+          "line": 372,
           "owner": "photoEditor",
           "kind": "input",
           "target": "sample",
@@ -2587,11 +2608,11 @@
           "id": "1ecbe60f679acb22",
           "source": {
             "file": "dist/app.js",
-            "line": 352
+            "line": 372
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1526,
+            "line": 1556,
             "effects": []
           },
           "effects": [],
@@ -2599,7 +2620,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 353,
+          "line": 373,
           "owner": "photoEditor",
           "kind": "form",
           "target": "nonface-review-form",
@@ -2608,11 +2629,11 @@
           "id": "fef1593ca7388c03",
           "source": {
             "file": "dist/app.js",
-            "line": 353
+            "line": 373
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1315,
+            "line": 1345,
             "effects": [
               "submitNonFace"
             ]
@@ -2624,7 +2645,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 353,
+          "line": 373,
           "owner": "photoEditor",
           "kind": "input",
           "target": "sample",
@@ -2633,11 +2654,11 @@
           "id": "81d1d6a9a3aacd8c",
           "source": {
             "file": "dist/app.js",
-            "line": 353
+            "line": 373
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1526,
+            "line": 1556,
             "effects": []
           },
           "effects": [],
@@ -2645,7 +2666,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 365,
+          "line": 385,
           "owner": "profileView",
           "kind": "navigation",
           "target": null,
@@ -2654,7 +2675,7 @@
           "id": "6c7aa1fb535f19b3",
           "source": {
             "file": "dist/app.js",
-            "line": 365
+            "line": 385
           },
           "handler": null,
           "effects": [],
@@ -2662,7 +2683,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 365,
+          "line": 385,
           "owner": "profileView",
           "kind": "navigation",
           "target": "profile-preview",
@@ -2671,7 +2692,7 @@
           "id": "8363157721aefbf4",
           "source": {
             "file": "dist/app.js",
-            "line": 365
+            "line": 385
           },
           "handler": null,
           "effects": [],
@@ -2679,7 +2700,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 365,
+          "line": 385,
           "owner": "profileView",
           "kind": "action",
           "target": "sample-profile",
@@ -2688,11 +2709,11 @@
           "id": "6b9fbedc065010a1",
           "source": {
             "file": "dist/app.js",
-            "line": 365
+            "line": 385
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1007,
+            "line": 1037,
             "effects": []
           },
           "effects": [],
@@ -2700,7 +2721,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 365,
+          "line": 385,
           "owner": "profileView",
           "kind": "form",
           "target": "profile",
@@ -2709,11 +2730,11 @@
           "id": "71d6d9df63ea72c1",
           "source": {
             "file": "dist/app.js",
-            "line": 365
+            "line": 385
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1351,
+            "line": 1381,
             "effects": [
               "saveProfile"
             ]
@@ -2725,7 +2746,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 365,
+          "line": 385,
           "owner": "profileView",
           "kind": "input",
           "target": "name",
@@ -2734,11 +2755,11 @@
           "id": "d10a7fa4897c77b0",
           "source": {
             "file": "dist/app.js",
-            "line": 365
+            "line": 385
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1526,
+            "line": 1556,
             "effects": []
           },
           "effects": [],
@@ -2746,7 +2767,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 365,
+          "line": 385,
           "owner": "profileView",
           "kind": "input",
           "target": "intro",
@@ -2755,11 +2776,11 @@
           "id": "48511bd8dbeaff72",
           "source": {
             "file": "dist/app.js",
-            "line": 365
+            "line": 385
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1526,
+            "line": 1556,
             "effects": []
           },
           "effects": [],
@@ -2767,7 +2788,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 365,
+          "line": 385,
           "owner": "profileView",
           "kind": "input",
           "target": "prefecture",
@@ -2776,11 +2797,11 @@
           "id": "5cea8e1768f6cf11",
           "source": {
             "file": "dist/app.js",
-            "line": 365
+            "line": 385
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1526,
+            "line": 1556,
             "effects": []
           },
           "effects": [],
@@ -2788,7 +2809,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 365,
+          "line": 385,
           "owner": "profileView",
           "kind": "input",
           "target": "income",
@@ -2797,11 +2818,11 @@
           "id": "aab06659c27c55f8",
           "source": {
             "file": "dist/app.js",
-            "line": 365
+            "line": 385
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1526,
+            "line": 1556,
             "effects": []
           },
           "effects": [],
@@ -2809,7 +2830,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 365,
+          "line": 385,
           "owner": "profileView",
           "kind": "input",
           "target": "height",
@@ -2818,11 +2839,11 @@
           "id": "d01ddba1dcb46f31",
           "source": {
             "file": "dist/app.js",
-            "line": 365
+            "line": 385
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1526,
+            "line": 1556,
             "effects": []
           },
           "effects": [],
@@ -2836,12 +2857,12 @@
       "fn": "profilePreviewView",
       "source": {
         "file": "dist/app.js",
-        "line": 808
+        "line": 828
       },
       "ops": [
         {
           "file": "dist/app.js",
-          "line": 372,
+          "line": 392,
           "owner": "profilePreviewView",
           "kind": "navigation",
           "target": "profile",
@@ -2850,7 +2871,7 @@
           "id": "c3a6f69f31e6b59a",
           "source": {
             "file": "dist/app.js",
-            "line": 372
+            "line": 392
           },
           "handler": null,
           "effects": [],
@@ -2864,12 +2885,12 @@
       "fn": "reviewsView",
       "source": {
         "file": "dist/app.js",
-        "line": 808
+        "line": 828
       },
       "ops": [
         {
           "file": "dist/app.js",
-          "line": 410,
+          "line": 430,
           "owner": "identityApplication",
           "kind": "action",
           "target": "identity-document",
@@ -2878,11 +2899,11 @@
           "id": "42e4877085c3914f",
           "source": {
             "file": "dist/app.js",
-            "line": 410
+            "line": 430
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 919,
+            "line": 949,
             "effects": []
           },
           "effects": [],
@@ -2890,7 +2911,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 411,
+          "line": 431,
           "owner": "identityApplication",
           "kind": "action",
           "target": "identity-document-change",
@@ -2899,11 +2920,11 @@
           "id": "1a846ad6f23857c4",
           "source": {
             "file": "dist/app.js",
-            "line": 411
+            "line": 431
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 918,
+            "line": 948,
             "effects": []
           },
           "effects": [],
@@ -2911,7 +2932,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 415,
+          "line": 435,
           "owner": "identityApplication",
           "kind": "action",
           "target": "identity-document-sample",
@@ -2920,11 +2941,11 @@
           "id": "a17cb9dcce2f1c4f",
           "source": {
             "file": "dist/app.js",
-            "line": 415
+            "line": 435
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 913,
+            "line": 943,
             "effects": []
           },
           "effects": [],
@@ -2932,7 +2953,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 419,
+          "line": 439,
           "owner": "identityApplication",
           "kind": "action",
           "target": "identity-applicant-sample",
@@ -2941,11 +2962,11 @@
           "id": "530cc0d172f007d0",
           "source": {
             "file": "dist/app.js",
-            "line": 419
+            "line": 439
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 914,
+            "line": 944,
             "effects": []
           },
           "effects": [],
@@ -2953,7 +2974,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 442,
+          "line": 462,
           "owner": "reviewsView",
           "kind": "action",
           "target": "submit-review",
@@ -2962,11 +2983,11 @@
           "id": "cb389eafac312b1f",
           "source": {
             "file": "dist/app.js",
-            "line": 442
+            "line": 462
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1022,
+            "line": 1052,
             "effects": [
               "submitReview"
             ]
@@ -2978,7 +2999,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 444,
+          "line": 464,
           "owner": "reviewsView",
           "kind": "action",
           "target": "message-review-back",
@@ -2987,11 +3008,11 @@
           "id": "740c4473f25c0867",
           "source": {
             "file": "dist/app.js",
-            "line": 444
+            "line": 464
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1001,
+            "line": 1031,
             "effects": []
           },
           "effects": [],
@@ -2999,7 +3020,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 444,
+          "line": 464,
           "owner": "reviewsView",
           "kind": "navigation",
           "target": null,
@@ -3008,7 +3029,7 @@
           "id": "0e118ca02c895539",
           "source": {
             "file": "dist/app.js",
-            "line": 444
+            "line": 464
           },
           "handler": null,
           "effects": [],
@@ -3022,12 +3043,12 @@
       "fn": "diagnosisView",
       "source": {
         "file": "dist/app.js",
-        "line": 808
+        "line": 828
       },
       "ops": [
         {
           "file": "dist/app.js",
-          "line": 379,
+          "line": 399,
           "owner": "diagnosisFields",
           "kind": "input",
           "target": "birthDate",
@@ -3036,11 +3057,11 @@
           "id": "18c50b5e8aee66ee",
           "source": {
             "file": "dist/app.js",
-            "line": 379
+            "line": 399
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1526,
+            "line": 1556,
             "effects": []
           },
           "effects": [],
@@ -3048,7 +3069,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 379,
+          "line": 399,
           "owner": "diagnosisFields",
           "kind": "input",
           "target": "birthTime",
@@ -3057,11 +3078,11 @@
           "id": "83353094a0117e2b",
           "source": {
             "file": "dist/app.js",
-            "line": 379
+            "line": 399
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1526,
+            "line": 1556,
             "effects": []
           },
           "effects": [],
@@ -3069,7 +3090,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 379,
+          "line": 399,
           "owner": "diagnosisFields",
           "kind": "input",
           "target": "birthPlace",
@@ -3078,11 +3099,11 @@
           "id": "5d00b82ad389855c",
           "source": {
             "file": "dist/app.js",
-            "line": 379
+            "line": 399
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1526,
+            "line": 1556,
             "effects": []
           },
           "effects": [],
@@ -3090,7 +3111,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 379,
+          "line": 399,
           "owner": "diagnosisFields",
           "kind": "input",
           "target": "mbti",
@@ -3099,11 +3120,11 @@
           "id": "a530a725380cbc1c",
           "source": {
             "file": "dist/app.js",
-            "line": 379
+            "line": 399
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1526,
+            "line": 1556,
             "effects": []
           },
           "effects": [],
@@ -3111,7 +3132,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 379,
+          "line": 399,
           "owner": "diagnosisFields",
           "kind": "input",
           "target": null,
@@ -3120,11 +3141,11 @@
           "id": "a5217ba5052ebbe8",
           "source": {
             "file": "dist/app.js",
-            "line": 379
+            "line": 399
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1526,
+            "line": 1556,
             "effects": []
           },
           "effects": [],
@@ -3132,7 +3153,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 391,
+          "line": 411,
           "owner": "diagnosisView",
           "kind": "navigation",
           "target": null,
@@ -3141,7 +3162,7 @@
           "id": "5327210d8bb30622",
           "source": {
             "file": "dist/app.js",
-            "line": 391
+            "line": 411
           },
           "handler": null,
           "effects": [],
@@ -3149,7 +3170,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 391,
+          "line": 411,
           "owner": "diagnosisView",
           "kind": "navigation",
           "target": "correction",
@@ -3158,7 +3179,7 @@
           "id": "6fb0f86a930f6a19",
           "source": {
             "file": "dist/app.js",
-            "line": 391
+            "line": 411
           },
           "handler": null,
           "effects": [],
@@ -3166,7 +3187,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 391,
+          "line": 411,
           "owner": "diagnosisView",
           "kind": "form",
           "target": "diagnosis",
@@ -3175,11 +3196,11 @@
           "id": "d566f9db84689971",
           "source": {
             "file": "dist/app.js",
-            "line": 391
+            "line": 411
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1360,
+            "line": 1390,
             "effects": [
               "validateDiagnosis"
             ]
@@ -3191,7 +3212,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 391,
+          "line": 411,
           "owner": "diagnosisView",
           "kind": "navigation",
           "target": "panda",
@@ -3200,7 +3221,7 @@
           "id": "138894a6e5cad906",
           "source": {
             "file": "dist/app.js",
-            "line": 391
+            "line": 411
           },
           "handler": null,
           "effects": [],
@@ -3214,12 +3235,12 @@
       "fn": "diagnosisConfirmView",
       "source": {
         "file": "dist/app.js",
-        "line": 808
+        "line": 828
       },
       "ops": [
         {
           "file": "dist/app.js",
-          "line": 397,
+          "line": 417,
           "owner": "diagnosisConfirmView",
           "kind": "navigation",
           "target": "diagnosis",
@@ -3228,7 +3249,7 @@
           "id": "c3a0a4b444c45947",
           "source": {
             "file": "dist/app.js",
-            "line": 397
+            "line": 417
           },
           "handler": null,
           "effects": [],
@@ -3236,7 +3257,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 397,
+          "line": 417,
           "owner": "diagnosisConfirmView",
           "kind": "action",
           "target": "confirm-diagnosis",
@@ -3245,11 +3266,11 @@
           "id": "b373ed2b674ba973",
           "source": {
             "file": "dist/app.js",
-            "line": 397
+            "line": 417
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1011,
+            "line": 1041,
             "effects": [
               "confirmDiagnosis"
             ]
@@ -3267,12 +3288,12 @@
       "fn": "correctionView",
       "source": {
         "file": "dist/app.js",
-        "line": 808
+        "line": 828
       },
       "ops": [
         {
           "file": "dist/app.js",
-          "line": 400,
+          "line": 420,
           "owner": "correctionView",
           "kind": "navigation",
           "target": "diagnosis",
@@ -3281,7 +3302,7 @@
           "id": "51c6a39afa516ef2",
           "source": {
             "file": "dist/app.js",
-            "line": 400
+            "line": 420
           },
           "handler": null,
           "effects": [],
@@ -3289,7 +3310,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 400,
+          "line": 420,
           "owner": "correctionView",
           "kind": "form",
           "target": "correction",
@@ -3298,11 +3319,11 @@
           "id": "73be2afdf0a0054b",
           "source": {
             "file": "dist/app.js",
-            "line": 400
+            "line": 420
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1367,
+            "line": 1397,
             "effects": [
               "requestCorrection"
             ]
@@ -3320,12 +3341,12 @@
       "fn": "pandaView",
       "source": {
         "file": "dist/app.js",
-        "line": 808
+        "line": 828
       },
       "ops": [
         {
           "file": "dist/app.js",
-          "line": 403,
+          "line": 423,
           "owner": "pandaView",
           "kind": "navigation",
           "target": "diagnosis",
@@ -3334,7 +3355,7 @@
           "id": "ff173412c844ec6c",
           "source": {
             "file": "dist/app.js",
-            "line": 403
+            "line": 423
           },
           "handler": null,
           "effects": [],
@@ -3342,7 +3363,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 403,
+          "line": 423,
           "owner": "pandaView",
           "kind": "form",
           "target": "panda",
@@ -3351,11 +3372,11 @@
           "id": "f041194fd5cdb800",
           "source": {
             "file": "dist/app.js",
-            "line": 403
+            "line": 423
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1373,
+            "line": 1403,
             "effects": [
               "checkFailure"
             ]
@@ -3373,12 +3394,12 @@
       "fn": "settingsMenuView",
       "source": {
         "file": "dist/app.js",
-        "line": 808
+        "line": 828
       },
       "ops": [
         {
           "file": "dist/app.js",
-          "line": 648,
+          "line": 668,
           "owner": "settingsMenuView",
           "kind": "navigation",
           "target": "settings",
@@ -3387,7 +3408,7 @@
           "id": "e87a7ef2fe5d9ace",
           "source": {
             "file": "dist/app.js",
-            "line": 648
+            "line": 668
           },
           "handler": null,
           "effects": [],
@@ -3395,7 +3416,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 648,
+          "line": 668,
           "owner": "settingsMenuView",
           "kind": "navigation",
           "target": "profile",
@@ -3404,7 +3425,7 @@
           "id": "dc144a294bbe726e",
           "source": {
             "file": "dist/app.js",
-            "line": 648
+            "line": 668
           },
           "handler": null,
           "effects": [],
@@ -3412,7 +3433,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 648,
+          "line": 668,
           "owner": "settingsMenuView",
           "kind": "navigation",
           "target": "reviews",
@@ -3421,7 +3442,7 @@
           "id": "b012d65f4410d7de",
           "source": {
             "file": "dist/app.js",
-            "line": 648
+            "line": 668
           },
           "handler": null,
           "effects": [],
@@ -3429,7 +3450,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 648,
+          "line": 668,
           "owner": "settingsMenuView",
           "kind": "navigation",
           "target": "diagnosis",
@@ -3438,7 +3459,7 @@
           "id": "45ebb91513eb5793",
           "source": {
             "file": "dist/app.js",
-            "line": 648
+            "line": 668
           },
           "handler": null,
           "effects": [],
@@ -3446,7 +3467,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 648,
+          "line": 668,
           "owner": "settingsMenuView",
           "kind": "navigation",
           "target": "auth",
@@ -3455,7 +3476,7 @@
           "id": "36e5f1351fe919f1",
           "source": {
             "file": "dist/app.js",
-            "line": 648
+            "line": 668
           },
           "handler": null,
           "effects": [],
@@ -3463,7 +3484,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 648,
+          "line": 668,
           "owner": "settingsMenuView",
           "kind": "navigation",
           "target": "plans",
@@ -3472,7 +3493,7 @@
           "id": "e3ef5be69bc0eb77",
           "source": {
             "file": "dist/app.js",
-            "line": 648
+            "line": 668
           },
           "handler": null,
           "effects": [],
@@ -3480,7 +3501,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 648,
+          "line": 668,
           "owner": "settingsMenuView",
           "kind": "navigation",
           "target": "private",
@@ -3489,7 +3510,7 @@
           "id": "2b3c97d164007aad",
           "source": {
             "file": "dist/app.js",
-            "line": 648
+            "line": 668
           },
           "handler": null,
           "effects": [],
@@ -3497,7 +3518,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 648,
+          "line": 668,
           "owner": "settingsMenuView",
           "kind": "navigation",
           "target": "footprints",
@@ -3506,7 +3527,7 @@
           "id": "df8902cfa34eff24",
           "source": {
             "file": "dist/app.js",
-            "line": 648
+            "line": 668
           },
           "handler": null,
           "effects": [],
@@ -3514,7 +3535,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 648,
+          "line": 668,
           "owner": "settingsMenuView",
           "kind": "navigation",
           "target": "notifications",
@@ -3523,7 +3544,7 @@
           "id": "7849d0d9e0198661",
           "source": {
             "file": "dist/app.js",
-            "line": 648
+            "line": 668
           },
           "handler": null,
           "effects": [],
@@ -3531,7 +3552,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 648,
+          "line": 668,
           "owner": "settingsMenuView",
           "kind": "navigation",
           "target": "safety",
@@ -3540,7 +3561,7 @@
           "id": "58acf1f550d91f8e",
           "source": {
             "file": "dist/app.js",
-            "line": 648
+            "line": 668
           },
           "handler": null,
           "effects": [],
@@ -3548,7 +3569,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 648,
+          "line": 668,
           "owner": "settingsMenuView",
           "kind": "navigation",
           "target": "reports",
@@ -3557,7 +3578,7 @@
           "id": "11d3c234a9aa41dc",
           "source": {
             "file": "dist/app.js",
-            "line": 648
+            "line": 668
           },
           "handler": null,
           "effects": [],
@@ -3565,7 +3586,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 648,
+          "line": 668,
           "owner": "settingsMenuView",
           "kind": "navigation",
           "target": "account",
@@ -3574,7 +3595,7 @@
           "id": "0d841df666079374",
           "source": {
             "file": "dist/app.js",
-            "line": 648
+            "line": 668
           },
           "handler": null,
           "effects": [],
@@ -3582,7 +3603,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 648,
+          "line": 668,
           "owner": "settingsMenuView",
           "kind": "action",
           "target": "registration-open",
@@ -3591,11 +3612,11 @@
           "id": "240e1f53da7d6bd3",
           "source": {
             "file": "dist/app.js",
-            "line": 648
+            "line": 668
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 875,
+            "line": 905,
             "effects": []
           },
           "effects": [],
@@ -3609,12 +3630,12 @@
       "fn": "authView",
       "source": {
         "file": "dist/app.js",
-        "line": 808
+        "line": 828
       },
       "ops": [
         {
           "file": "dist/app.js",
-          "line": 652,
+          "line": 672,
           "owner": "authView",
           "kind": "navigation",
           "target": null,
@@ -3623,7 +3644,7 @@
           "id": "fe1921b69feb5116",
           "source": {
             "file": "dist/app.js",
-            "line": 652
+            "line": 672
           },
           "handler": null,
           "effects": [],
@@ -3631,7 +3652,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 652,
+          "line": 672,
           "owner": "authView",
           "kind": "form",
           "target": "link-auth",
@@ -3640,11 +3661,11 @@
           "id": "7fdb64a3eb91c478",
           "source": {
             "file": "dist/app.js",
-            "line": 652
+            "line": 672
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1339,
+            "line": 1369,
             "effects": [
               "startAuth"
             ]
@@ -3656,7 +3677,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 652,
+          "line": 672,
           "owner": "authView",
           "kind": "input",
           "target": "phone",
@@ -3665,11 +3686,11 @@
           "id": "d4d53a08c4a741a8",
           "source": {
             "file": "dist/app.js",
-            "line": 652
+            "line": 672
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1526,
+            "line": 1556,
             "effects": []
           },
           "effects": [],
@@ -3683,7 +3704,7 @@
       "fn": "plansView",
       "source": {
         "file": "dist/app.js",
-        "line": 808
+        "line": 828
       },
       "ops": [
         {
@@ -3701,7 +3722,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1172,
+            "line": 1202,
             "effects": []
           },
           "effects": [],
@@ -3715,12 +3736,12 @@
       "fn": "privateView",
       "source": {
         "file": "dist/app.js",
-        "line": 808
+        "line": 828
       },
       "ops": [
         {
           "file": "dist/app.js",
-          "line": 738,
+          "line": 758,
           "owner": "privateView",
           "kind": "navigation",
           "target": null,
@@ -3729,7 +3750,7 @@
           "id": "41c3850741bdeff1",
           "source": {
             "file": "dist/app.js",
-            "line": 738
+            "line": 758
           },
           "handler": null,
           "effects": [],
@@ -3737,7 +3758,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 738,
+          "line": 758,
           "owner": "privateView",
           "kind": "action",
           "target": "private-toggle",
@@ -3746,11 +3767,11 @@
           "id": "6a55aaae1ba16d53",
           "source": {
             "file": "dist/app.js",
-            "line": 738
+            "line": 758
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1221,
+            "line": 1251,
             "effects": [
               "setPrivate",
               "privateMode"
@@ -3770,12 +3791,12 @@
       "fn": "notificationsView",
       "source": {
         "file": "dist/app.js",
-        "line": 808
+        "line": 828
       },
       "ops": [
         {
           "file": "dist/app.js",
-          "line": 784,
+          "line": 804,
           "owner": "notificationsView",
           "kind": "navigation",
           "target": null,
@@ -3784,7 +3805,7 @@
           "id": "012c5661dc7e2b23",
           "source": {
             "file": "dist/app.js",
-            "line": 784
+            "line": 804
           },
           "handler": null,
           "effects": [],
@@ -3792,7 +3813,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 784,
+          "line": 804,
           "owner": "notificationsView",
           "kind": "form",
           "target": "notifications",
@@ -3801,11 +3822,11 @@
           "id": "ab84b8547bc1a80a",
           "source": {
             "file": "dist/app.js",
-            "line": 784
+            "line": 804
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1422,
+            "line": 1452,
             "effects": [
               "checkFailure"
             ]
@@ -3817,7 +3838,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 784,
+          "line": 804,
           "owner": "notificationsView",
           "kind": "input",
           "target": null,
@@ -3826,11 +3847,11 @@
           "id": "5c31cc0ba751d0fd",
           "source": {
             "file": "dist/app.js",
-            "line": 784
+            "line": 804
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1526,
+            "line": 1556,
             "effects": []
           },
           "effects": [],
@@ -3838,7 +3859,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 784,
+          "line": 804,
           "owner": "notificationsView",
           "kind": "input",
           "target": "footprint",
@@ -3847,11 +3868,11 @@
           "id": "89f201442f48bf44",
           "source": {
             "file": "dist/app.js",
-            "line": 784
+            "line": 804
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1526,
+            "line": 1556,
             "effects": []
           },
           "effects": [],
@@ -3859,7 +3880,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 784,
+          "line": 804,
           "owner": "notificationsView",
           "kind": "navigation",
           "target": "footprints",
@@ -3868,7 +3889,7 @@
           "id": "016b05cb248128e9",
           "source": {
             "file": "dist/app.js",
-            "line": 784
+            "line": 804
           },
           "handler": null,
           "effects": [],
@@ -3876,7 +3897,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 784,
+          "line": 804,
           "owner": "notificationsView",
           "kind": "navigation",
           "target": "discover",
@@ -3885,7 +3906,7 @@
           "id": "0c752883f5217d4f",
           "source": {
             "file": "dist/app.js",
-            "line": 784
+            "line": 804
           },
           "handler": null,
           "effects": [],
@@ -3893,7 +3914,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 784,
+          "line": 804,
           "owner": "notificationsView",
           "kind": "action",
           "target": "chat",
@@ -3902,11 +3923,11 @@
           "id": "b33b976eafa256ee",
           "source": {
             "file": "dist/app.js",
-            "line": 784
+            "line": 804
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1067,
+            "line": 1097,
             "effects": []
           },
           "effects": [],
@@ -3920,12 +3941,12 @@
       "fn": "safetyView",
       "source": {
         "file": "dist/app.js",
-        "line": 808
+        "line": 828
       },
       "ops": [
         {
           "file": "dist/app.js",
-          "line": 787,
+          "line": 807,
           "owner": "safetyView",
           "kind": "navigation",
           "target": null,
@@ -3934,7 +3955,7 @@
           "id": "d4f0c0e339d23576",
           "source": {
             "file": "dist/app.js",
-            "line": 787
+            "line": 807
           },
           "handler": null,
           "effects": [],
@@ -3942,7 +3963,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 787,
+          "line": 807,
           "owner": "safetyView",
           "kind": "action",
           "target": "unhide",
@@ -3951,11 +3972,11 @@
           "id": "5ebacb4a3dc5efbc",
           "source": {
             "file": "dist/app.js",
-            "line": 787
+            "line": 807
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1120,
+            "line": 1150,
             "effects": [
               "unhide"
             ]
@@ -3967,7 +3988,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 789,
+          "line": 809,
           "owner": "safetyView",
           "kind": "navigation",
           "target": "evidence",
@@ -3976,7 +3997,7 @@
           "id": "5ebafc9c9d89f2b7",
           "source": {
             "file": "dist/app.js",
-            "line": 789
+            "line": 809
           },
           "handler": null,
           "effects": [],
@@ -3990,12 +4011,12 @@
       "fn": "evidenceView",
       "source": {
         "file": "dist/app.js",
-        "line": 808
+        "line": 828
       },
       "ops": [
         {
           "file": "dist/app.js",
-          "line": 793,
+          "line": 813,
           "owner": "evidenceView",
           "kind": "navigation",
           "target": "safety",
@@ -4004,7 +4025,7 @@
           "id": "e4b477b9204cc565",
           "source": {
             "file": "dist/app.js",
-            "line": 793
+            "line": 813
           },
           "handler": null,
           "effects": [],
@@ -4012,7 +4033,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 793,
+          "line": 813,
           "owner": "evidenceView",
           "kind": "navigation",
           "target": "report",
@@ -4021,7 +4042,7 @@
           "id": "5358a9da8ea62fb9",
           "source": {
             "file": "dist/app.js",
-            "line": 793
+            "line": 813
           },
           "handler": null,
           "effects": [],
@@ -4035,12 +4056,12 @@
       "fn": "reportView",
       "source": {
         "file": "dist/app.js",
-        "line": 808
+        "line": 828
       },
       "ops": [
         {
           "file": "dist/app.js",
-          "line": 796,
+          "line": 816,
           "owner": "reportView",
           "kind": "navigation",
           "target": null,
@@ -4049,7 +4070,7 @@
           "id": "74c38edbe8cb053a",
           "source": {
             "file": "dist/app.js",
-            "line": 796
+            "line": 816
           },
           "handler": null,
           "effects": [],
@@ -4057,7 +4078,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 796,
+          "line": 816,
           "owner": "reportView",
           "kind": "form",
           "target": "report",
@@ -4066,11 +4087,11 @@
           "id": "ced8653051db3a68",
           "source": {
             "file": "dist/app.js",
-            "line": 796
+            "line": 816
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1428,
+            "line": 1458,
             "effects": [
               "report"
             ]
@@ -4082,7 +4103,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 796,
+          "line": 816,
           "owner": "reportView",
           "kind": "input",
           "target": "reason",
@@ -4091,11 +4112,11 @@
           "id": "737d59398ec43b31",
           "source": {
             "file": "dist/app.js",
-            "line": 796
+            "line": 816
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1526,
+            "line": 1556,
             "effects": []
           },
           "effects": [],
@@ -4109,12 +4130,12 @@
       "fn": "reportsView",
       "source": {
         "file": "dist/app.js",
-        "line": 808
+        "line": 828
       },
       "ops": [
         {
           "file": "dist/app.js",
-          "line": 799,
+          "line": 819,
           "owner": "reportsView",
           "kind": "navigation",
           "target": null,
@@ -4123,7 +4144,7 @@
           "id": "569c663e5068c431",
           "source": {
             "file": "dist/app.js",
-            "line": 799
+            "line": 819
           },
           "handler": null,
           "effects": [],
@@ -4131,7 +4152,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 799,
+          "line": 819,
           "owner": "reportsView",
           "kind": "form",
           "target": "appeal",
@@ -4140,11 +4161,11 @@
           "id": "366eaf922f15c636",
           "source": {
             "file": "dist/app.js",
-            "line": 799
+            "line": 819
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1435,
+            "line": 1465,
             "effects": [
               "appeal"
             ]
@@ -4156,7 +4177,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 799,
+          "line": 819,
           "owner": "reportsView",
           "kind": "input",
           "target": "reason",
@@ -4165,11 +4186,11 @@
           "id": "925d02991a801064",
           "source": {
             "file": "dist/app.js",
-            "line": 799
+            "line": 819
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1526,
+            "line": 1556,
             "effects": []
           },
           "effects": [],
@@ -4183,12 +4204,12 @@
       "fn": "accountView",
       "source": {
         "file": "dist/app.js",
-        "line": 808
+        "line": 828
       },
       "ops": [
         {
           "file": "dist/app.js",
-          "line": 802,
+          "line": 822,
           "owner": "accountView",
           "kind": "navigation",
           "target": null,
@@ -4197,7 +4218,7 @@
           "id": "a1c517229d280af4",
           "source": {
             "file": "dist/app.js",
-            "line": 802
+            "line": 822
           },
           "handler": null,
           "effects": [],
@@ -4205,7 +4226,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 802,
+          "line": 822,
           "owner": "accountView",
           "kind": "action",
           "target": "withdraw-confirm",
@@ -4214,11 +4235,11 @@
           "id": "7c2226a0f79b6ace",
           "source": {
             "file": "dist/app.js",
-            "line": 802
+            "line": 822
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1257,
+            "line": 1287,
             "effects": []
           },
           "effects": [],
@@ -4226,7 +4247,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 802,
+          "line": 822,
           "owner": "accountView",
           "kind": "navigation",
           "target": "reports",
@@ -4235,7 +4256,7 @@
           "id": "fe1d4bc4e007702f",
           "source": {
             "file": "dist/app.js",
-            "line": 802
+            "line": 822
           },
           "handler": null,
           "effects": [],
@@ -4250,7 +4271,7 @@
       "ops": [
         {
           "file": "dist/app.js",
-          "line": 111,
+          "line": 112,
           "owner": "selectMessageSection",
           "kind": "action",
           "target": "message-section",
@@ -4259,11 +4280,11 @@
           "id": "4c1e1ab9b36e88d4",
           "source": {
             "file": "dist/app.js",
-            "line": 111
+            "line": 112
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1064,
+            "line": 1094,
             "effects": []
           },
           "effects": [],
@@ -4271,7 +4292,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 271,
+          "line": 274,
           "owner": "modal",
           "kind": "action",
           "target": "close",
@@ -4280,11 +4301,11 @@
           "id": "cd287063d4c6ca5a",
           "source": {
             "file": "dist/app.js",
-            "line": 271
+            "line": 274
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 928,
+            "line": 958,
             "effects": []
           },
           "effects": [],
@@ -4292,7 +4313,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 291,
+          "line": 294,
           "owner": "actorSwitch",
           "kind": "transition",
           "target": null,
@@ -4301,7 +4322,7 @@
           "id": "27b1e4f2d8a6fe12",
           "source": {
             "file": "dist/app.js",
-            "line": 291
+            "line": 294
           },
           "handler": null,
           "effects": [],
@@ -4309,7 +4330,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 299,
+          "line": 302,
           "owner": "postAuth",
           "kind": "transition",
           "target": null,
@@ -4318,7 +4339,7 @@
           "id": "91666a1df0658790",
           "source": {
             "file": "dist/app.js",
-            "line": 299
+            "line": 302
           },
           "handler": null,
           "effects": [],
@@ -4326,7 +4347,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 307,
+          "line": 310,
           "owner": "openChat",
           "kind": "transition",
           "target": "chat",
@@ -4335,11 +4356,11 @@
           "id": "e4a500e8128a2e4e",
           "source": {
             "file": "dist/app.js",
-            "line": 307
+            "line": 310
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1067,
+            "line": 1097,
             "effects": []
           },
           "effects": [],
@@ -4347,7 +4368,49 @@
         },
         {
           "file": "dist/app.js",
-          "line": 360,
+          "line": 326,
+          "owner": "coverView",
+          "kind": "action",
+          "target": "go",
+          "label": "ボタン go",
+          "dynamic": false,
+          "id": "e97bc0e12d445ea5",
+          "source": {
+            "file": "dist/app.js",
+            "line": 326
+          },
+          "handler": {
+            "file": "dist/app.js",
+            "line": 970,
+            "effects": []
+          },
+          "effects": [],
+          "group": "shared"
+        },
+        {
+          "file": "dist/app.js",
+          "line": 328,
+          "owner": "coverView",
+          "kind": "action",
+          "target": "go",
+          "label": "ボタン go",
+          "dynamic": false,
+          "id": "e97bc0e12d445ea5",
+          "source": {
+            "file": "dist/app.js",
+            "line": 328
+          },
+          "handler": {
+            "file": "dist/app.js",
+            "line": 970,
+            "effects": []
+          },
+          "effects": [],
+          "group": "shared"
+        },
+        {
+          "file": "dist/app.js",
+          "line": 380,
           "owner": "optionalControl",
           "kind": "input",
           "target": null,
@@ -4356,11 +4419,11 @@
           "id": "7d3f019fe798e72f",
           "source": {
             "file": "dist/app.js",
-            "line": 360
+            "line": 380
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1526,
+            "line": 1556,
             "effects": []
           },
           "effects": [],
@@ -4368,7 +4431,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 686,
+          "line": 706,
           "owner": "setPage",
           "kind": "action",
           "target": "plan-benefit",
@@ -4377,11 +4440,11 @@
           "id": "5e65220d88544915",
           "source": {
             "file": "dist/app.js",
-            "line": 686
+            "line": 706
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1179,
+            "line": 1209,
             "effects": []
           },
           "effects": [],
@@ -4389,7 +4452,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 728,
+          "line": 748,
           "owner": "showPurchaseWarning",
           "kind": "action",
           "target": "premium-warning-accept",
@@ -4398,11 +4461,11 @@
           "id": "910ee87859f080c4",
           "source": {
             "file": "dist/app.js",
-            "line": 728
+            "line": 748
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1188,
+            "line": 1218,
             "effects": []
           },
           "effects": [],
@@ -4410,7 +4473,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 728,
+          "line": 748,
           "owner": "showPurchaseWarning",
           "kind": "action",
           "target": "plan-kind",
@@ -4419,11 +4482,11 @@
           "id": "6521c71f0c498b93",
           "source": {
             "file": "dist/app.js",
-            "line": 728
+            "line": 748
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1172,
+            "line": 1202,
             "effects": []
           },
           "effects": [],
@@ -4431,7 +4494,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 728,
+          "line": 748,
           "owner": "showPurchaseWarning",
           "kind": "action",
           "target": "plan-cancel",
@@ -4440,11 +4503,11 @@
           "id": "5162f97b2c9004ac",
           "source": {
             "file": "dist/app.js",
-            "line": 728
+            "line": 748
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1185,
+            "line": 1215,
             "effects": []
           },
           "effects": [],
@@ -4452,7 +4515,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 735,
+          "line": 755,
           "owner": "showPurchaseConfirmation",
           "kind": "action",
           "target": "purchase",
@@ -4461,11 +4524,11 @@
           "id": "225600d6f1efb88b",
           "source": {
             "file": "dist/app.js",
-            "line": 735
+            "line": 755
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1204,
+            "line": 1234,
             "effects": [
               "purchase"
             ]
@@ -4477,7 +4540,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 735,
+          "line": 755,
           "owner": "showPurchaseConfirmation",
           "kind": "action",
           "target": "plan-cancel",
@@ -4486,11 +4549,11 @@
           "id": "107c038366afb94d",
           "source": {
             "file": "dist/app.js",
-            "line": 735
+            "line": 755
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1185,
+            "line": 1215,
             "effects": []
           },
           "effects": [],
@@ -4498,7 +4561,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 806,
+          "line": 826,
           "owner": "restrictedView",
           "kind": "action",
           "target": "reregister",
@@ -4507,11 +4570,11 @@
           "id": "4b70836cb0e07045",
           "source": {
             "file": "dist/app.js",
-            "line": 806
+            "line": 826
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1265,
+            "line": 1295,
             "effects": [
               "reregister"
             ]
@@ -4523,7 +4586,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 806,
+          "line": 826,
           "owner": "restrictedView",
           "kind": "form",
           "target": "appeal",
@@ -4532,11 +4595,11 @@
           "id": "fd2c4a3ea34a5ca0",
           "source": {
             "file": "dist/app.js",
-            "line": 806
+            "line": 826
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1435,
+            "line": 1465,
             "effects": [
               "appeal"
             ]
@@ -4548,7 +4611,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 806,
+          "line": 826,
           "owner": "restrictedView",
           "kind": "input",
           "target": "reason",
@@ -4557,11 +4620,11 @@
           "id": "a4a27a9608e92a34",
           "source": {
             "file": "dist/app.js",
-            "line": 806
+            "line": 826
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1526,
+            "line": 1556,
             "effects": []
           },
           "effects": [],
@@ -4569,7 +4632,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 806,
+          "line": 826,
           "owner": "restrictedView",
           "kind": "action",
           "target": "logout",
@@ -4578,11 +4641,11 @@
           "id": "404135ca1bf77521",
           "source": {
             "file": "dist/app.js",
-            "line": 806
+            "line": 826
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 956,
+            "line": 986,
             "effects": []
           },
           "effects": [],
@@ -4590,7 +4653,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 813,
+          "line": 833,
           "owner": "testScenarioPanel",
           "kind": "input",
           "target": "test-scenario",
@@ -4599,11 +4662,11 @@
           "id": "b51de91c662b256a",
           "source": {
             "file": "dist/app.js",
-            "line": 813
+            "line": 833
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1526,
+            "line": 1556,
             "effects": []
           },
           "effects": [],
@@ -4611,7 +4674,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 813,
+          "line": 833,
           "owner": "testScenarioPanel",
           "kind": "action",
           "target": "run-test-scenario",
@@ -4620,7 +4683,7 @@
           "id": "47bce2b06a49cc1b",
           "source": {
             "file": "dist/app.js",
-            "line": 813
+            "line": 833
           },
           "handler": null,
           "effects": [],
@@ -4628,7 +4691,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 816,
+          "line": 836,
           "owner": "testPanel",
           "kind": "action",
           "target": "time",
@@ -4637,11 +4700,11 @@
           "id": "e8ef7061afab2d59",
           "source": {
             "file": "dist/app.js",
-            "line": 816
+            "line": 836
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 979,
+            "line": 1009,
             "effects": [
               "advance"
             ]
@@ -4653,7 +4716,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 816,
+          "line": 836,
           "owner": "testPanel",
           "kind": "input",
           "target": "auth-outcome",
@@ -4662,11 +4725,11 @@
           "id": "38c196d57ed80205",
           "source": {
             "file": "dist/app.js",
-            "line": 816
+            "line": 836
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1526,
+            "line": 1556,
             "effects": []
           },
           "effects": [],
@@ -4674,7 +4737,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 816,
+          "line": 836,
           "owner": "testPanel",
           "kind": "action",
           "target": "correction-result",
@@ -4683,11 +4746,11 @@
           "id": "c60139b0b18f981c",
           "source": {
             "file": "dist/app.js",
-            "line": 816
+            "line": 836
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1018,
+            "line": 1048,
             "effects": [
               "decideCorrection"
             ]
@@ -4699,7 +4762,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 816,
+          "line": 836,
           "owner": "testPanel",
           "kind": "action",
           "target": "seed-like",
@@ -4708,11 +4771,11 @@
           "id": "27d3ab9c5ad31bb0",
           "source": {
             "file": "dist/app.js",
-            "line": 816
+            "line": 836
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1225,
+            "line": 1255,
             "effects": [
               "eligible",
               "canView",
@@ -4734,7 +4797,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 816,
+          "line": 836,
           "owner": "testPanel",
           "kind": "action",
           "target": "reply-like",
@@ -4743,11 +4806,11 @@
           "id": "9c2ad038fca7c87c",
           "source": {
             "file": "dist/app.js",
-            "line": 816
+            "line": 836
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1233,
+            "line": 1263,
             "effects": [
               "outgoing",
               "acceptLike"
@@ -4761,7 +4824,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 816,
+          "line": 836,
           "owner": "testPanel",
           "kind": "action",
           "target": "seed-footprint",
@@ -4770,11 +4833,11 @@
           "id": "c32a80c744ed67e8",
           "source": {
             "file": "dist/app.js",
-            "line": 816
+            "line": 836
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1241,
+            "line": 1271,
             "effects": [
               "canView",
               "visit"
@@ -4788,7 +4851,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 816,
+          "line": 836,
           "owner": "testPanel",
           "kind": "action",
           "target": "seed-notification",
@@ -4797,11 +4860,11 @@
           "id": "f76d6c66ab875fb6",
           "source": {
             "file": "dist/app.js",
-            "line": 816
+            "line": 836
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1249,
+            "line": 1279,
             "effects": [
               "discover",
               "emit"
@@ -4815,7 +4878,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 816,
+          "line": 836,
           "owner": "testPanel",
           "kind": "input",
           "target": "account-state",
@@ -4824,11 +4887,11 @@
           "id": "50bec3a9ad6dcd4d",
           "source": {
             "file": "dist/app.js",
-            "line": 816
+            "line": 836
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1526,
+            "line": 1556,
             "effects": []
           },
           "effects": [],
@@ -4836,7 +4899,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 819,
+          "line": 839,
           "owner": "testPanel",
           "kind": "action",
           "target": "reset",
@@ -4845,11 +4908,11 @@
           "id": "a7f378f04107908d",
           "source": {
             "file": "dist/app.js",
-            "line": 819
+            "line": 839
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 967,
+            "line": 997,
             "effects": []
           },
           "effects": [],
@@ -4857,7 +4920,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 830,
+          "line": 860,
           "owner": "render",
           "kind": "action",
           "target": "registration-exit",
@@ -4866,11 +4929,11 @@
           "id": "68d25e0c5fd4dacf",
           "source": {
             "file": "dist/app.js",
-            "line": 830
+            "line": 860
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 883,
+            "line": 913,
             "effects": []
           },
           "effects": [],
@@ -4878,7 +4941,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 849,
+          "line": 879,
           "owner": "render",
           "kind": "navigation",
           "target": null,
@@ -4887,7 +4950,7 @@
           "id": "bc5d3969cd42cc34",
           "source": {
             "file": "dist/app.js",
-            "line": 849
+            "line": 879
           },
           "handler": null,
           "effects": [],
@@ -4895,7 +4958,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 856,
+          "line": 886,
           "owner": "render",
           "kind": "action",
           "target": "logout",
@@ -4904,11 +4967,11 @@
           "id": "819545f4e0f4f455",
           "source": {
             "file": "dist/app.js",
-            "line": 856
+            "line": 886
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 956,
+            "line": 986,
             "effects": []
           },
           "effects": [],
@@ -4916,7 +4979,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 856,
+          "line": 886,
           "owner": "render",
           "kind": "action",
           "target": "go",
@@ -4925,11 +4988,11 @@
           "id": "df33d0d502b7d655",
           "source": {
             "file": "dist/app.js",
-            "line": 856
+            "line": 886
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 940,
+            "line": 970,
             "effects": []
           },
           "effects": [],
@@ -4937,7 +5000,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 856,
+          "line": 886,
           "owner": "render",
           "kind": "action",
           "target": "home",
@@ -4946,11 +5009,11 @@
           "id": "3bbbd2ed6854f008",
           "source": {
             "file": "dist/app.js",
-            "line": 856
+            "line": 886
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 936,
+            "line": 966,
             "effects": []
           },
           "effects": [],
@@ -4958,7 +5021,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 878,
+          "line": 908,
           "owner": "action",
           "kind": "transition",
           "target": "registration-demo",
@@ -4967,7 +5030,7 @@
           "id": "b3f1fbb1d083cada",
           "source": {
             "file": "dist/app.js",
-            "line": 878
+            "line": 908
           },
           "handler": null,
           "effects": [],
@@ -4975,7 +5038,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 888,
+          "line": 918,
           "owner": "action",
           "kind": "transition",
           "target": null,
@@ -4984,7 +5047,7 @@
           "id": "874028191bef8b34",
           "source": {
             "file": "dist/app.js",
-            "line": 888
+            "line": 918
           },
           "handler": null,
           "effects": [],
@@ -4992,7 +5055,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 937,
+          "line": 967,
           "owner": "action",
           "kind": "transition",
           "target": null,
@@ -5001,7 +5064,7 @@
           "id": "874028191bef8b34",
           "source": {
             "file": "dist/app.js",
-            "line": 937
+            "line": 967
           },
           "handler": null,
           "effects": [],
@@ -5009,7 +5072,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 946,
+          "line": 976,
           "owner": "action",
           "kind": "transition",
           "target": null,
@@ -5018,7 +5081,7 @@
           "id": "874028191bef8b34",
           "source": {
             "file": "dist/app.js",
-            "line": 946
+            "line": 976
           },
           "handler": null,
           "effects": [],
@@ -5026,7 +5089,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 964,
+          "line": 994,
           "owner": "action",
           "kind": "transition",
           "target": "start",
@@ -5035,7 +5098,7 @@
           "id": "92fff09b54ffded3",
           "source": {
             "file": "dist/app.js",
-            "line": 964
+            "line": 994
           },
           "handler": null,
           "effects": [],
@@ -5043,7 +5106,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 968,
+          "line": 998,
           "owner": "action",
           "kind": "action",
           "target": "confirm-reset",
@@ -5052,11 +5115,11 @@
           "id": "244a560fcd51ba3d",
           "source": {
             "file": "dist/app.js",
-            "line": 968
+            "line": 998
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 971,
+            "line": 1001,
             "effects": [
               "reset"
             ]
@@ -5068,7 +5131,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 976,
+          "line": 1006,
           "owner": "action",
           "kind": "transition",
           "target": "start",
@@ -5077,7 +5140,7 @@
           "id": "92fff09b54ffded3",
           "source": {
             "file": "dist/app.js",
-            "line": 976
+            "line": 1006
           },
           "handler": null,
           "effects": [],
@@ -5085,7 +5148,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 998,
+          "line": 1028,
           "owner": "action",
           "kind": "transition",
           "target": "reviews",
@@ -5094,7 +5157,7 @@
           "id": "3794b58bc4d4af6e",
           "source": {
             "file": "dist/app.js",
-            "line": 998
+            "line": 1028
           },
           "handler": null,
           "effects": [],
@@ -5102,7 +5165,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 1004,
+          "line": 1034,
           "owner": "action",
           "kind": "transition",
           "target": null,
@@ -5111,7 +5174,7 @@
           "id": "874028191bef8b34",
           "source": {
             "file": "dist/app.js",
-            "line": 1004
+            "line": 1034
           },
           "handler": null,
           "effects": [],
@@ -5119,7 +5182,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 1015,
+          "line": 1045,
           "owner": "action",
           "kind": "transition",
           "target": "discover",
@@ -5128,7 +5191,7 @@
           "id": "f8462541238b084d",
           "source": {
             "file": "dist/app.js",
-            "line": 1015
+            "line": 1045
           },
           "handler": null,
           "effects": [],
@@ -5136,7 +5199,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 1029,
+          "line": 1059,
           "owner": "action",
           "kind": "transition",
           "target": "detail",
@@ -5145,11 +5208,11 @@
           "id": "d8a3421c7ffbc436",
           "source": {
             "file": "dist/app.js",
-            "line": 1029
+            "line": 1059
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1026,
+            "line": 1056,
             "effects": [
               "visit"
             ]
@@ -5161,7 +5224,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 1061,
+          "line": 1091,
           "owner": "action",
           "kind": "transition",
           "target": null,
@@ -5170,7 +5233,7 @@
           "id": "874028191bef8b34",
           "source": {
             "file": "dist/app.js",
-            "line": 1061
+            "line": 1091
           },
           "handler": null,
           "effects": [],
@@ -5178,7 +5241,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 1112,
+          "line": 1142,
           "owner": "action",
           "kind": "action",
           "target": "confirm-hide",
@@ -5187,11 +5250,11 @@
           "id": "93e8fca2fb7e6e31",
           "source": {
             "file": "dist/app.js",
-            "line": 1112
+            "line": 1142
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1114,
+            "line": 1144,
             "effects": [
               "hide"
             ]
@@ -5203,7 +5266,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 1117,
+          "line": 1147,
           "owner": "action",
           "kind": "transition",
           "target": "messages",
@@ -5212,7 +5275,7 @@
           "id": "94b5b7f376371899",
           "source": {
             "file": "dist/app.js",
-            "line": 1117
+            "line": 1147
           },
           "handler": null,
           "effects": [],
@@ -5220,7 +5283,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 1125,
+          "line": 1155,
           "owner": "action",
           "kind": "action",
           "target": "confirm-block",
@@ -5229,11 +5292,11 @@
           "id": "eef298d9558e30b3",
           "source": {
             "file": "dist/app.js",
-            "line": 1125
+            "line": 1155
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1150,
+            "line": 1180,
             "effects": [
               "block"
             ]
@@ -5245,7 +5308,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 1129,
+          "line": 1159,
           "owner": "action",
           "kind": "action",
           "target": "confirm-message-block",
@@ -5254,11 +5317,11 @@
           "id": "ca2bca171060e5f6",
           "source": {
             "file": "dist/app.js",
-            "line": 1129
+            "line": 1159
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1131,
+            "line": 1161,
             "effects": [
               "pendingMessageApproval",
               "conversation",
@@ -5274,7 +5337,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 1146,
+          "line": 1176,
           "owner": "action",
           "kind": "transition",
           "target": "messages",
@@ -5283,7 +5346,7 @@
           "id": "94b5b7f376371899",
           "source": {
             "file": "dist/app.js",
-            "line": 1146
+            "line": 1176
           },
           "handler": null,
           "effects": [],
@@ -5291,7 +5354,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 1153,
+          "line": 1183,
           "owner": "action",
           "kind": "transition",
           "target": "safety",
@@ -5300,7 +5363,7 @@
           "id": "c53af584198efb18",
           "source": {
             "file": "dist/app.js",
-            "line": 1153
+            "line": 1183
           },
           "handler": null,
           "effects": [],
@@ -5308,7 +5371,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 1258,
+          "line": 1288,
           "owner": "action",
           "kind": "action",
           "target": "withdraw",
@@ -5317,11 +5380,11 @@
           "id": "0991dd6ded7afb66",
           "source": {
             "file": "dist/app.js",
-            "line": 1258
+            "line": 1288
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1260,
+            "line": 1290,
             "effects": [
               "withdraw"
             ]
@@ -5333,7 +5396,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 1263,
+          "line": 1293,
           "owner": "action",
           "kind": "transition",
           "target": "account",
@@ -5342,7 +5405,7 @@
           "id": "490c1d34ca6e9b1c",
           "source": {
             "file": "dist/app.js",
-            "line": 1263
+            "line": 1293
           },
           "handler": null,
           "effects": [],
@@ -5350,7 +5413,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 1268,
+          "line": 1298,
           "owner": "action",
           "kind": "transition",
           "target": "login",
@@ -5359,7 +5422,7 @@
           "id": "52c6c171d036d7b6",
           "source": {
             "file": "dist/app.js",
-            "line": 1268
+            "line": 1298
           },
           "handler": null,
           "effects": [],
@@ -5367,7 +5430,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 1297,
+          "line": 1327,
           "owner": "submitForm",
           "kind": "transition",
           "target": "sms",
@@ -5376,7 +5439,7 @@
           "id": "a42c7c69a1d6428f",
           "source": {
             "file": "dist/app.js",
-            "line": 1297
+            "line": 1327
           },
           "handler": null,
           "effects": [],
@@ -5384,7 +5447,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 1346,
+          "line": 1376,
           "owner": "submitForm",
           "kind": "transition",
           "target": "sms",
@@ -5393,7 +5456,7 @@
           "id": "a42c7c69a1d6428f",
           "source": {
             "file": "dist/app.js",
-            "line": 1346
+            "line": 1376
           },
           "handler": null,
           "effects": [],
@@ -5401,7 +5464,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 1356,
+          "line": 1386,
           "owner": "submitForm",
           "kind": "transition",
           "target": null,
@@ -5410,7 +5473,7 @@
           "id": "0d4ab2d8ec2473b4",
           "source": {
             "file": "dist/app.js",
-            "line": 1356
+            "line": 1386
           },
           "handler": null,
           "effects": [],
@@ -5418,7 +5481,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 1364,
+          "line": 1394,
           "owner": "submitForm",
           "kind": "transition",
           "target": "diagnosis-confirm",
@@ -5427,7 +5490,7 @@
           "id": "4ea113f287eff17f",
           "source": {
             "file": "dist/app.js",
-            "line": 1364
+            "line": 1394
           },
           "handler": null,
           "effects": [],
@@ -5435,7 +5498,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 1369,
+          "line": 1399,
           "owner": "submitForm",
           "kind": "transition",
           "target": "diagnosis",
@@ -5444,7 +5507,7 @@
           "id": "09760e389ba06a9f",
           "source": {
             "file": "dist/app.js",
-            "line": 1369
+            "line": 1399
           },
           "handler": null,
           "effects": [],
@@ -5452,7 +5515,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 1382,
+          "line": 1412,
           "owner": "submitForm",
           "kind": "transition",
           "target": "diagnosis",
@@ -5461,7 +5524,7 @@
           "id": "09760e389ba06a9f",
           "source": {
             "file": "dist/app.js",
-            "line": 1382
+            "line": 1412
           },
           "handler": null,
           "effects": [],
@@ -5469,7 +5532,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 1431,
+          "line": 1461,
           "owner": "submitForm",
           "kind": "transition",
           "target": "reports",
@@ -5478,7 +5541,7 @@
           "id": "dfd936b651108098",
           "source": {
             "file": "dist/app.js",
-            "line": 1431
+            "line": 1461
           },
           "handler": null,
           "effects": [],
@@ -5486,7 +5549,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 1602,
+          "line": 1632,
           "owner": "共通",
           "kind": "action",
           "target": "message-section",
@@ -5495,11 +5558,11 @@
           "id": "027cddcb839b3d72",
           "source": {
             "file": "dist/app.js",
-            "line": 1602
+            "line": 1632
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1064,
+            "line": 1094,
             "effects": []
           },
           "effects": [],
@@ -5507,7 +5570,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 1687,
+          "line": 1717,
           "owner": "refreshRuntimeState",
           "kind": "action",
           "target": "message-section",
@@ -5516,11 +5579,11 @@
           "id": "9826a188b8f591c1",
           "source": {
             "file": "dist/app.js",
-            "line": 1687
+            "line": 1717
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1064,
+            "line": 1094,
             "effects": []
           },
           "effects": [],
@@ -5528,7 +5591,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 1689,
+          "line": 1719,
           "owner": "refreshRuntimeState",
           "kind": "action",
           "target": "message-section",
@@ -5537,11 +5600,11 @@
           "id": "9826a188b8f591c1",
           "source": {
             "file": "dist/app.js",
-            "line": 1689
+            "line": 1719
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1064,
+            "line": 1094,
             "effects": []
           },
           "effects": [],
@@ -5562,7 +5625,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1179,
+            "line": 1209,
             "effects": []
           },
           "effects": [],
@@ -5583,7 +5646,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1216,
+            "line": 1246,
             "effects": [
               "stopRenewal"
             ]
@@ -5608,7 +5671,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1193,
+            "line": 1223,
             "effects": [
               "subscription"
             ]
@@ -5633,7 +5696,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1193,
+            "line": 1223,
             "effects": [
               "subscription"
             ]
@@ -5905,12 +5968,12 @@
       "callers": [
         {
           "file": "dist/app.js",
-          "line": 46,
+          "line": 47,
           "owner": "共通"
         },
         {
           "file": "dist/app.js",
-          "line": 974,
+          "line": 1004,
           "owner": "action"
         }
       ]
@@ -5926,7 +5989,7 @@
       "callers": [
         {
           "file": "dist/app.js",
-          "line": 208,
+          "line": 209,
           "owner": "persist"
         },
         {
@@ -5952,7 +6015,7 @@
       "callers": [
         {
           "file": "dist/app.js",
-          "line": 36,
+          "line": 37,
           "owner": "共通"
         }
       ]
@@ -6038,7 +6101,7 @@
       "callers": [
         {
           "file": "dist/app.js",
-          "line": 176,
+          "line": 177,
           "owner": "accountSelect"
         }
       ]
@@ -6054,32 +6117,32 @@
       "callers": [
         {
           "file": "dist/app.js",
-          "line": 178,
+          "line": 179,
           "owner": "accountSelect"
         },
         {
           "file": "dist/app.js",
-          "line": 425,
+          "line": 445,
           "owner": "reviewsView"
         },
         {
           "file": "dist/app.js",
-          "line": 641,
+          "line": 661,
           "owner": "settingsView"
         },
         {
           "file": "dist/app.js",
-          "line": 816,
+          "line": 836,
           "owner": "testPanel"
         },
         {
           "file": "dist/app.js",
-          "line": 823,
+          "line": 843,
           "owner": "accountStateSnapshot"
         },
         {
           "file": "dist/app.js",
-          "line": 856,
+          "line": 886,
           "owner": "render"
         }
       ]
@@ -6095,7 +6158,7 @@
       "callers": [
         {
           "file": "dist/app.js",
-          "line": 278,
+          "line": 281,
           "owner": "actorSwitch"
         }
       ]
@@ -6151,12 +6214,12 @@
       "callers": [
         {
           "file": "dist/app.js",
-          "line": 333,
+          "line": 353,
           "owner": "faceReviewSummary"
         },
         {
           "file": "dist/app.js",
-          "line": 635,
+          "line": 655,
           "owner": "ownPhoto"
         }
       ]
@@ -6285,57 +6348,57 @@
       "callers": [
         {
           "file": "dist/app.js",
-          "line": 41,
+          "line": 42,
           "owner": "共通"
         },
         {
           "file": "dist/app.js",
-          "line": 54,
+          "line": 55,
           "owner": "me"
         },
         {
           "file": "dist/app.js",
-          "line": 54,
+          "line": 55,
           "owner": "peer"
         },
         {
           "file": "dist/app.js",
-          "line": 137,
+          "line": 138,
           "owner": "queueDisplayedMessageAcknowledgement"
         },
         {
           "file": "dist/app.js",
-          "line": 309,
+          "line": 312,
           "owner": "openChat"
         },
         {
           "file": "dist/app.js",
-          "line": 525,
+          "line": 545,
           "owner": "face"
         },
         {
           "file": "dist/app.js",
-          "line": 566,
+          "line": 586,
           "owner": "row"
         },
         {
           "file": "dist/app.js",
-          "line": 573,
+          "line": 593,
           "owner": "row"
         },
         {
           "file": "dist/app.js",
-          "line": 746,
+          "line": 766,
           "owner": "footprintsView"
         },
         {
           "file": "dist/app.js",
-          "line": 787,
+          "line": 807,
           "owner": "safetyView"
         },
         {
           "file": "dist/app.js",
-          "line": 818,
+          "line": 838,
           "owner": "testPanel"
         }
       ]
@@ -6351,27 +6414,27 @@
       "callers": [
         {
           "file": "dist/app.js",
-          "line": 598,
+          "line": 618,
           "owner": "chatView"
         },
         {
           "file": "dist/app.js",
-          "line": 669,
+          "line": 689,
           "owner": "openPlanDetails"
         },
         {
           "file": "dist/app.js",
-          "line": 846,
+          "line": 876,
           "owner": "render"
         },
         {
           "file": "dist/app.js",
-          "line": 854,
+          "line": 884,
           "owner": "render"
         },
         {
           "file": "dist/app.js",
-          "line": 1671,
+          "line": 1701,
           "owner": "quotaSnapshot"
         }
       ]
@@ -6407,27 +6470,27 @@
       "callers": [
         {
           "file": "dist/app.js",
-          "line": 41,
+          "line": 42,
           "owner": "共通"
         },
         {
           "file": "dist/app.js",
-          "line": 294,
+          "line": 297,
           "owner": "registrationDestination"
         },
         {
           "file": "dist/app.js",
-          "line": 521,
+          "line": 541,
           "owner": "discoverView"
         },
         {
           "file": "dist/app.js",
-          "line": 1226,
+          "line": 1256,
           "owner": "action"
         },
         {
           "file": "dist/app.js",
-          "line": 1294,
+          "line": 1324,
           "owner": "submitForm"
         }
       ]
@@ -6443,7 +6506,7 @@
       "callers": [
         {
           "file": "dist/app.js",
-          "line": 641,
+          "line": 661,
           "owner": "settingsView"
         }
       ]
@@ -6469,32 +6532,32 @@
       "callers": [
         {
           "file": "dist/app.js",
-          "line": 94,
-          "owner": "scoreText"
-        },
-        {
-          "file": "dist/app.js",
-          "line": 94,
+          "line": 95,
           "owner": "scoreText"
         },
         {
           "file": "dist/app.js",
           "line": 95,
+          "owner": "scoreText"
+        },
+        {
+          "file": "dist/app.js",
+          "line": 96,
           "owner": "scoreLabel"
         },
         {
           "file": "dist/app.js",
-          "line": 95,
+          "line": 96,
           "owner": "scoreLabel"
         },
         {
           "file": "dist/app.js",
-          "line": 521,
+          "line": 541,
           "owner": "discoverView"
         },
         {
           "file": "dist/app.js",
-          "line": 551,
+          "line": 571,
           "owner": "detailView"
         }
       ]
@@ -6520,7 +6583,7 @@
       "callers": [
         {
           "file": "dist/app.js",
-          "line": 559,
+          "line": 579,
           "owner": "compatibilityDetails"
         }
       ]
@@ -6546,7 +6609,7 @@
       "callers": [
         {
           "file": "dist/app.js",
-          "line": 521,
+          "line": 541,
           "owner": "discoverView"
         }
       ]
@@ -6562,12 +6625,12 @@
       "callers": [
         {
           "file": "dist/app.js",
-          "line": 665,
+          "line": 685,
           "owner": "plansView"
         },
         {
           "file": "dist/app.js",
-          "line": 1196,
+          "line": 1226,
           "owner": "action"
         }
       ]
@@ -6583,32 +6646,32 @@
       "callers": [
         {
           "file": "dist/app.js",
-          "line": 615,
+          "line": 635,
           "owner": "chatView"
         },
         {
           "file": "dist/app.js",
-          "line": 616,
+          "line": 636,
           "owner": "chatView"
         },
         {
           "file": "dist/app.js",
-          "line": 629,
+          "line": 649,
           "owner": "scheduleView"
         },
         {
           "file": "dist/app.js",
-          "line": 665,
+          "line": 685,
           "owner": "plansView"
         },
         {
           "file": "dist/app.js",
-          "line": 672,
+          "line": 692,
           "owner": "openPlanDetails"
         },
         {
           "file": "dist/app.js",
-          "line": 721,
+          "line": 741,
           "owner": "premiumWarningRequired"
         }
       ]
@@ -6624,7 +6687,7 @@
       "callers": [
         {
           "file": "dist/app.js",
-          "line": 665,
+          "line": 685,
           "owner": "plansView"
         }
       ]
@@ -6650,12 +6713,12 @@
       "callers": [
         {
           "file": "dist/app.js",
-          "line": 180,
+          "line": 181,
           "owner": "accountSelect"
         },
         {
           "file": "dist/app.js",
-          "line": 511,
+          "line": 531,
           "owner": "discoverView"
         }
       ]
@@ -6681,7 +6744,7 @@
       "callers": [
         {
           "file": "dist/app.js",
-          "line": 1207,
+          "line": 1237,
           "owner": "action"
         }
       ]
@@ -6697,7 +6760,7 @@
       "callers": [
         {
           "file": "dist/app.js",
-          "line": 1217,
+          "line": 1247,
           "owner": "action"
         }
       ]
@@ -6733,17 +6796,17 @@
       "callers": [
         {
           "file": "dist/app.js",
-          "line": 738,
+          "line": 758,
           "owner": "privateView"
         },
         {
           "file": "dist/app.js",
-          "line": 738,
+          "line": 758,
           "owner": "privateView"
         },
         {
           "file": "dist/app.js",
-          "line": 1222,
+          "line": 1252,
           "owner": "action"
         }
       ]
@@ -6759,7 +6822,7 @@
       "callers": [
         {
           "file": "dist/app.js",
-          "line": 1222,
+          "line": 1252,
           "owner": "action"
         }
       ]
@@ -6775,22 +6838,22 @@
       "callers": [
         {
           "file": "dist/app.js",
-          "line": 552,
+          "line": 572,
           "owner": "detailView"
         },
         {
           "file": "dist/app.js",
-          "line": 573,
+          "line": 593,
           "owner": "row"
         },
         {
           "file": "dist/app.js",
-          "line": 597,
+          "line": 617,
           "owner": "chatView"
         },
         {
           "file": "dist/app.js",
-          "line": 1226,
+          "line": 1256,
           "owner": "action"
         },
         {
@@ -6811,17 +6874,17 @@
       "callers": [
         {
           "file": "dist/app.js",
-          "line": 552,
+          "line": 572,
           "owner": "detailView"
         },
         {
           "file": "dist/app.js",
-          "line": 552,
+          "line": 572,
           "owner": "detailView"
         },
         {
           "file": "dist/app.js",
-          "line": 1226,
+          "line": 1256,
           "owner": "action"
         }
       ]
@@ -6837,37 +6900,37 @@
       "callers": [
         {
           "file": "dist/app.js",
-          "line": 521,
+          "line": 541,
           "owner": "discoverView"
         },
         {
           "file": "dist/app.js",
-          "line": 521,
+          "line": 541,
           "owner": "discoverView"
         },
         {
           "file": "dist/app.js",
-          "line": 521,
+          "line": 541,
           "owner": "discoverView"
         },
         {
           "file": "dist/app.js",
-          "line": 552,
+          "line": 572,
           "owner": "detailView"
         },
         {
           "file": "dist/app.js",
-          "line": 552,
+          "line": 572,
           "owner": "detailView"
         },
         {
           "file": "dist/app.js",
-          "line": 566,
+          "line": 586,
           "owner": "row"
         },
         {
           "file": "dist/app.js",
-          "line": 620,
+          "line": 640,
           "owner": "chatView"
         }
       ]
@@ -6883,7 +6946,7 @@
       "callers": [
         {
           "file": "dist/app.js",
-          "line": 598,
+          "line": 618,
           "owner": "chatView"
         }
       ]
@@ -6899,12 +6962,12 @@
       "callers": [
         {
           "file": "dist/app.js",
-          "line": 598,
+          "line": 618,
           "owner": "chatView"
         },
         {
           "file": "dist/app.js",
-          "line": 1226,
+          "line": 1256,
           "owner": "action"
         }
       ]
@@ -6930,42 +6993,42 @@
       "callers": [
         {
           "file": "dist/app.js",
-          "line": 547,
+          "line": 567,
           "owner": "detailView"
         },
         {
           "file": "dist/app.js",
-          "line": 566,
+          "line": 586,
           "owner": "row"
         },
         {
           "file": "dist/app.js",
-          "line": 574,
+          "line": 594,
           "owner": "row"
         },
         {
           "file": "dist/app.js",
-          "line": 600,
+          "line": 620,
           "owner": "chatView"
         },
         {
           "file": "dist/app.js",
-          "line": 623,
+          "line": 643,
           "owner": "chatView"
         },
         {
           "file": "dist/app.js",
-          "line": 787,
+          "line": 807,
           "owner": "safetyView"
         },
         {
           "file": "dist/app.js",
-          "line": 1226,
+          "line": 1256,
           "owner": "action"
         },
         {
           "file": "dist/app.js",
-          "line": 1242,
+          "line": 1272,
           "owner": "action"
         }
       ]
@@ -6991,7 +7054,7 @@
       "callers": [
         {
           "file": "dist/app.js",
-          "line": 521,
+          "line": 541,
           "owner": "discoverView"
         }
       ]
@@ -7017,7 +7080,7 @@
       "callers": [
         {
           "file": "dist/app.js",
-          "line": 521,
+          "line": 541,
           "owner": "discoverView"
         }
       ]
@@ -7033,17 +7096,17 @@
       "callers": [
         {
           "file": "dist/app.js",
-          "line": 62,
+          "line": 63,
           "owner": "button"
         },
         {
           "file": "dist/app.js",
-          "line": 1045,
+          "line": 1075,
           "owner": "action"
         },
         {
           "file": "dist/app.js",
-          "line": 1671,
+          "line": 1701,
           "owner": "quotaSnapshot"
         }
       ]
@@ -7079,7 +7142,7 @@
       "callers": [
         {
           "file": "dist/app.js",
-          "line": 510,
+          "line": 530,
           "owner": "discoverView"
         }
       ]
@@ -7095,12 +7158,12 @@
       "callers": [
         {
           "file": "dist/app.js",
-          "line": 510,
+          "line": 530,
           "owner": "discoverView"
         },
         {
           "file": "dist/app.js",
-          "line": 1387,
+          "line": 1417,
           "owner": "submitForm"
         }
       ]
@@ -7116,7 +7179,7 @@
       "callers": [
         {
           "file": "dist/app.js",
-          "line": 514,
+          "line": 534,
           "owner": "discoverView"
         }
       ]
@@ -7132,7 +7195,7 @@
       "callers": [
         {
           "file": "dist/app.js",
-          "line": 1389,
+          "line": 1419,
           "owner": "submitForm"
         }
       ]
@@ -7148,7 +7211,7 @@
       "callers": [
         {
           "file": "dist/app.js",
-          "line": 923,
+          "line": 953,
           "owner": "action"
         }
       ]
@@ -7164,12 +7227,12 @@
       "callers": [
         {
           "file": "dist/app.js",
-          "line": 1250,
+          "line": 1280,
           "owner": "action"
         },
         {
           "file": "dist/app.js",
-          "line": 1637,
+          "line": 1667,
           "owner": "共通"
         }
       ]
@@ -7185,7 +7248,7 @@
       "callers": [
         {
           "file": "dist/app.js",
-          "line": 514,
+          "line": 534,
           "owner": "discoverView"
         }
       ]
@@ -7211,7 +7274,7 @@
       "callers": [
         {
           "file": "dist/app.js",
-          "line": 567,
+          "line": 587,
           "owner": "likesView"
         }
       ]
@@ -7227,12 +7290,12 @@
       "callers": [
         {
           "file": "dist/app.js",
-          "line": 567,
+          "line": 587,
           "owner": "likesView"
         },
         {
           "file": "dist/app.js",
-          "line": 1234,
+          "line": 1264,
           "owner": "action"
         }
       ]
@@ -7328,12 +7391,12 @@
       "callers": [
         {
           "file": "dist/app.js",
-          "line": 1079,
+          "line": 1109,
           "owner": "action"
         },
         {
           "file": "dist/app.js",
-          "line": 1237,
+          "line": 1267,
           "owner": "action"
         },
         {
@@ -7354,7 +7417,7 @@
       "callers": [
         {
           "file": "dist/app.js",
-          "line": 1081,
+          "line": 1111,
           "owner": "action"
         }
       ]
@@ -7380,17 +7443,17 @@
       "callers": [
         {
           "file": "dist/app.js",
-          "line": 618,
+          "line": 638,
           "owner": "chatView"
         },
         {
           "file": "dist/app.js",
-          "line": 1128,
+          "line": 1158,
           "owner": "action"
         },
         {
           "file": "dist/app.js",
-          "line": 1133,
+          "line": 1163,
           "owner": "action"
         }
       ]
@@ -7406,7 +7469,7 @@
       "callers": [
         {
           "file": "dist/app.js",
-          "line": 1091,
+          "line": 1121,
           "owner": "action"
         }
       ]
@@ -7422,7 +7485,7 @@
       "callers": [
         {
           "file": "dist/app.js",
-          "line": 1093,
+          "line": 1123,
           "owner": "action"
         }
       ]
@@ -7438,12 +7501,12 @@
       "callers": [
         {
           "file": "dist/app.js",
-          "line": 1043,
+          "line": 1073,
           "owner": "action"
         },
         {
           "file": "dist/app.js",
-          "line": 1229,
+          "line": 1259,
           "owner": "action"
         },
         {
@@ -7464,7 +7527,7 @@
       "callers": [
         {
           "file": "dist/app.js",
-          "line": 1036,
+          "line": 1066,
           "owner": "action"
         }
       ]
@@ -7480,7 +7543,7 @@
       "callers": [
         {
           "file": "dist/app.js",
-          "line": 1352,
+          "line": 1382,
           "owner": "submitForm"
         }
       ]
@@ -7506,7 +7569,7 @@
       "callers": [
         {
           "file": "dist/app.js",
-          "line": 615,
+          "line": 635,
           "owner": "chatView"
         },
         {
@@ -7537,7 +7600,7 @@
       "callers": [
         {
           "file": "dist/app.js",
-          "line": 341,
+          "line": 361,
           "owner": "nonFaceReviewSummary"
         }
       ]
@@ -7553,7 +7616,7 @@
       "callers": [
         {
           "file": "dist/app.js",
-          "line": 541,
+          "line": 561,
           "owner": "publicNonFaceGallery"
         }
       ]
@@ -7569,7 +7632,7 @@
       "callers": [
         {
           "file": "dist/app.js",
-          "line": 1316,
+          "line": 1346,
           "owner": "submitForm"
         }
       ]
@@ -7585,7 +7648,7 @@
       "callers": [
         {
           "file": "dist/app.js",
-          "line": 1324,
+          "line": 1354,
           "owner": "submitForm"
         },
         {
@@ -7616,7 +7679,7 @@
       "callers": [
         {
           "file": "dist/app.js",
-          "line": 1333,
+          "line": 1363,
           "owner": "submitForm"
         }
       ]
@@ -7632,7 +7695,7 @@
       "callers": [
         {
           "file": "dist/app.js",
-          "line": 1310,
+          "line": 1340,
           "owner": "submitForm"
         },
         {
@@ -7653,7 +7716,7 @@
       "callers": [
         {
           "file": "dist/app.js",
-          "line": 1023,
+          "line": 1053,
           "owner": "action"
         }
       ]
@@ -7679,7 +7742,7 @@
       "callers": [
         {
           "file": "dist/app.js",
-          "line": 439,
+          "line": 459,
           "owner": "reviewsView"
         }
       ]
@@ -7695,12 +7758,12 @@
       "callers": [
         {
           "file": "dist/app.js",
-          "line": 370,
+          "line": 390,
           "owner": "profilePreviewView"
         },
         {
           "file": "dist/app.js",
-          "line": 527,
+          "line": 547,
           "owner": "publicProfileBody"
         }
       ]
@@ -7716,17 +7779,17 @@
       "callers": [
         {
           "file": "dist/app.js",
-          "line": 143,
+          "line": 144,
           "owner": "queueDisplayedMessageAcknowledgement"
         },
         {
           "file": "dist/app.js",
-          "line": 816,
+          "line": 836,
           "owner": "testPanel"
         },
         {
           "file": "dist/app.js",
-          "line": 1135,
+          "line": 1165,
           "owner": "action"
         },
         {
@@ -7747,17 +7810,17 @@
       "callers": [
         {
           "file": "dist/app.js",
-          "line": 613,
+          "line": 633,
           "owner": "chatView"
         },
         {
           "file": "dist/app.js",
-          "line": 817,
+          "line": 837,
           "owner": "testPanel"
         },
         {
           "file": "dist/app.js",
-          "line": 1105,
+          "line": 1135,
           "owner": "action"
         }
       ]
@@ -7783,7 +7846,7 @@
       "callers": [
         {
           "file": "dist/app.js",
-          "line": 122,
+          "line": 123,
           "owner": "refreshMessageCounts"
         }
       ]
@@ -7799,22 +7862,22 @@
       "callers": [
         {
           "file": "dist/app.js",
-          "line": 103,
+          "line": 104,
           "owner": "peerMessageSection"
         },
         {
           "file": "dist/app.js",
-          "line": 119,
+          "line": 120,
           "owner": "refreshMessageCounts"
         },
         {
           "file": "dist/app.js",
-          "line": 570,
+          "line": 590,
           "owner": "messagesView"
         },
         {
           "file": "dist/app.js",
-          "line": 856,
+          "line": 886,
           "owner": "render"
         }
       ]
@@ -7830,7 +7893,7 @@
       "callers": [
         {
           "file": "dist/app.js",
-          "line": 154,
+          "line": 155,
           "owner": "queueDisplayedMessageAcknowledgement"
         }
       ]
@@ -7846,7 +7909,7 @@
       "callers": [
         {
           "file": "dist/app.js",
-          "line": 157,
+          "line": 158,
           "owner": "queueDisplayedMessageAcknowledgement"
         }
       ]
@@ -7892,7 +7955,7 @@
       "callers": [
         {
           "file": "dist/app.js",
-          "line": 574,
+          "line": 594,
           "owner": "row"
         }
       ]
@@ -7928,7 +7991,7 @@
       "callers": [
         {
           "file": "dist/app.js",
-          "line": 577,
+          "line": 597,
           "owner": "row"
         }
       ]
@@ -7944,7 +8007,7 @@
       "callers": [
         {
           "file": "dist/app.js",
-          "line": 610,
+          "line": 630,
           "owner": "chatView"
         }
       ]
@@ -7960,7 +8023,7 @@
       "callers": [
         {
           "file": "dist/app.js",
-          "line": 610,
+          "line": 630,
           "owner": "chatView"
         },
         {
@@ -7981,7 +8044,7 @@
       "callers": [
         {
           "file": "dist/app.js",
-          "line": 604,
+          "line": 624,
           "owner": "chatView"
         }
       ]
@@ -7997,7 +8060,7 @@
       "callers": [
         {
           "file": "dist/app.js",
-          "line": 1403,
+          "line": 1433,
           "owner": "submitForm"
         },
         {
@@ -8038,17 +8101,17 @@
       "callers": [
         {
           "file": "dist/app.js",
-          "line": 524,
+          "line": 544,
           "owner": "face"
         },
         {
           "file": "dist/app.js",
-          "line": 621,
+          "line": 641,
           "owner": "chatView"
         },
         {
           "file": "dist/app.js",
-          "line": 1109,
+          "line": 1139,
           "owner": "action"
         }
       ]
@@ -8084,7 +8147,7 @@
       "callers": [
         {
           "file": "dist/app.js",
-          "line": 1115,
+          "line": 1145,
           "owner": "action"
         }
       ]
@@ -8100,7 +8163,7 @@
       "callers": [
         {
           "file": "dist/app.js",
-          "line": 1121,
+          "line": 1151,
           "owner": "action"
         }
       ]
@@ -8126,12 +8189,12 @@
       "callers": [
         {
           "file": "dist/app.js",
-          "line": 1136,
+          "line": 1166,
           "owner": "action"
         },
         {
           "file": "dist/app.js",
-          "line": 1151,
+          "line": 1181,
           "owner": "action"
         }
       ]
@@ -8147,7 +8210,7 @@
       "callers": [
         {
           "file": "dist/app.js",
-          "line": 793,
+          "line": 813,
           "owner": "evidenceView"
         }
       ]
@@ -8163,7 +8226,7 @@
       "callers": [
         {
           "file": "dist/app.js",
-          "line": 1429,
+          "line": 1459,
           "owner": "submitForm"
         }
       ]
@@ -8179,12 +8242,12 @@
       "callers": [
         {
           "file": "dist/app.js",
-          "line": 1027,
+          "line": 1057,
           "owner": "action"
         },
         {
           "file": "dist/app.js",
-          "line": 1245,
+          "line": 1275,
           "owner": "action"
         }
       ]
@@ -8220,12 +8283,12 @@
       "callers": [
         {
           "file": "dist/app.js",
-          "line": 749,
+          "line": 769,
           "owner": "footprintCountBadge"
         },
         {
           "file": "dist/app.js",
-          "line": 755,
+          "line": 775,
           "owner": "refreshFootprintCount"
         }
       ]
@@ -8251,7 +8314,7 @@
       "callers": [
         {
           "file": "dist/app.js",
-          "line": 741,
+          "line": 761,
           "owner": "footprintsView"
         }
       ]
@@ -8267,7 +8330,7 @@
       "callers": [
         {
           "file": "dist/app.js",
-          "line": 769,
+          "line": 789,
           "owner": "queueDisplayedFootprintAcknowledgement"
         }
       ]
@@ -8283,7 +8346,7 @@
       "callers": [
         {
           "file": "dist/app.js",
-          "line": 771,
+          "line": 791,
           "owner": "queueDisplayedFootprintAcknowledgement"
         }
       ]
@@ -8299,7 +8362,7 @@
       "callers": [
         {
           "file": "dist/app.js",
-          "line": 1253,
+          "line": 1283,
           "owner": "action"
         }
       ]
@@ -8315,7 +8378,7 @@
       "callers": [
         {
           "file": "dist/app.js",
-          "line": 784,
+          "line": 804,
           "owner": "notificationsView"
         }
       ]
@@ -8331,12 +8394,17 @@
       "callers": [
         {
           "file": "dist/app.js",
-          "line": 841,
+          "line": 852,
           "owner": "render"
         },
         {
           "file": "dist/app.js",
-          "line": 1675,
+          "line": 871,
+          "owner": "render"
+        },
+        {
+          "file": "dist/app.js",
+          "line": 1705,
           "owner": "refreshRuntimeState"
         }
       ]
@@ -8352,7 +8420,7 @@
       "callers": [
         {
           "file": "dist/app.js",
-          "line": 980,
+          "line": 1010,
           "owner": "action"
         }
       ]
@@ -8368,17 +8436,17 @@
       "callers": [
         {
           "file": "dist/app.js",
-          "line": 988,
+          "line": 1018,
           "owner": "action"
         },
         {
           "file": "dist/app.js",
-          "line": 1295,
+          "line": 1325,
           "owner": "submitForm"
         },
         {
           "file": "dist/app.js",
-          "line": 1344,
+          "line": 1374,
           "owner": "submitForm"
         }
       ]
@@ -8394,7 +8462,7 @@
       "callers": [
         {
           "file": "dist/app.js",
-          "line": 1303,
+          "line": 1333,
           "owner": "submitForm"
         }
       ]
@@ -8420,7 +8488,7 @@
       "callers": [
         {
           "file": "dist/app.js",
-          "line": 1012,
+          "line": 1042,
           "owner": "action"
         }
       ]
@@ -8446,7 +8514,7 @@
       "callers": [
         {
           "file": "dist/app.js",
-          "line": 1362,
+          "line": 1392,
           "owner": "submitForm"
         }
       ]
@@ -8462,7 +8530,7 @@
       "callers": [
         {
           "file": "dist/app.js",
-          "line": 1368,
+          "line": 1398,
           "owner": "submitForm"
         }
       ]
@@ -8478,7 +8546,7 @@
       "callers": [
         {
           "file": "dist/app.js",
-          "line": 1019,
+          "line": 1049,
           "owner": "action"
         }
       ]
@@ -8494,12 +8562,12 @@
       "callers": [
         {
           "file": "dist/app.js",
-          "line": 611,
+          "line": 631,
           "owner": "chatView"
         },
         {
           "file": "dist/app.js",
-          "line": 629,
+          "line": 649,
           "owner": "scheduleView"
         }
       ]
@@ -8515,12 +8583,12 @@
       "callers": [
         {
           "file": "dist/app.js",
-          "line": 624,
+          "line": 644,
           "owner": "chatView"
         },
         {
           "file": "dist/app.js",
-          "line": 627,
+          "line": 647,
           "owner": "scheduleView"
         }
       ]
@@ -8556,7 +8624,7 @@
       "callers": [
         {
           "file": "dist/app.js",
-          "line": 1412,
+          "line": 1442,
           "owner": "submitForm"
         }
       ]
@@ -8572,7 +8640,7 @@
       "callers": [
         {
           "file": "dist/app.js",
-          "line": 1157,
+          "line": 1187,
           "owner": "action"
         }
       ]
@@ -8588,7 +8656,7 @@
       "callers": [
         {
           "file": "dist/app.js",
-          "line": 1161,
+          "line": 1191,
           "owner": "action"
         }
       ]
@@ -8604,7 +8672,7 @@
       "callers": [
         {
           "file": "dist/app.js",
-          "line": 1165,
+          "line": 1195,
           "owner": "action"
         }
       ]
@@ -8620,7 +8688,7 @@
       "callers": [
         {
           "file": "dist/app.js",
-          "line": 1169,
+          "line": 1199,
           "owner": "action"
         }
       ]
@@ -8636,7 +8704,7 @@
       "callers": [
         {
           "file": "dist/app.js",
-          "line": 1418,
+          "line": 1448,
           "owner": "submitForm"
         }
       ]
@@ -8652,7 +8720,7 @@
       "callers": [
         {
           "file": "dist/app.js",
-          "line": 629,
+          "line": 649,
           "owner": "scheduleView"
         }
       ]
@@ -8668,7 +8736,7 @@
       "callers": [
         {
           "file": "dist/app.js",
-          "line": 610,
+          "line": 630,
           "owner": "chatView"
         }
       ]
@@ -8684,7 +8752,7 @@
       "callers": [
         {
           "file": "dist/app.js",
-          "line": 1261,
+          "line": 1291,
           "owner": "action"
         }
       ]
@@ -8700,7 +8768,7 @@
       "callers": [
         {
           "file": "dist/app.js",
-          "line": 1266,
+          "line": 1296,
           "owner": "action"
         }
       ]
@@ -8716,7 +8784,7 @@
       "callers": [
         {
           "file": "dist/app.js",
-          "line": 1592,
+          "line": 1622,
           "owner": "共通"
         }
       ]
@@ -8732,7 +8800,7 @@
       "callers": [
         {
           "file": "dist/app.js",
-          "line": 1436,
+          "line": 1466,
           "owner": "submitForm"
         }
       ]
@@ -8748,12 +8816,12 @@
       "callers": [
         {
           "file": "dist/app.js",
-          "line": 1378,
+          "line": 1408,
           "owner": "submitForm"
         },
         {
           "file": "dist/app.js",
-          "line": 1423,
+          "line": 1453,
           "owner": "submitForm"
         }
       ]
@@ -8779,7 +8847,7 @@
       "callers": [
         {
           "file": "dist/app.js",
-          "line": 816,
+          "line": 836,
           "owner": "testPanel"
         },
         {
@@ -8798,157 +8866,157 @@
   "events": [
     {
       "file": "dist/app.js",
-      "line": 480,
+      "line": 500,
       "event": "animationend",
       "owner": "exitCandidate"
     },
     {
       "file": "dist/app.js",
-      "line": 690,
+      "line": 710,
       "event": "scroll",
       "owner": "bindPlanCarousel"
     },
     {
       "file": "dist/app.js",
-      "line": 691,
+      "line": 711,
       "event": "keydown",
       "owner": "bindPlanCarousel"
     },
     {
       "file": "dist/app.js",
-      "line": 1485,
+      "line": 1515,
       "event": "click",
       "owner": "共通"
     },
     {
       "file": "dist/app.js",
-      "line": 1507,
+      "line": 1537,
       "event": "submit",
       "owner": "共通"
     },
     {
       "file": "dist/app.js",
-      "line": 1526,
+      "line": 1556,
       "event": "input",
       "owner": "共通"
     },
     {
       "file": "dist/app.js",
-      "line": 1534,
+      "line": 1564,
       "event": "change",
       "owner": "共通"
     },
     {
       "file": "dist/app.js",
-      "line": 1601,
+      "line": 1631,
       "event": "keydown",
       "owner": "共通"
     },
     {
       "file": "dist/app.js",
-      "line": 1609,
+      "line": 1639,
       "event": "toggle",
       "owner": "共通"
     },
     {
       "file": "dist/app.js",
-      "line": 1615,
+      "line": 1645,
       "event": "pointerdown",
       "owner": "共通"
     },
     {
       "file": "dist/app.js",
-      "line": 1625,
+      "line": 1655,
       "event": "pointermove",
       "owner": "共通"
     },
     {
       "file": "dist/app.js",
-      "line": 1631,
+      "line": 1661,
       "event": "pointerup",
       "owner": "共通"
     },
     {
       "file": "dist/app.js",
-      "line": 1642,
+      "line": 1672,
       "event": "pointercancel",
       "owner": "共通"
     },
     {
       "file": "dist/app.js",
-      "line": 1643,
+      "line": 1673,
       "event": "lostpointercapture",
       "owner": "共通"
     },
     {
       "file": "dist/app.js",
-      "line": 1645,
+      "line": 1675,
       "event": "scroll",
       "owner": "共通"
     },
     {
       "file": "dist/app.js",
-      "line": 1649,
+      "line": 1679,
       "event": "cancel",
       "owner": "共通"
     },
     {
       "file": "dist/app.js",
-      "line": 1652,
+      "line": 1682,
       "event": "close",
       "owner": "共通"
     },
     {
       "file": "dist/app.js",
-      "line": 1653,
+      "line": 1683,
       "event": "visibilitychange",
       "owner": "共通"
     },
     {
       "file": "dist/app.js",
-      "line": 1656,
+      "line": 1686,
       "event": "resize",
       "owner": "共通"
     },
     {
       "file": "dist/app.js",
-      "line": 1657,
+      "line": 1687,
       "event": "pagehide",
       "owner": "共通"
     },
     {
       "file": "dist/app.js",
-      "line": 1663,
+      "line": 1693,
       "event": "pageshow",
       "owner": "共通"
     },
     {
       "file": "dist/app.js",
-      "line": 1697,
+      "line": 1727,
       "event": "pageshow",
       "owner": "共通"
     },
     {
       "file": "dist/app.js",
-      "line": 1698,
+      "line": 1728,
       "event": "focus",
       "owner": "共通"
     },
     {
       "file": "dist/app.js",
-      "line": 1714,
+      "line": 1744,
       "event": "focusin",
       "owner": "共通"
     },
     {
       "file": "dist/app.js",
-      "line": 1717,
+      "line": 1747,
       "event": "resize",
       "owner": "共通"
     },
     {
       "file": "dist/app.js",
-      "line": 1718,
+      "line": 1748,
       "event": "resize",
       "owner": "共通"
     }
@@ -8956,20 +9024,32 @@
   "timers": [
     {
       "file": "dist/app.js",
-      "line": 486,
+      "line": 506,
       "type": "setTimeout",
       "delay": 420,
       "owner": "exitCandidate"
     },
     {
       "file": "dist/app.js",
-      "line": 1696,
+      "line": 1726,
       "type": "setInterval",
       "delay": 1000,
       "owner": "共通"
     }
   ],
   "issues": [
+    {
+      "id": "view:cover:28f108fbe3e0e9c3",
+      "level": "bug",
+      "title": "遷移先の画面が定義されていません",
+      "description": "cover",
+      "source": {
+        "file": "dist/app.js",
+        "line": 342
+      },
+      "automatic": true,
+      "stale": false
+    },
     {
       "id": "external-services",
       "level": "todo",
@@ -8992,7 +9072,7 @@
       "description": "actorSwitch / transition：入力や状態により対象が変わるため、静的解析では断定できません。",
       "source": {
         "file": "dist/app.js",
-        "line": 291
+        "line": 294
       }
     },
     {
@@ -9002,7 +9082,17 @@
       "description": "postAuth / transition：入力や状態により対象が変わるため、静的解析では断定できません。",
       "source": {
         "file": "dist/app.js",
-        "line": 299
+        "line": 302
+      }
+    },
+    {
+      "id": "dynamic:a57e2b6442476391",
+      "level": "verify",
+      "title": "動的な操作先",
+      "description": "loginView / navigation：入力や状態により対象が変わるため、静的解析では断定できません。",
+      "source": {
+        "file": "dist/app.js",
+        "line": 346
       }
     },
     {
@@ -9012,7 +9102,7 @@
       "description": "smsView / navigation：入力や状態により対象が変わるため、静的解析では断定できません。",
       "source": {
         "file": "dist/app.js",
-        "line": 329
+        "line": 349
       }
     },
     {
@@ -9022,7 +9112,7 @@
       "description": "optionalControl / input：入力や状態により対象が変わるため、静的解析では断定できません。",
       "source": {
         "file": "dist/app.js",
-        "line": 360
+        "line": 380
       }
     },
     {
@@ -9032,7 +9122,7 @@
       "description": "profileView / navigation：入力や状態により対象が変わるため、静的解析では断定できません。",
       "source": {
         "file": "dist/app.js",
-        "line": 365
+        "line": 385
       }
     },
     {
@@ -9042,7 +9132,7 @@
       "description": "diagnosisFields / input：入力や状態により対象が変わるため、静的解析では断定できません。",
       "source": {
         "file": "dist/app.js",
-        "line": 379
+        "line": 399
       }
     },
     {
@@ -9052,7 +9142,7 @@
       "description": "diagnosisView / navigation：入力や状態により対象が変わるため、静的解析では断定できません。",
       "source": {
         "file": "dist/app.js",
-        "line": 391
+        "line": 411
       }
     },
     {
@@ -9062,7 +9152,7 @@
       "description": "reviewsView / navigation：入力や状態により対象が変わるため、静的解析では断定できません。",
       "source": {
         "file": "dist/app.js",
-        "line": 444
+        "line": 464
       }
     },
     {
@@ -9072,7 +9162,7 @@
       "description": "discoverView / input：入力や状態により対象が変わるため、静的解析では断定できません。",
       "source": {
         "file": "dist/app.js",
-        "line": 517
+        "line": 537
       }
     },
     {
@@ -9082,7 +9172,7 @@
       "description": "discoverView / action：入力や状態により対象が変わるため、静的解析では断定できません。",
       "source": {
         "file": "dist/app.js",
-        "line": 521
+        "line": 541
       }
     },
     {
@@ -9092,7 +9182,7 @@
       "description": "detailView / action：入力や状態により対象が変わるため、静的解析では断定できません。",
       "source": {
         "file": "dist/app.js",
-        "line": 552
+        "line": 572
       }
     },
     {
@@ -9102,7 +9192,7 @@
       "description": "detailView / navigation：入力や状態により対象が変わるため、静的解析では断定できません。",
       "source": {
         "file": "dist/app.js",
-        "line": 553
+        "line": 573
       }
     },
     {
@@ -9112,7 +9202,7 @@
       "description": "chatView / navigation：入力や状態により対象が変わるため、静的解析では断定できません。",
       "source": {
         "file": "dist/app.js",
-        "line": 614
+        "line": 634
       }
     },
     {
@@ -9122,7 +9212,7 @@
       "description": "scheduleView / input：入力や状態により対象が変わるため、静的解析では断定できません。",
       "source": {
         "file": "dist/app.js",
-        "line": 630
+        "line": 650
       }
     },
     {
@@ -9132,7 +9222,7 @@
       "description": "authView / navigation：入力や状態により対象が変わるため、静的解析では断定できません。",
       "source": {
         "file": "dist/app.js",
-        "line": 652
+        "line": 672
       }
     },
     {
@@ -9142,7 +9232,7 @@
       "description": "privateView / navigation：入力や状態により対象が変わるため、静的解析では断定できません。",
       "source": {
         "file": "dist/app.js",
-        "line": 738
+        "line": 758
       }
     },
     {
@@ -9152,7 +9242,7 @@
       "description": "notificationsView / navigation：入力や状態により対象が変わるため、静的解析では断定できません。",
       "source": {
         "file": "dist/app.js",
-        "line": 784
+        "line": 804
       }
     },
     {
@@ -9162,7 +9252,7 @@
       "description": "notificationsView / input：入力や状態により対象が変わるため、静的解析では断定できません。",
       "source": {
         "file": "dist/app.js",
-        "line": 784
+        "line": 804
       }
     },
     {
@@ -9172,7 +9262,7 @@
       "description": "safetyView / navigation：入力や状態により対象が変わるため、静的解析では断定できません。",
       "source": {
         "file": "dist/app.js",
-        "line": 787
+        "line": 807
       }
     },
     {
@@ -9182,7 +9272,7 @@
       "description": "reportView / navigation：入力や状態により対象が変わるため、静的解析では断定できません。",
       "source": {
         "file": "dist/app.js",
-        "line": 796
+        "line": 816
       }
     },
     {
@@ -9192,7 +9282,7 @@
       "description": "reportsView / navigation：入力や状態により対象が変わるため、静的解析では断定できません。",
       "source": {
         "file": "dist/app.js",
-        "line": 799
+        "line": 819
       }
     },
     {
@@ -9202,7 +9292,7 @@
       "description": "accountView / navigation：入力や状態により対象が変わるため、静的解析では断定できません。",
       "source": {
         "file": "dist/app.js",
-        "line": 802
+        "line": 822
       }
     },
     {
@@ -9212,7 +9302,7 @@
       "description": "render / navigation：入力や状態により対象が変わるため、静的解析では断定できません。",
       "source": {
         "file": "dist/app.js",
-        "line": 849
+        "line": 879
       }
     },
     {
@@ -9222,7 +9312,7 @@
       "description": "action / transition：入力や状態により対象が変わるため、静的解析では断定できません。",
       "source": {
         "file": "dist/app.js",
-        "line": 1061
+        "line": 1091
       }
     },
     {
@@ -9232,7 +9322,7 @@
       "description": "submitForm / transition：入力や状態により対象が変わるため、静的解析では断定できません。",
       "source": {
         "file": "dist/app.js",
-        "line": 1356
+        "line": 1386
       }
     },
     {
@@ -9284,21 +9374,52 @@
   ],
   "changes": {
     "baseline": false,
-    "added": 0,
-    "removed": 0,
-    "files": [],
+    "added": 3,
+    "removed": 1,
+    "files": [
+      "dist/app.js",
+      "dist/cover-ito.css",
+      "dist/index.html",
+      "package.json",
+      "tests/browser-chat-layout.cjs",
+      "tests/browser-compatibility.cjs",
+      "tests/browser-cover.cjs",
+      "tests/browser-diagnosis.cjs",
+      "tests/browser-endless.cjs",
+      "tests/browser-entry.cjs",
+      "tests/browser-face-silhouette.cjs",
+      "tests/browser-help.cjs",
+      "tests/browser-identity-submission.cjs",
+      "tests/browser-journey.cjs",
+      "tests/browser-layout.cjs",
+      "tests/browser-message-access.cjs",
+      "tests/browser-mypage.cjs",
+      "tests/browser-partner-profile.cjs",
+      "tests/browser-photo-editor.cjs",
+      "tests/browser-policy.cjs",
+      "tests/browser-prematch.cjs",
+      "tests/browser-profile-completion.cjs",
+      "tests/browser-registration-demo.cjs",
+      "tests/browser-search.cjs",
+      "tests/browser-smoke.cjs",
+      "tests/browser-spec-sync.cjs",
+      "tests/browser-test-accounts.cjs",
+      "tests/cover-controls.cjs",
+      "tests/cover.test.mjs"
+    ],
     "removedFiles": []
   },
   "fileHashes": {
-    "dist/app.js": "6270e659c17e647f0256ce7c6e5ea3db3e2cf16302faa0193c79d5a5f7f48d54",
+    "dist/app.js": "d9780a69ff346d79977e5d5ce5a050f98900c991e9df5de4518df7ca11d2d32c",
     "dist/compatibility.js": "b3b9264cac766f8a3fd87a676960b2ac9112263fefdbbb8c13c053d246a42b48",
+    "dist/cover-ito.css": "ce83f617503c5037ac1607793044b662c46bb901a305588b5450c53a4985a405",
     "dist/data.js": "84f3beffe00e497a5bb08028b22cfc91a6807b7aa2b0e512b2de26ff55b7f752",
     "dist/demo-public-profiles.js": "c96d141023e116fd27cbf31f3150aebe9d86e778e350f8b817510dc4f40a7ae8",
     "dist/domain.js": "efd46f69891219e82fc4177ceada50c278edcf7009c234934dd4cbea4d1af216",
     "dist/face-silhouette.js": "43809a21947814ee2dd6391b686237c582bb01162a777b504ea1a5e595401b42",
     "dist/help-ui.js": "2bb57fb6dfcd518519362b630d893633f8bc135f8a995cfe407315c3dd7e0ad1",
     "dist/identity-submission.js": "f3d8f4130e4b084104d3c1874fc8e38f1a9cd2ecb0257d85bfaf116643467c83",
-    "dist/index.html": "b59078c2fd7be97caa09864e48e2a15e7e65f21726077f7356b132e7b9c8d953",
+    "dist/index.html": "3f2081927dd0228f19067ad93961b0e5a412236cbfb85924160f6904bdf3def5",
     "dist/ito-theme.css": "676e0beeb14d1d3e354279bff117c3ac0b2ab6e2ef59c829652232a50ac13dd8",
     "dist/model.js": "b4c2b65440af6bdca7a894842f924cd66653864dd2d0b0c4e2485daad71d40f9",
     "dist/panda-personality/compatibility-source-manifest.js": "0077483da4b7befe17aaa4943cdff0398c3b5f9261586bc7b5b40692d2fff259",
@@ -9320,37 +9441,40 @@
     "dist/styles.css": "08d6fbc218e6113ac5db6e99f384850c578b80b4d57523a1ce591507e5bd6a44",
     "dist/test-scenarios.js": "895f84e1097cd2200a26e05c036667b3853293335b7b52a16a96c81fa9f5c894",
     "dist/welcome-ito.css": "720d8952f66645d0f42f34b9edcabce69c4d2428fe045dd44fb7578019a81ea8",
-    "package.json": "e61c7ef1870e924319e1f8e907d074fdcae55bca176fc3dfe4afeae607a89eee",
+    "package.json": "c2ebf9e999079e0fee2510aebdddd24dff5db4fdf27cd6fa5d29964749f1f279",
     "server.mjs": "36d13eabc3a4618985da9be7f2a7b5659a7d8a165da009a4d08df25b0e0d6664",
     "tests/account-coverage.test.mjs": "b0893949b7eac23f22e17d82f495c226d88f988c9ab963160e92333f6e3b4ec5",
     "tests/browser-billing-footprints-quota.cjs": "269dd53e8b04f1180bb02d391a2033f084426da060a8b6f12b5d0e7659d228dc",
-    "tests/browser-chat-layout.cjs": "f9bfe1296303d53de6edab403d8c879509c463f1500c4b8973829b9c077a2e1b",
-    "tests/browser-compatibility.cjs": "eada89548ea69560ba521521de85047c611e7f0b77d7e5ccd6882c2e760e8e61",
-    "tests/browser-diagnosis.cjs": "e91dd0a95613ff455767af1d4652dc3c4fa8e1f16c95a67152f15d1431651b45",
-    "tests/browser-endless.cjs": "bbaf8c814dbee16a6df658ffc6f00aa1125f4dd51a6b27338bbd0d88d05dbb5f",
-    "tests/browser-entry.cjs": "1b1bcfd52b3d9ec9100885b9f6276f9d0666f33aa4f31f025fc12cc56b8bb6f1",
-    "tests/browser-face-silhouette.cjs": "d2d8bf3fef9ca0535ea6133da9585541c340d8d8fb33fa5cb0c60a38ec5cc646",
-    "tests/browser-help.cjs": "b8a10b9439ae4c3c1baa208ba53ee579e68791455fd1826e8c6f9d78c5f3b059",
-    "tests/browser-identity-submission.cjs": "694d37694c71931823a244d9b74fc2898803e6c1620b4fecd018caccaa34a934",
-    "tests/browser-journey.cjs": "652d63b771aba636b9eec8ec1263872e10484fdeb90877d424b93d4647d5d0e3",
-    "tests/browser-layout.cjs": "22aa7dc3200eaf3a7c245350ed3493a6759b612bb86f2629f03d44ab788d8813",
-    "tests/browser-message-access.cjs": "c53d9ae6526e1f132bb609005222b9b2a644063c38d6fd256fc58463d8a0722c",
+    "tests/browser-chat-layout.cjs": "61f7ab5cf7da1b4d2f3ad8be6adaf9145d21c98cc17bbabbbb80b6fa590c64ff",
+    "tests/browser-compatibility.cjs": "44e39f8ee1d2acb58c66e18bb6042635d1a2617e5d6bf749e1c940845e373286",
+    "tests/browser-cover.cjs": "d7878d428366eb079deca031b31ab84dd1eec43b23314e406ee0199cc0e4ce90",
+    "tests/browser-diagnosis.cjs": "de31022e3afbf94cc934d7fcdaf7e36b02e21519f290cbe6c3219e1bfdd01362",
+    "tests/browser-endless.cjs": "efaf6a0d058df7881a8ce2c8f358505acd568baf550bc30a3193cc6087e6165d",
+    "tests/browser-entry.cjs": "0755dd83de5c597d02e6e3089f782592a56deeefced4e421dd492f6c54cf77bc",
+    "tests/browser-face-silhouette.cjs": "99ec5065cdb9ee4ad6689adaa313483195077fa3ae3d8c317e19189ff9c47b3f",
+    "tests/browser-help.cjs": "eb42c6ba9a4e40f902181820085b0181c620bd7986c08b402d4a97d945ac14ce",
+    "tests/browser-identity-submission.cjs": "153ccb92f3cb744c8dacf8a175452a002eb360ae99c509c322a3d618f143f813",
+    "tests/browser-journey.cjs": "5e00d57484831d92dc586a763fb110d2a07f57f759640a20ed86ed66174434e8",
+    "tests/browser-layout.cjs": "707130029dba08554cf768d615a367dea10a1980f24952a8d94ed8cf26e39529",
+    "tests/browser-message-access.cjs": "f81f1145c18b4bd799b126db86e4092d550535a44fa1804330aa564e34de9930",
     "tests/browser-message-approval.cjs": "8908d98bbe8c8e7ce9ac47cd839c06a95a91b92b8ca271f3758f421e376f6a03",
     "tests/browser-message-sections.cjs": "df86f2e6c0b4c3d54917e5c5681fbc1a4b10f997ef82cb9c847ab179c7e3ed78",
-    "tests/browser-mypage.cjs": "bc36434e075bc09529393c136b08dfd99e70ee5e50f8e5b4f2d0317981ceba9c",
-    "tests/browser-partner-profile.cjs": "f2f4d24276cc54e1c14508d2e2ba4948dbf9e34decbd4011d5d669dae8788f50",
-    "tests/browser-photo-editor.cjs": "011e8c82db2a462fb6fc3bf367c19195560855a79c67529a94d9541b2a26bb09",
-    "tests/browser-policy.cjs": "0834c7df9e6f67b3b891d3a09898d1d5512db02b6de62ef4abe316c1d5a3363a",
-    "tests/browser-prematch.cjs": "3ffc2853bc976470071186d42f9f27698e52d2d90ef803c4b0dac72477990fce",
-    "tests/browser-profile-completion.cjs": "3169952ae19b7da6836656b81bb785acf9c3c0376400196ddd217ab6f4f21fbf",
-    "tests/browser-registration-demo.cjs": "6c2b1cf32372f2beaf8870432e18bfc719f3106de1a4a0c6b12393f20f9852cb",
-    "tests/browser-search.cjs": "68f5b88839eb219d09c2e25c233902ba09d0246d35bd967a69b9370dc065a3a9",
-    "tests/browser-smoke.cjs": "9b23860a67e7fe7d1d4093ce22fbf7f0d0b1b0b2f9c431cf1c67e84c8b9054a9",
-    "tests/browser-spec-sync.cjs": "b5852059319bea478c19f98209c777b7a73468367d03a57b73222fca4447bd7e",
-    "tests/browser-test-accounts.cjs": "598d539839409d528759d9017575dad8d7913684b45b5d14bc844314981d9d69",
+    "tests/browser-mypage.cjs": "c7bccb88e38e370a82d666583d2209b501997b218869c1fae8f3410c103d840b",
+    "tests/browser-partner-profile.cjs": "580b93088d0dfcb49181f81d4c2047cb4145373a4d150b08efcdc305716679cb",
+    "tests/browser-photo-editor.cjs": "4b712295db0bd5cfa4198255f9fcbed30dcab085867560f8f3b31ef00766bc50",
+    "tests/browser-policy.cjs": "40c96fd96cf744f2fa1dbe17e47e66f0c57153bf54327b218a22abba1d721805",
+    "tests/browser-prematch.cjs": "4461d0890ade42c977b9c566ab5a158f95eedc709635a0311fdacf104494427b",
+    "tests/browser-profile-completion.cjs": "cb200d7b5f69a9e49f8af07c7dd62d8ab9bcf36af75013bd29bd4b7cdbeed090",
+    "tests/browser-registration-demo.cjs": "3acc4e55d959b239aa1ff79cc9246dd839b9cde6b5a8d6e16fb77de124329c2c",
+    "tests/browser-search.cjs": "93696fb97725856ea828a4aae0cc60f33cc5e2e522fe5605d3f2eda2f942ac01",
+    "tests/browser-smoke.cjs": "b7c90b4dacf371e76063ad5d9078c969a55b03f876495ae3a6bb860a0d4c4e8a",
+    "tests/browser-spec-sync.cjs": "a6708df503dd26baef78b4ea72058bbdda5b8c213c22959e16ea58ce39dee1de",
+    "tests/browser-test-accounts.cjs": "6038e3f9e4a5124261b43f62eb51778111361ac512b92926c1a24a90f5e34b4b",
     "tests/browser-upgrade-matches-counts.cjs": "0cf5427c9bf0e9f0906e8a0f2642c4643d49cff209b634753e01bb3cfe639107",
     "tests/compatibility-model.test.mjs": "7e30d6446d6ed782b95a12804da95336d2754a4663fa698b25b0af63fee2d983",
     "tests/compatibility.test.mjs": "e2df2be6078c04171d36cef03a93da5e63bc24ceb52de3a64b65624a53fd3d03",
+    "tests/cover-controls.cjs": "7b584d5b229b8b6dc551b3a67cadcc0424d5ffa8416c19cc9f9f8943fbb0ac4c",
+    "tests/cover.test.mjs": "c5486d6a3adaab6f1994f80a9d229c7d910acd97790df3f013f23f7b9689bef8",
     "tests/demo-public-profiles.test.mjs": "4e23f636b4e349c8e4696e11c1a1b68c6709bc04404774f3611344bd520c57aa",
     "tests/diagnosis-values.test.mjs": "214ac45286698acc5e11870e3a44804b088dcf004ec837660c0ce9ed17f9de20",
     "tests/endless-candidates.test.mjs": "67cbfb321a92b13c90a09ed92f57596cea29c87f7b9d372800de60910db24b03",
@@ -9386,11 +9510,11 @@
     "tests/test-scenarios.test.mjs": "f3a697f3b75efc5d61821c16fc774c22b1cb468465ce1c72fda6dd9fb58783c4"
   },
   "coverage": {
-    "files": 94,
-    "parsed": 89,
-    "operations": 253,
+    "files": 98,
+    "parsed": 92,
+    "operations": 256,
     "screens": 29,
-    "dynamic": 29
+    "dynamic": 30
   },
   "http": [
     {
@@ -9410,77 +9534,15 @@
   ],
   "tests": {
     "unit": {
-      "status": "failed",
-      "fingerprint": "689ac923f1c160cba4e5e6187be27df7dfc08b92d11c999c479c595451cd64a1",
-      "startedAt": "2026-12-04T07:30:24.869Z",
-      "finishedAt": "2026-12-04T07:30:35.967Z",
-      "total": 2352,
-      "passed": 2351,
-      "failed": 1,
-      "skipped": 0,
-      "failures": [
-        {
-          "name": "each of the twenty numbered pictures is shipped and named by the search-card style",
-          "source": {
-            "file": "tests/face-silhouette.test.mjs",
-            "line": 47
-          }
-        }
-      ],
-      "reason": null
+      "status": "pending",
+      "fingerprint": "c1eaa36ad1581ee34ac838978eb4a72d622f29b4f18151d40a3cabae91e1c7ea"
     },
     "browser": {
-      "status": "running",
-      "fingerprint": "689ac923f1c160cba4e5e6187be27df7dfc08b92d11c999c479c595451cd64a1",
-      "startedAt": "2026-12-04T07:30:35.985Z",
-      "total": 26,
-      "passed": 13,
-      "failed": 5,
-      "failures": [
-        {
-          "name": "tests/browser-face-silhouette.cjs",
-          "source": {
-            "file": "tests/browser-face-silhouette.cjs",
-            "line": 1
-          },
-          "reason": "ブラウザ検証が失敗しました"
-        },
-        {
-          "name": "tests/browser-layout.cjs",
-          "source": {
-            "file": "tests/browser-layout.cjs",
-            "line": 1
-          },
-          "reason": "ブラウザ検証が失敗しました"
-        },
-        {
-          "name": "tests/browser-message-access.cjs",
-          "source": {
-            "file": "tests/browser-message-access.cjs",
-            "line": 1
-          },
-          "reason": "実行時間の上限を超えました"
-        },
-        {
-          "name": "tests/browser-message-sections.cjs",
-          "source": {
-            "file": "tests/browser-message-sections.cjs",
-            "line": 1
-          },
-          "reason": "ブラウザ検証が失敗しました"
-        },
-        {
-          "name": "tests/browser-partner-profile.cjs",
-          "source": {
-            "file": "tests/browser-partner-profile.cjs",
-            "line": 1
-          },
-          "reason": "ブラウザ検証が失敗しました"
-        }
-      ],
-      "completed": 18
+      "status": "pending",
+      "fingerprint": "c1eaa36ad1581ee34ac838978eb4a72d622f29b4f18151d40a3cabae91e1c7ea"
     }
   },
-  "heartbeatAt": "2026-12-04T07:49:18.984Z",
-  "publishError": null
+  "heartbeatAt": "2026-12-04T07:50:19.983Z",
+  "publishError": null,
+  "pendingSource": true
 }
