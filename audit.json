@@ -3,8 +3,8 @@
   "title": "赤い糸 / 全経路点検",
   "fingerprint": "c1eaa36ad1581ee34ac838978eb4a72d622f29b4f18151d40a3cabae91e1c7ea",
   "toolHash": "b163787541e1ee78d3ba95cf8b20378541aabc2e4426f77b3201b0f683625235",
-  "checkedAt": "2026-12-04T07:50:08.212Z",
-  "workerStatus": "queued",
+  "checkedAt": "2026-12-04T07:57:17.970Z",
+  "workerStatus": "testing",
   "syncMode": "local",
   "source": {
     "commit": "b87fa5af46657ba429cc79195026edc5aa9ed018",
@@ -9374,39 +9374,9 @@
   ],
   "changes": {
     "baseline": false,
-    "added": 3,
-    "removed": 1,
-    "files": [
-      "dist/app.js",
-      "dist/cover-ito.css",
-      "dist/index.html",
-      "package.json",
-      "tests/browser-chat-layout.cjs",
-      "tests/browser-compatibility.cjs",
-      "tests/browser-cover.cjs",
-      "tests/browser-diagnosis.cjs",
-      "tests/browser-endless.cjs",
-      "tests/browser-entry.cjs",
-      "tests/browser-face-silhouette.cjs",
-      "tests/browser-help.cjs",
-      "tests/browser-identity-submission.cjs",
-      "tests/browser-journey.cjs",
-      "tests/browser-layout.cjs",
-      "tests/browser-message-access.cjs",
-      "tests/browser-mypage.cjs",
-      "tests/browser-partner-profile.cjs",
-      "tests/browser-photo-editor.cjs",
-      "tests/browser-policy.cjs",
-      "tests/browser-prematch.cjs",
-      "tests/browser-profile-completion.cjs",
-      "tests/browser-registration-demo.cjs",
-      "tests/browser-search.cjs",
-      "tests/browser-smoke.cjs",
-      "tests/browser-spec-sync.cjs",
-      "tests/browser-test-accounts.cjs",
-      "tests/cover-controls.cjs",
-      "tests/cover.test.mjs"
-    ],
+    "added": 0,
+    "removed": 0,
+    "files": [],
     "removedFiles": []
   },
   "fileHashes": {
@@ -9534,15 +9504,38 @@
   ],
   "tests": {
     "unit": {
-      "status": "pending",
-      "fingerprint": "c1eaa36ad1581ee34ac838978eb4a72d622f29b4f18151d40a3cabae91e1c7ea"
+      "status": "failed",
+      "fingerprint": "c1eaa36ad1581ee34ac838978eb4a72d622f29b4f18151d40a3cabae91e1c7ea",
+      "startedAt": "2026-12-04T07:57:25.524Z",
+      "finishedAt": "2026-12-04T07:57:39.479Z",
+      "total": 2355,
+      "passed": 2353,
+      "failed": 2,
+      "skipped": 0,
+      "failures": [
+        {
+          "name": "every picture the cover names is shipped",
+          "source": {
+            "file": "tests/cover.test.mjs",
+            "line": 9
+          }
+        },
+        {
+          "name": "each of the twenty numbered pictures is shipped and named by the search-card style",
+          "source": {
+            "file": "tests/face-silhouette.test.mjs",
+            "line": 47
+          }
+        }
+      ],
+      "reason": null
     },
     "browser": {
-      "status": "pending",
-      "fingerprint": "c1eaa36ad1581ee34ac838978eb4a72d622f29b4f18151d40a3cabae91e1c7ea"
+      "status": "running",
+      "fingerprint": "c1eaa36ad1581ee34ac838978eb4a72d622f29b4f18151d40a3cabae91e1c7ea",
+      "total": 0,
+      "completed": 0
     }
   },
-  "heartbeatAt": "2026-12-04T07:50:19.983Z",
-  "publishError": null,
-  "pendingSource": true
+  "heartbeatAt": "2026-12-04T07:57:39.487Z"
 }
