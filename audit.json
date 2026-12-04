@@ -9554,7 +9554,7 @@
       "startedAt": "2026-12-04T17:28:53.753Z",
       "total": 28,
       "passed": 9,
-      "failed": 11,
+      "failed": 12,
       "failures": [
         {
           "name": "tests/browser-chat-layout.cjs",
@@ -9643,11 +9643,19 @@
             "line": 1
           },
           "reason": "ブラウザ検証が失敗しました"
+        },
+        {
+          "name": "tests/browser-prematch.cjs",
+          "source": {
+            "file": "tests/browser-prematch.cjs",
+            "line": 1
+          },
+          "reason": "実行時間の上限を超えました"
         }
       ],
-      "completed": 20
+      "completed": 21
     }
   },
-  "heartbeatAt": "2026-12-04T17:49:15.116Z",
+  "heartbeatAt": "2026-12-04T17:51:15.132Z",
   "publishError": null
 }
