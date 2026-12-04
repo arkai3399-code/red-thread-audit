@@ -9526,14 +9526,46 @@
   ],
   "tests": {
     "unit": {
-      "status": "running",
-      "fingerprint": "abe6090ba46a65b729d150448220284eb8468283bad7fdc1e228e57060ab52d0"
+      "status": "failed",
+      "fingerprint": "abe6090ba46a65b729d150448220284eb8468283bad7fdc1e228e57060ab52d0",
+      "startedAt": "2026-12-04T10:12:59.291Z",
+      "finishedAt": "2026-12-04T10:13:42.463Z",
+      "total": 2360,
+      "passed": 2357,
+      "failed": 3,
+      "skipped": 0,
+      "failures": [
+        {
+          "name": "every picture the cover names is shipped",
+          "source": {
+            "file": "tests/cover.test.mjs",
+            "line": 9
+          }
+        },
+        {
+          "name": "every picture the search screen names is shipped",
+          "source": {
+            "file": "tests/discover-sample.test.mjs",
+            "line": 10
+          }
+        },
+        {
+          "name": "each of the twenty numbered pictures is shipped and named by the search-card style",
+          "source": {
+            "file": "tests/face-silhouette.test.mjs",
+            "line": 47
+          }
+        }
+      ],
+      "reason": null
     },
     "browser": {
-      "status": "not-run",
+      "status": "running",
       "fingerprint": "abe6090ba46a65b729d150448220284eb8468283bad7fdc1e228e57060ab52d0",
-      "reason": "この版のブラウザ検証は未実行です"
+      "total": 0,
+      "completed": 0
     }
   },
-  "heartbeatAt": "2026-12-04T10:12:58.790Z"
+  "heartbeatAt": "2026-12-04T10:13:42.474Z",
+  "publishError": null
 }
