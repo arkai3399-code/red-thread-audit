@@ -9553,7 +9553,7 @@
       "fingerprint": "abe6090ba46a65b729d150448220284eb8468283bad7fdc1e228e57060ab52d0",
       "startedAt": "2026-12-05T02:23:50.063Z",
       "total": 28,
-      "passed": 10,
+      "passed": 11,
       "failed": 12,
       "failures": [
         {
@@ -9653,9 +9653,9 @@
           "reason": "実行時間の上限を超えました"
         }
       ],
-      "completed": 22
+      "completed": 23
     }
   },
-  "heartbeatAt": "2026-12-05T02:46:42.768Z",
+  "heartbeatAt": "2026-12-05T02:47:50.102Z",
   "publishError": null
 }
