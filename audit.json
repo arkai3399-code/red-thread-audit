@@ -3,7 +3,7 @@
   "title": "赤い糸 / 全経路点検",
   "fingerprint": "abe6090ba46a65b729d150448220284eb8468283bad7fdc1e228e57060ab52d0",
   "toolHash": "b163787541e1ee78d3ba95cf8b20378541aabc2e4426f77b3201b0f683625235",
-  "checkedAt": "2026-12-05T05:22:07.888Z",
+  "checkedAt": "2026-12-07T05:31:59.783Z",
   "workerStatus": "testing",
   "syncMode": "local",
   "source": {
@@ -9515,147 +9515,14 @@
   ],
   "tests": {
     "unit": {
-      "status": "failed",
-      "fingerprint": "abe6090ba46a65b729d150448220284eb8468283bad7fdc1e228e57060ab52d0",
-      "startedAt": "2026-12-05T05:22:15.218Z",
-      "finishedAt": "2026-12-05T05:22:25.682Z",
-      "total": 2360,
-      "passed": 2357,
-      "failed": 3,
-      "skipped": 0,
-      "failures": [
-        {
-          "name": "every picture the cover names is shipped",
-          "source": {
-            "file": "tests/cover.test.mjs",
-            "line": 9
-          }
-        },
-        {
-          "name": "every picture the search screen names is shipped",
-          "source": {
-            "file": "tests/discover-sample.test.mjs",
-            "line": 10
-          }
-        },
-        {
-          "name": "each of the twenty numbered pictures is shipped and named by the search-card style",
-          "source": {
-            "file": "tests/face-silhouette.test.mjs",
-            "line": 47
-          }
-        }
-      ],
-      "reason": null
+      "status": "running",
+      "fingerprint": "abe6090ba46a65b729d150448220284eb8468283bad7fdc1e228e57060ab52d0"
     },
     "browser": {
-      "status": "running",
+      "status": "not-run",
       "fingerprint": "abe6090ba46a65b729d150448220284eb8468283bad7fdc1e228e57060ab52d0",
-      "startedAt": "2026-12-05T05:22:25.699Z",
-      "total": 28,
-      "passed": 15,
-      "failed": 12,
-      "failures": [
-        {
-          "name": "tests/browser-chat-layout.cjs",
-          "source": {
-            "file": "tests/browser-chat-layout.cjs",
-            "line": 1
-          },
-          "reason": "実行時間の上限を超えました"
-        },
-        {
-          "name": "tests/browser-cover.cjs",
-          "source": {
-            "file": "tests/browser-cover.cjs",
-            "line": 1
-          },
-          "reason": "ブラウザ検証が失敗しました"
-        },
-        {
-          "name": "tests/browser-discover-sample.cjs",
-          "source": {
-            "file": "tests/browser-discover-sample.cjs",
-            "line": 1
-          },
-          "reason": "ブラウザ検証が失敗しました"
-        },
-        {
-          "name": "tests/browser-face-silhouette.cjs",
-          "source": {
-            "file": "tests/browser-face-silhouette.cjs",
-            "line": 1
-          },
-          "reason": "ブラウザ検証が失敗しました"
-        },
-        {
-          "name": "tests/browser-help.cjs",
-          "source": {
-            "file": "tests/browser-help.cjs",
-            "line": 1
-          },
-          "reason": "実行時間の上限を超えました"
-        },
-        {
-          "name": "tests/browser-identity-submission.cjs",
-          "source": {
-            "file": "tests/browser-identity-submission.cjs",
-            "line": 1
-          },
-          "reason": "実行時間の上限を超えました"
-        },
-        {
-          "name": "tests/browser-layout.cjs",
-          "source": {
-            "file": "tests/browser-layout.cjs",
-            "line": 1
-          },
-          "reason": "ブラウザ検証が失敗しました"
-        },
-        {
-          "name": "tests/browser-message-access.cjs",
-          "source": {
-            "file": "tests/browser-message-access.cjs",
-            "line": 1
-          },
-          "reason": "実行時間の上限を超えました"
-        },
-        {
-          "name": "tests/browser-message-approval.cjs",
-          "source": {
-            "file": "tests/browser-message-approval.cjs",
-            "line": 1
-          },
-          "reason": "実行時間の上限を超えました"
-        },
-        {
-          "name": "tests/browser-message-sections.cjs",
-          "source": {
-            "file": "tests/browser-message-sections.cjs",
-            "line": 1
-          },
-          "reason": "ブラウザ検証が失敗しました"
-        },
-        {
-          "name": "tests/browser-partner-profile.cjs",
-          "source": {
-            "file": "tests/browser-partner-profile.cjs",
-            "line": 1
-          },
-          "reason": "ブラウザ検証が失敗しました"
-        },
-        {
-          "name": "tests/browser-prematch.cjs",
-          "source": {
-            "file": "tests/browser-prematch.cjs",
-            "line": 1
-          },
-          "reason": "実行時間の上限を超えました"
-        }
-      ],
-      "completed": 27
+      "reason": "この版のブラウザ検証は未実行です"
     }
   },
-  "heartbeatAt": "2026-12-05T05:48:19.828Z",
-  "publishError": null
+  "heartbeatAt": "2026-12-07T05:32:23.702Z"
 }
