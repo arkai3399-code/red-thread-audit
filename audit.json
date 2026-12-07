@@ -9553,8 +9553,8 @@
       "fingerprint": "abe6090ba46a65b729d150448220284eb8468283bad7fdc1e228e57060ab52d0",
       "startedAt": "2026-12-07T05:33:16.175Z",
       "total": 28,
-      "passed": 10,
-      "failed": 6,
+      "passed": 11,
+      "failed": 7,
       "failures": [
         {
           "name": "tests/browser-cover.cjs",
@@ -9603,11 +9603,19 @@
             "line": 1
           },
           "reason": "ブラウザ検証が失敗しました"
+        },
+        {
+          "name": "tests/browser-partner-profile.cjs",
+          "source": {
+            "file": "tests/browser-partner-profile.cjs",
+            "line": 1
+          },
+          "reason": "ブラウザ検証が失敗しました"
         }
       ],
-      "completed": 16
+      "completed": 18
     }
   },
-  "heartbeatAt": "2026-12-07T05:48:55.852Z",
+  "heartbeatAt": "2026-12-07T05:49:46.733Z",
   "publishError": null
 }
