@@ -9553,7 +9553,7 @@
       "fingerprint": "abe6090ba46a65b729d150448220284eb8468283bad7fdc1e228e57060ab52d0",
       "startedAt": "2026-12-07T13:57:17.811Z",
       "total": 28,
-      "passed": 9,
+      "passed": 10,
       "failed": 3,
       "failures": [
         {
@@ -9581,9 +9581,9 @@
           "reason": "ブラウザ検証が失敗しました"
         }
       ],
-      "completed": 12
+      "completed": 13
     }
   },
-  "heartbeatAt": "2026-12-07T14:06:11.460Z",
+  "heartbeatAt": "2026-12-07T14:06:55.075Z",
   "publishError": null
 }
