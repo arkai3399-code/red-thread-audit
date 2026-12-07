@@ -4,7 +4,7 @@
   "fingerprint": "abe6090ba46a65b729d150448220284eb8468283bad7fdc1e228e57060ab52d0",
   "toolHash": "b163787541e1ee78d3ba95cf8b20378541aabc2e4426f77b3201b0f683625235",
   "checkedAt": "2026-12-07T21:04:07.565Z",
-  "workerStatus": "testing",
+  "workerStatus": "idle",
   "syncMode": "local",
   "source": {
     "commit": "b87fa5af46657ba429cc79195026edc5aa9ed018",
@@ -9070,6 +9070,30 @@
         "file": "dist/model.js",
         "line": 23
       }
+    },
+    {
+      "id": "test:unit",
+      "level": "bug",
+      "automatic": true,
+      "stale": false,
+      "title": "内部ロジックのテストが失敗",
+      "description": "3件の失敗を検出しました。テスト欄の失敗箇所を確認してください。",
+      "source": {
+        "file": "tests/cover.test.mjs",
+        "line": 9
+      }
+    },
+    {
+      "id": "test:browser",
+      "level": "bug",
+      "automatic": true,
+      "stale": false,
+      "title": "ブラウザ操作のテストが失敗",
+      "description": "10件の失敗を検出しました。テスト欄の失敗箇所を確認してください。",
+      "source": {
+        "file": "tests/browser-chat-layout.cjs",
+        "line": 1
+      }
     }
   ],
   "verify": [
@@ -9549,12 +9573,12 @@
       "reason": null
     },
     "browser": {
-      "status": "running",
+      "status": "failed",
       "fingerprint": "abe6090ba46a65b729d150448220284eb8468283bad7fdc1e228e57060ab52d0",
       "startedAt": "2026-12-07T21:04:24.677Z",
       "total": 28,
       "passed": 18,
-      "failed": 9,
+      "failed": 10,
       "failures": [
         {
           "name": "tests/browser-chat-layout.cjs",
@@ -9627,11 +9651,21 @@
             "line": 1
           },
           "reason": "実行時間の上限を超えました"
+        },
+        {
+          "name": "tests/browser-upgrade-matches-counts.cjs",
+          "source": {
+            "file": "tests/browser-upgrade-matches-counts.cjs",
+            "line": 1
+          },
+          "reason": "実行時間の上限を超えました"
         }
       ],
-      "completed": 27
+      "completed": 28,
+      "finishedAt": "2026-12-07T21:31:19.256Z"
     }
   },
-  "heartbeatAt": "2026-12-07T21:29:19.175Z",
-  "publishError": null
+  "heartbeatAt": "2026-12-07T21:31:19.256Z",
+  "publishError": null,
+  "pendingSource": false
 }
