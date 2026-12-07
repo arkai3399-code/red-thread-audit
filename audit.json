@@ -9554,7 +9554,7 @@
       "startedAt": "2026-12-07T22:31:40.129Z",
       "total": 28,
       "passed": 8,
-      "failed": 5,
+      "failed": 6,
       "failures": [
         {
           "name": "tests/browser-chat-layout.cjs",
@@ -9595,11 +9595,19 @@
             "line": 1
           },
           "reason": "実行時間の上限を超えました"
+        },
+        {
+          "name": "tests/browser-message-access.cjs",
+          "source": {
+            "file": "tests/browser-message-access.cjs",
+            "line": 1
+          },
+          "reason": "実行時間の上限を超えました"
         }
       ],
-      "completed": 13
+      "completed": 14
     }
   },
-  "heartbeatAt": "2026-12-07T22:43:59.591Z",
+  "heartbeatAt": "2026-12-07T22:45:59.615Z",
   "publishError": null
 }
