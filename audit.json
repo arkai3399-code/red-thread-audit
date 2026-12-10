@@ -9554,11 +9554,20 @@
       "startedAt": "2026-12-10T02:03:17.872Z",
       "total": 28,
       "passed": 1,
-      "failed": 0,
-      "failures": [],
-      "completed": 1
+      "failed": 1,
+      "failures": [
+        {
+          "name": "tests/browser-chat-layout.cjs",
+          "source": {
+            "file": "tests/browser-chat-layout.cjs",
+            "line": 1
+          },
+          "reason": "実行時間の上限を超えました"
+        }
+      ],
+      "completed": 2
     }
   },
-  "heartbeatAt": "2026-12-10T02:04:17.718Z",
+  "heartbeatAt": "2026-12-10T02:06:17.733Z",
   "publishError": null
 }
