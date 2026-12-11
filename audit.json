@@ -9554,7 +9554,7 @@
       "startedAt": "2026-12-11T03:46:26.253Z",
       "total": 28,
       "passed": 11,
-      "failed": 4,
+      "failed": 5,
       "failures": [
         {
           "name": "tests/browser-cover.cjs",
@@ -9587,11 +9587,19 @@
             "line": 1
           },
           "reason": "実行時間の上限を超えました"
+        },
+        {
+          "name": "tests/browser-message-sections.cjs",
+          "source": {
+            "file": "tests/browser-message-sections.cjs",
+            "line": 1
+          },
+          "reason": "ブラウザ検証が失敗しました"
         }
       ],
-      "completed": 15
+      "completed": 16
     }
   },
-  "heartbeatAt": "2026-12-11T03:59:58.114Z",
+  "heartbeatAt": "2026-12-11T04:01:04.863Z",
   "publishError": null
 }
