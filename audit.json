@@ -9553,12 +9553,12 @@
       "fingerprint": "abe6090ba46a65b729d150448220284eb8468283bad7fdc1e228e57060ab52d0",
       "startedAt": "2026-12-11T10:47:31.639Z",
       "total": 28,
-      "passed": 1,
+      "passed": 2,
       "failed": 0,
       "failures": [],
-      "completed": 1
+      "completed": 2
     }
   },
-  "heartbeatAt": "2026-12-11T10:48:21.383Z",
+  "heartbeatAt": "2026-12-11T10:50:14.681Z",
   "publishError": null
 }
