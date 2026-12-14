@@ -3,7 +3,7 @@
   "title": "赤い糸 / 全経路点検",
   "fingerprint": "abe6090ba46a65b729d150448220284eb8468283bad7fdc1e228e57060ab52d0",
   "toolHash": "b163787541e1ee78d3ba95cf8b20378541aabc2e4426f77b3201b0f683625235",
-  "checkedAt": "2026-12-14T03:40:39.351Z",
+  "checkedAt": "2026-12-14T05:04:27.933Z",
   "workerStatus": "idle",
   "syncMode": "local",
   "source": {
@@ -9089,9 +9089,9 @@
       "automatic": true,
       "stale": false,
       "title": "ブラウザ操作のテストが失敗",
-      "description": "8件の失敗を検出しました。テスト欄の失敗箇所を確認してください。",
+      "description": "10件の失敗を検出しました。テスト欄の失敗箇所を確認してください。",
       "source": {
-        "file": "tests/browser-cover.cjs",
+        "file": "tests/browser-chat-layout.cjs",
         "line": 1
       }
     }
@@ -9541,8 +9541,8 @@
     "unit": {
       "status": "failed",
       "fingerprint": "abe6090ba46a65b729d150448220284eb8468283bad7fdc1e228e57060ab52d0",
-      "startedAt": "2026-12-14T03:40:44.502Z",
-      "finishedAt": "2026-12-14T03:40:55.167Z",
+      "startedAt": "2026-12-14T05:04:34.945Z",
+      "finishedAt": "2026-12-14T05:04:44.766Z",
       "total": 2360,
       "passed": 2357,
       "failed": 3,
@@ -9575,11 +9575,19 @@
     "browser": {
       "status": "failed",
       "fingerprint": "abe6090ba46a65b729d150448220284eb8468283bad7fdc1e228e57060ab52d0",
-      "startedAt": "2026-12-14T03:40:55.177Z",
+      "startedAt": "2026-12-14T05:04:44.781Z",
       "total": 28,
-      "passed": 20,
-      "failed": 8,
+      "passed": 18,
+      "failed": 10,
       "failures": [
+        {
+          "name": "tests/browser-chat-layout.cjs",
+          "source": {
+            "file": "tests/browser-chat-layout.cjs",
+            "line": 1
+          },
+          "reason": "実行時間の上限を超えました"
+        },
         {
           "name": "tests/browser-cover.cjs",
           "source": {
@@ -9605,20 +9613,28 @@
           "reason": "ブラウザ検証が失敗しました"
         },
         {
+          "name": "tests/browser-help.cjs",
+          "source": {
+            "file": "tests/browser-help.cjs",
+            "line": 1
+          },
+          "reason": "実行時間の上限を超えました"
+        },
+        {
+          "name": "tests/browser-layout.cjs",
+          "source": {
+            "file": "tests/browser-layout.cjs",
+            "line": 1
+          },
+          "reason": "ブラウザ検証が失敗しました"
+        },
+        {
           "name": "tests/browser-message-access.cjs",
           "source": {
             "file": "tests/browser-message-access.cjs",
             "line": 1
           },
           "reason": "実行時間の上限を超えました"
-        },
-        {
-          "name": "tests/browser-message-sections.cjs",
-          "source": {
-            "file": "tests/browser-message-sections.cjs",
-            "line": 1
-          },
-          "reason": "ブラウザ検証が失敗しました"
         },
         {
           "name": "tests/browser-partner-profile.cjs",
@@ -9646,10 +9662,10 @@
         }
       ],
       "completed": 28,
-      "finishedAt": "2026-12-14T04:04:23.617Z"
+      "finishedAt": "2026-12-14T05:30:47.136Z"
     }
   },
-  "heartbeatAt": "2026-12-14T04:04:23.617Z",
+  "heartbeatAt": "2026-12-14T05:30:48.705Z",
   "publishError": null,
   "pendingSource": false
 }
