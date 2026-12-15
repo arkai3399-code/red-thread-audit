@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "title": "赤い糸 / 全経路点検",
-  "fingerprint": "65ecd9f7e3e6a6f54207d75bdc64d87dd4da19d70c2de8bef434cb58877a3852",
+  "fingerprint": "8ebd6cd923cc02773ba0f3952aaf781d88c8fb6038820b34db4c14c4f5a573f6",
   "toolHash": "b163787541e1ee78d3ba95cf8b20378541aabc2e4426f77b3201b0f683625235",
-  "checkedAt": "2026-12-15T05:31:02.622Z",
+  "checkedAt": "2026-12-15T05:35:49.060Z",
   "workerStatus": "queued",
   "syncMode": "local",
   "source": {
@@ -9487,6 +9487,7 @@
     "added": 0,
     "removed": 0,
     "files": [
+      "dist/indigo-ito.css",
       "tests/browser-likes-tabs.cjs"
     ],
     "removedFiles": []
@@ -9503,7 +9504,7 @@
     "dist/help-ui.js": "2bb57fb6dfcd518519362b630d893633f8bc135f8a995cfe407315c3dd7e0ad1",
     "dist/identity-submission.js": "f3d8f4130e4b084104d3c1874fc8e38f1a9cd2ecb0257d85bfaf116643467c83",
     "dist/index.html": "2e20ea1f5efa0ff194743d2c2f1731665eb4338a64b6bdb54f43b6ce54a9e093",
-    "dist/indigo-ito.css": "7631812f4468a8c9592759e5b3161cc008573953dbbb4881e6939360229b27c3",
+    "dist/indigo-ito.css": "c81e2dca4c0585053c6258c5b600af4abed397fbcb82d0199d5575f7d9f2052c",
     "dist/ito-theme.css": "0cea30c5ad07f0da3008e5856d875098d4dedee819e076508fca3835eefb2970",
     "dist/model.js": "b4c2b65440af6bdca7a894842f924cd66653864dd2d0b0c4e2485daad71d40f9",
     "dist/panda-personality/compatibility-source-manifest.js": "0077483da4b7befe17aaa4943cdff0398c3b5f9261586bc7b5b40692d2fff259",
@@ -9541,7 +9542,7 @@
     "tests/browser-identity-submission.cjs": "153ccb92f3cb744c8dacf8a175452a002eb360ae99c509c322a3d618f143f813",
     "tests/browser-journey.cjs": "5e00d57484831d92dc586a763fb110d2a07f57f759640a20ed86ed66174434e8",
     "tests/browser-layout.cjs": "c92c4b3c6892b0b3766c4516c3af16c3561f35af39e0ebc083a1687e87a23bc1",
-    "tests/browser-likes-tabs.cjs": "dc75431fb04728fb257f2560806030ddf213104b97cc196e2c24f8dcd439a5f6",
+    "tests/browser-likes-tabs.cjs": "e6083eb5aa0198e8cd97cc350577b973c5b761ff611287bcb56876d989b015d9",
     "tests/browser-message-access.cjs": "f81f1145c18b4bd799b126db86e4092d550535a44fa1804330aa564e34de9930",
     "tests/browser-message-approval.cjs": "8908d98bbe8c8e7ce9ac47cd839c06a95a91b92b8ca271f3758f421e376f6a03",
     "tests/browser-message-sections.cjs": "df86f2e6c0b4c3d54917e5c5681fbc1a4b10f997ef82cb9c847ab179c7e3ed78",
@@ -9623,14 +9624,14 @@
   "tests": {
     "unit": {
       "status": "pending",
-      "fingerprint": "65ecd9f7e3e6a6f54207d75bdc64d87dd4da19d70c2de8bef434cb58877a3852"
+      "fingerprint": "8ebd6cd923cc02773ba0f3952aaf781d88c8fb6038820b34db4c14c4f5a573f6"
     },
     "browser": {
       "status": "pending",
-      "fingerprint": "65ecd9f7e3e6a6f54207d75bdc64d87dd4da19d70c2de8bef434cb58877a3852"
+      "fingerprint": "8ebd6cd923cc02773ba0f3952aaf781d88c8fb6038820b34db4c14c4f5a573f6"
     }
   },
-  "heartbeatAt": "2026-12-15T05:31:08.460Z",
+  "heartbeatAt": "2026-12-15T05:35:53.983Z",
   "publishError": null,
   "pendingSource": true
 }
