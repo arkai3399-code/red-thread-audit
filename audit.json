@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "title": "赤い糸 / 全経路点検",
-  "fingerprint": "6981bc586c0c241c4e95d2a4ea219837021dc6d95078b80bdb2ba127f925023f",
+  "fingerprint": "fa30bf3c4d19a3c2dc8159ef13e37e40115c316198c417fde0034632ea305e33",
   "toolHash": "b163787541e1ee78d3ba95cf8b20378541aabc2e4426f77b3201b0f683625235",
-  "checkedAt": "2026-12-15T06:17:27.863Z",
-  "workerStatus": "testing",
+  "checkedAt": "2026-12-15T06:19:45.296Z",
+  "workerStatus": "queued",
   "syncMode": "local",
   "source": {
     "commit": "b87fa5af46657ba429cc79195026edc5aa9ed018",
@@ -116,7 +116,9 @@
       "tests/skeleton.test.mjs": false,
       "tests/spec-sync.test.mjs": false,
       "tests/test-accounts.test.mjs": false,
-      "tests/test-scenarios.test.mjs": false
+      "tests/test-scenarios.test.mjs": false,
+      "tests/zz-tmp-face.cjs": false,
+      "tests/zz-tmp-likes.cjs": false
     }
   },
   "groups": [
@@ -9481,7 +9483,10 @@
     "baseline": false,
     "added": 0,
     "removed": 0,
-    "files": [],
+    "files": [
+      "tests/zz-tmp-face.cjs",
+      "tests/zz-tmp-likes.cjs"
+    ],
     "removedFiles": []
   },
   "fileHashes": {
@@ -9588,11 +9593,13 @@
     "tests/skeleton.test.mjs": "74aaff22f48518e81a041c5c3caf067aaa88114e9d3f26fa39e38a6063958785",
     "tests/spec-sync.test.mjs": "940f46d18350afc36682929bf97dbabf444ecf7974e6fdf378dd51c2e24efe83",
     "tests/test-accounts.test.mjs": "a89bfecdaa3c09a5390e10934899bf53a4a6c165b93636ac49ba674856528dfc",
-    "tests/test-scenarios.test.mjs": "f3a697f3b75efc5d61821c16fc774c22b1cb468465ce1c72fda6dd9fb58783c4"
+    "tests/test-scenarios.test.mjs": "f3a697f3b75efc5d61821c16fc774c22b1cb468465ce1c72fda6dd9fb58783c4",
+    "tests/zz-tmp-face.cjs": "8196479ab6b320df41f24b2f1602cb3ef506806ff778659ada875032a360f72a",
+    "tests/zz-tmp-likes.cjs": "405d680185e0c96575008f76bb48a3b6d98d98a35f853401ccc6187c522e4d3d"
   },
   "coverage": {
-    "files": 104,
-    "parsed": 96,
+    "files": 106,
+    "parsed": 98,
     "operations": 258,
     "screens": 29,
     "dynamic": 30
@@ -9615,64 +9622,15 @@
   ],
   "tests": {
     "unit": {
-      "status": "failed",
-      "fingerprint": "6981bc586c0c241c4e95d2a4ea219837021dc6d95078b80bdb2ba127f925023f",
-      "startedAt": "2026-12-15T06:17:34.866Z",
-      "finishedAt": "2026-12-15T06:17:45.272Z",
-      "total": 2371,
-      "passed": 2366,
-      "failed": 5,
-      "skipped": 0,
-      "failures": [
-        {
-          "name": "every picture the cover names is shipped",
-          "source": {
-            "file": "tests/cover.test.mjs",
-            "line": 9
-          }
-        },
-        {
-          "name": "every picture the search screen names is shipped",
-          "source": {
-            "file": "tests/discover-sample.test.mjs",
-            "line": 10
-          }
-        },
-        {
-          "name": "each of the twenty numbered pictures is shipped and named by the search-card style",
-          "source": {
-            "file": "tests/face-silhouette.test.mjs",
-            "line": 47
-          }
-        },
-        {
-          "name": "every picture the indigo style sheet names is shipped",
-          "source": {
-            "file": "tests/indigo-skin.test.mjs",
-            "line": 19
-          }
-        },
-        {
-          "name": "the likes tabs only choose which list is on show and use the supplied plaques",
-          "source": {
-            "file": "tests/indigo-skin.test.mjs",
-            "line": 50
-          }
-        }
-      ],
-      "reason": null
+      "status": "pending",
+      "fingerprint": "fa30bf3c4d19a3c2dc8159ef13e37e40115c316198c417fde0034632ea305e33"
     },
     "browser": {
-      "status": "running",
-      "fingerprint": "6981bc586c0c241c4e95d2a4ea219837021dc6d95078b80bdb2ba127f925023f",
-      "startedAt": "2026-12-15T06:17:45.301Z",
-      "total": 29,
-      "passed": 1,
-      "failed": 0,
-      "failures": [],
-      "completed": 1
+      "status": "pending",
+      "fingerprint": "fa30bf3c4d19a3c2dc8159ef13e37e40115c316198c417fde0034632ea305e33"
     }
   },
-  "heartbeatAt": "2026-12-15T06:18:37.167Z",
-  "publishError": null
+  "heartbeatAt": "2026-12-15T06:19:51.494Z",
+  "publishError": null,
+  "pendingSource": true
 }
