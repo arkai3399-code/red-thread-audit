@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "title": "赤い糸 / 全経路点検",
-  "fingerprint": "1bd8d8e10b7d2455b09fd2bfcd4c0dc2b30888be967764068a36e27c1a4905d6",
+  "fingerprint": "7935a08149287759e19d1edc24dda97bb8255b890c08488365233df2d6d100c0",
   "toolHash": "b163787541e1ee78d3ba95cf8b20378541aabc2e4426f77b3201b0f683625235",
-  "checkedAt": "2026-12-15T05:29:36.768Z",
+  "checkedAt": "2026-12-15T05:30:14.773Z",
   "workerStatus": "queued",
   "syncMode": "local",
   "source": {
@@ -9484,11 +9484,11 @@
   ],
   "changes": {
     "baseline": false,
-    "added": 1,
-    "removed": 1,
+    "added": 0,
+    "removed": 0,
     "files": [
-      "dist/app.js",
-      "dist/indigo-ito.css"
+      "tests/browser-likes-tabs.cjs",
+      "tests/indigo-skin.test.mjs"
     ],
     "removedFiles": []
   },
@@ -9542,7 +9542,7 @@
     "tests/browser-identity-submission.cjs": "153ccb92f3cb744c8dacf8a175452a002eb360ae99c509c322a3d618f143f813",
     "tests/browser-journey.cjs": "5e00d57484831d92dc586a763fb110d2a07f57f759640a20ed86ed66174434e8",
     "tests/browser-layout.cjs": "c92c4b3c6892b0b3766c4516c3af16c3561f35af39e0ebc083a1687e87a23bc1",
-    "tests/browser-likes-tabs.cjs": "d1fda492c762e01d6ae636e20d66924215225f053c38ad139bfb56e693d8049c",
+    "tests/browser-likes-tabs.cjs": "66e51ea474b964c12a26c125d8c61c3cc50d673443d8fa88b72bf094eff137f7",
     "tests/browser-message-access.cjs": "f81f1145c18b4bd799b126db86e4092d550535a44fa1804330aa564e34de9930",
     "tests/browser-message-approval.cjs": "8908d98bbe8c8e7ce9ac47cd839c06a95a91b92b8ca271f3758f421e376f6a03",
     "tests/browser-message-sections.cjs": "df86f2e6c0b4c3d54917e5c5681fbc1a4b10f997ef82cb9c847ab179c7e3ed78",
@@ -9574,7 +9574,7 @@
     "tests/identity-submission-controls.cjs": "fce68dc109fee5a62e2893c7dc393372d11503de17b8754d33934ffa0226841f",
     "tests/identity-submission.test.mjs": "ac82467fc591dff94ea66cd74ec3e1529b9de8a294407e4aa01d7169cd4fb7be",
     "tests/independent-submission.test.mjs": "37a813ed25aa22ed4d61ce387ad01d1403605b944cef4ed7ee50a099da086124",
-    "tests/indigo-skin.test.mjs": "ce44b8ff3898dc4a7af3bc21d40caee1ab8c472ef971add53b03a671d44d6b00",
+    "tests/indigo-skin.test.mjs": "d6571c59b14168f2477a7eaa7f3f816c991a171633bc0385b506debd2d28ff6f",
     "tests/message-access.test.mjs": "a08fd5b7965e32dc28c5111ed8544125217cb0830a9e342a2e781a8c0b5e092c",
     "tests/message-approval.test.mjs": "3e1b5725f6ebf8a4822e77f1bcd07596b07d0984c2e7ab31aa0a3da9cbda2d2b",
     "tests/message-sections-controls.cjs": "ddcee6e74abaa5a25a858c97ee76e10c1238b9626b18ad47feb61fc7b1863bff",
@@ -9624,14 +9624,14 @@
   "tests": {
     "unit": {
       "status": "pending",
-      "fingerprint": "1bd8d8e10b7d2455b09fd2bfcd4c0dc2b30888be967764068a36e27c1a4905d6"
+      "fingerprint": "7935a08149287759e19d1edc24dda97bb8255b890c08488365233df2d6d100c0"
     },
     "browser": {
       "status": "pending",
-      "fingerprint": "1bd8d8e10b7d2455b09fd2bfcd4c0dc2b30888be967764068a36e27c1a4905d6"
+      "fingerprint": "7935a08149287759e19d1edc24dda97bb8255b890c08488365233df2d6d100c0"
     }
   },
-  "heartbeatAt": "2026-12-15T05:29:42.876Z",
+  "heartbeatAt": "2026-12-15T05:30:20.400Z",
   "publishError": null,
   "pendingSource": true
 }
