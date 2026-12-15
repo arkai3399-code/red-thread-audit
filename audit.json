@@ -3,8 +3,8 @@
   "title": "赤い糸 / 全経路点検",
   "fingerprint": "de3316c19bd4388fc828d707789fd067b2cdfc7a136a7f0734f41232a256919f",
   "toolHash": "b163787541e1ee78d3ba95cf8b20378541aabc2e4426f77b3201b0f683625235",
-  "checkedAt": "2026-12-15T06:20:37.646Z",
-  "workerStatus": "queued",
+  "checkedAt": "2026-12-15T06:43:43.945Z",
+  "workerStatus": "testing",
   "syncMode": "local",
   "source": {
     "commit": "b87fa5af46657ba429cc79195026edc5aa9ed018",
@@ -9481,10 +9481,7 @@
     "baseline": false,
     "added": 0,
     "removed": 0,
-    "files": [
-      "tests/browser-face-silhouette.cjs",
-      "tests/browser-likes-tabs.cjs"
-    ],
+    "files": [],
     "removedFiles": []
   },
   "fileHashes": {
@@ -9618,15 +9615,59 @@
   ],
   "tests": {
     "unit": {
-      "status": "pending",
-      "fingerprint": "de3316c19bd4388fc828d707789fd067b2cdfc7a136a7f0734f41232a256919f"
+      "status": "failed",
+      "fingerprint": "de3316c19bd4388fc828d707789fd067b2cdfc7a136a7f0734f41232a256919f",
+      "startedAt": "2026-12-15T06:43:49.461Z",
+      "finishedAt": "2026-12-15T06:43:59.628Z",
+      "total": 2371,
+      "passed": 2366,
+      "failed": 5,
+      "skipped": 0,
+      "failures": [
+        {
+          "name": "every picture the cover names is shipped",
+          "source": {
+            "file": "tests/cover.test.mjs",
+            "line": 9
+          }
+        },
+        {
+          "name": "every picture the search screen names is shipped",
+          "source": {
+            "file": "tests/discover-sample.test.mjs",
+            "line": 10
+          }
+        },
+        {
+          "name": "each of the twenty numbered pictures is shipped and named by the search-card style",
+          "source": {
+            "file": "tests/face-silhouette.test.mjs",
+            "line": 47
+          }
+        },
+        {
+          "name": "every picture the indigo style sheet names is shipped",
+          "source": {
+            "file": "tests/indigo-skin.test.mjs",
+            "line": 19
+          }
+        },
+        {
+          "name": "the likes tabs only choose which list is on show and use the supplied plaques",
+          "source": {
+            "file": "tests/indigo-skin.test.mjs",
+            "line": 50
+          }
+        }
+      ],
+      "reason": null
     },
     "browser": {
-      "status": "pending",
-      "fingerprint": "de3316c19bd4388fc828d707789fd067b2cdfc7a136a7f0734f41232a256919f"
+      "status": "running",
+      "fingerprint": "de3316c19bd4388fc828d707789fd067b2cdfc7a136a7f0734f41232a256919f",
+      "total": 0,
+      "completed": 0
     }
   },
-  "heartbeatAt": "2026-12-15T06:20:43.822Z",
-  "publishError": null,
-  "pendingSource": true
+  "heartbeatAt": "2026-12-15T06:43:59.634Z"
 }
