@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "title": "赤い糸 / 全経路点検",
-  "fingerprint": "6e2a9618e137d7e86b69295c806db062828b65e326f1f461c7553d83da70d388",
+  "fingerprint": "ca4c6bd83902f87f5e545563bdcc24e11399f7fd1375b9297691bbf39b48cc8a",
   "toolHash": "b163787541e1ee78d3ba95cf8b20378541aabc2e4426f77b3201b0f683625235",
-  "checkedAt": "2026-12-15T06:07:15.106Z",
+  "checkedAt": "2026-12-15T06:08:36.772Z",
   "workerStatus": "queued",
   "syncMode": "local",
   "source": {
@@ -9482,8 +9482,7 @@
     "added": 0,
     "removed": 0,
     "files": [
-      "dist/cover-ito.css",
-      "dist/discover-ito.css"
+      "dist/indigo-ito.css"
     ],
     "removedFiles": []
   },
@@ -9499,7 +9498,7 @@
     "dist/help-ui.js": "2bb57fb6dfcd518519362b630d893633f8bc135f8a995cfe407315c3dd7e0ad1",
     "dist/identity-submission.js": "f3d8f4130e4b084104d3c1874fc8e38f1a9cd2ecb0257d85bfaf116643467c83",
     "dist/index.html": "2e20ea1f5efa0ff194743d2c2f1731665eb4338a64b6bdb54f43b6ce54a9e093",
-    "dist/indigo-ito.css": "c81e2dca4c0585053c6258c5b600af4abed397fbcb82d0199d5575f7d9f2052c",
+    "dist/indigo-ito.css": "992a7484d6114f73fd1ff8118cc95cbbf9dfd6c48896077b7c3ef3aebfe8bda2",
     "dist/ito-theme.css": "0cea30c5ad07f0da3008e5856d875098d4dedee819e076508fca3835eefb2970",
     "dist/model.js": "b4c2b65440af6bdca7a894842f924cd66653864dd2d0b0c4e2485daad71d40f9",
     "dist/panda-personality/compatibility-source-manifest.js": "0077483da4b7befe17aaa4943cdff0398c3b5f9261586bc7b5b40692d2fff259",
@@ -9619,14 +9618,14 @@
   "tests": {
     "unit": {
       "status": "pending",
-      "fingerprint": "6e2a9618e137d7e86b69295c806db062828b65e326f1f461c7553d83da70d388"
+      "fingerprint": "ca4c6bd83902f87f5e545563bdcc24e11399f7fd1375b9297691bbf39b48cc8a"
     },
     "browser": {
       "status": "pending",
-      "fingerprint": "6e2a9618e137d7e86b69295c806db062828b65e326f1f461c7553d83da70d388"
+      "fingerprint": "ca4c6bd83902f87f5e545563bdcc24e11399f7fd1375b9297691bbf39b48cc8a"
     }
   },
-  "heartbeatAt": "2026-12-15T06:07:21.555Z",
+  "heartbeatAt": "2026-12-15T06:08:42.592Z",
   "publishError": null,
   "pendingSource": true
 }
