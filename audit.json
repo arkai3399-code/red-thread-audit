@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "title": "赤い糸 / 全経路点検",
-  "fingerprint": "fbbc367f1b43828fed8bb873d09cb10b297178d11c5295ef63bb2149e7369271",
+  "fingerprint": "dd4790a68913952c742dccd52ef8ab92342a79a8413473973577b376cf6b6b06",
   "toolHash": "b163787541e1ee78d3ba95cf8b20378541aabc2e4426f77b3201b0f683625235",
-  "checkedAt": "2026-12-15T03:17:53.582Z",
-  "workerStatus": "testing",
+  "checkedAt": "2026-12-15T03:37:47.850Z",
+  "workerStatus": "queued",
   "syncMode": "local",
   "source": {
     "commit": "b87fa5af46657ba429cc79195026edc5aa9ed018",
@@ -160,7 +160,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 987,
+            "line": 994,
             "effects": []
           },
           "effects": [],
@@ -198,7 +198,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 913,
+            "line": 920,
             "effects": []
           },
           "effects": [],
@@ -356,7 +356,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 921,
+            "line": 928,
             "effects": []
           },
           "effects": [],
@@ -377,7 +377,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 921,
+            "line": 928,
             "effects": []
           },
           "effects": [],
@@ -440,7 +440,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1572,
+            "line": 1579,
             "effects": []
           },
           "effects": [],
@@ -461,7 +461,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1572,
+            "line": 1579,
             "effects": []
           },
           "effects": [],
@@ -482,7 +482,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1572,
+            "line": 1579,
             "effects": []
           },
           "effects": [],
@@ -503,7 +503,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1572,
+            "line": 1579,
             "effects": []
           },
           "effects": [],
@@ -524,7 +524,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1572,
+            "line": 1579,
             "effects": []
           },
           "effects": [],
@@ -545,7 +545,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1572,
+            "line": 1579,
             "effects": []
           },
           "effects": [],
@@ -566,7 +566,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1572,
+            "line": 1579,
             "effects": []
           },
           "effects": [],
@@ -608,7 +608,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 921,
+            "line": 928,
             "effects": []
           },
           "effects": [],
@@ -671,7 +671,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1572,
+            "line": 1579,
             "effects": []
           },
           "effects": [],
@@ -692,7 +692,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1572,
+            "line": 1579,
             "effects": []
           },
           "effects": [],
@@ -713,7 +713,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 921,
+            "line": 928,
             "effects": []
           },
           "effects": [],
@@ -755,7 +755,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 921,
+            "line": 928,
             "effects": []
           },
           "effects": [],
@@ -797,7 +797,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 930,
+            "line": 937,
             "effects": []
           },
           "effects": [],
@@ -818,7 +818,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 929,
+            "line": 936,
             "effects": []
           },
           "effects": [],
@@ -839,7 +839,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 921,
+            "line": 928,
             "effects": []
           },
           "effects": [],
@@ -909,7 +909,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1321,
+            "line": 1328,
             "effects": [
               "complete",
               "startAuth"
@@ -936,7 +936,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1564,
+            "line": 1571,
             "effects": []
           },
           "effects": [],
@@ -985,7 +985,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1340,
+            "line": 1347,
             "effects": [
               "verifyAuth"
             ]
@@ -1010,7 +1010,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1564,
+            "line": 1571,
             "effects": []
           },
           "effects": [],
@@ -1031,7 +1031,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1022,
+            "line": 1029,
             "effects": [
               "startAuth"
             ]
@@ -1067,7 +1067,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 978,
+            "line": 985,
             "effects": []
           },
           "effects": [],
@@ -1105,7 +1105,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1564,
+            "line": 1571,
             "effects": []
           },
           "effects": [],
@@ -1126,7 +1126,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1564,
+            "line": 1571,
             "effects": []
           },
           "effects": [],
@@ -1147,7 +1147,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1564,
+            "line": 1571,
             "effects": []
           },
           "effects": [],
@@ -1168,7 +1168,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1564,
+            "line": 1571,
             "effects": []
           },
           "effects": [],
@@ -1189,7 +1189,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1564,
+            "line": 1571,
             "effects": []
           },
           "effects": [],
@@ -1210,7 +1210,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1424,
+            "line": 1431,
             "effects": [
               "searchPreferences",
               "saveSearchPreferences"
@@ -1237,7 +1237,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1564,
+            "line": 1571,
             "effects": []
           },
           "effects": [],
@@ -1258,7 +1258,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1564,
+            "line": 1571,
             "effects": []
           },
           "effects": [],
@@ -1279,7 +1279,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1564,
+            "line": 1571,
             "effects": []
           },
           "effects": [],
@@ -1317,7 +1317,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 960,
+            "line": 967,
             "effects": [
               "clearUnavailableSearch"
             ]
@@ -1393,7 +1393,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1064,
+            "line": 1071,
             "effects": [
               "visit"
             ]
@@ -1418,7 +1418,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1072,
+            "line": 1079,
             "effects": [
               "skip"
             ]
@@ -1471,7 +1471,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1149,
+            "line": 1156,
             "effects": []
           },
           "effects": [],
@@ -1492,7 +1492,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1162,
+            "line": 1169,
             "effects": []
           },
           "effects": [],
@@ -1547,7 +1547,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1105,
+            "line": 1112,
             "effects": []
           },
           "effects": [],
@@ -1602,7 +1602,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1069,
+            "line": 1076,
             "effects": []
           },
           "effects": [],
@@ -1634,7 +1634,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1064,
+            "line": 1071,
             "effects": [
               "visit"
             ]
@@ -1659,7 +1659,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1115,
+            "line": 1122,
             "effects": [
               "acceptLike",
               "rollbackLikeAcceptance"
@@ -1737,7 +1737,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1105,
+            "line": 1112,
             "effects": []
           },
           "effects": [],
@@ -1769,7 +1769,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 978,
+            "line": 985,
             "effects": []
           },
           "effects": [],
@@ -1807,7 +1807,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 978,
+            "line": 985,
             "effects": []
           },
           "effects": [],
@@ -1828,7 +1828,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1064,
+            "line": 1071,
             "effects": [
               "visit"
             ]
@@ -1864,7 +1864,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1102,
+            "line": 1109,
             "effects": []
           },
           "effects": [],
@@ -1896,7 +1896,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1033,
+            "line": 1040,
             "effects": []
           },
           "effects": [],
@@ -1985,7 +1985,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1564,
+            "line": 1571,
             "effects": []
           },
           "effects": [],
@@ -2006,7 +2006,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1142,
+            "line": 1149,
             "effects": [
               "messageStats"
             ]
@@ -2031,7 +2031,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1165,
+            "line": 1172,
             "effects": [
               "pendingMessageApproval"
             ]
@@ -2056,7 +2056,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1126,
+            "line": 1133,
             "effects": [
               "acceptMessage",
               "rollbackMessageAcceptance"
@@ -2083,7 +2083,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1115,
+            "line": 1122,
             "effects": [
               "acceptLike",
               "rollbackLikeAcceptance"
@@ -2110,7 +2110,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1095,
+            "line": 1102,
             "effects": []
           },
           "effects": [],
@@ -2131,7 +2131,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1064,
+            "line": 1071,
             "effects": [
               "visit"
             ]
@@ -2173,7 +2173,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1109,
+            "line": 1116,
             "effects": []
           },
           "effects": [],
@@ -2205,7 +2205,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1105,
+            "line": 1112,
             "effects": []
           },
           "effects": [],
@@ -2226,7 +2226,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1105,
+            "line": 1112,
             "effects": []
           },
           "effects": [],
@@ -2264,7 +2264,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1448,
+            "line": 1455,
             "effects": [
               "addCandidate"
             ]
@@ -2289,7 +2289,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1564,
+            "line": 1571,
             "effects": []
           },
           "effects": [],
@@ -2310,7 +2310,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1194,
+            "line": 1201,
             "effects": [
               "chooseCandidate"
             ]
@@ -2335,7 +2335,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1202,
+            "line": 1209,
             "effects": [
               "propose"
             ]
@@ -2360,7 +2360,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1198,
+            "line": 1205,
             "effects": [
               "extendSchedule"
             ]
@@ -2385,7 +2385,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1206,
+            "line": 1213,
             "effects": [
               "approveProposal"
             ]
@@ -2410,7 +2410,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1455,
+            "line": 1462,
             "effects": [
               "savePreferences"
             ]
@@ -2435,7 +2435,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1564,
+            "line": 1571,
             "effects": []
           },
           "effects": [],
@@ -2456,7 +2456,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1564,
+            "line": 1571,
             "effects": []
           },
           "effects": [],
@@ -2488,7 +2488,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 978,
+            "line": 985,
             "effects": []
           },
           "effects": [],
@@ -2509,7 +2509,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 978,
+            "line": 985,
             "effects": []
           },
           "effects": [],
@@ -2592,7 +2592,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1347,
+            "line": 1354,
             "effects": [
               "submitFacePhoto"
             ]
@@ -2617,7 +2617,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1564,
+            "line": 1571,
             "effects": []
           },
           "effects": [],
@@ -2638,7 +2638,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1353,
+            "line": 1360,
             "effects": [
               "submitNonFace"
             ]
@@ -2663,7 +2663,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1564,
+            "line": 1571,
             "effects": []
           },
           "effects": [],
@@ -2718,7 +2718,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1045,
+            "line": 1052,
             "effects": []
           },
           "effects": [],
@@ -2739,7 +2739,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1389,
+            "line": 1396,
             "effects": [
               "saveProfile"
             ]
@@ -2764,7 +2764,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1564,
+            "line": 1571,
             "effects": []
           },
           "effects": [],
@@ -2785,7 +2785,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1564,
+            "line": 1571,
             "effects": []
           },
           "effects": [],
@@ -2806,7 +2806,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1564,
+            "line": 1571,
             "effects": []
           },
           "effects": [],
@@ -2827,7 +2827,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1564,
+            "line": 1571,
             "effects": []
           },
           "effects": [],
@@ -2848,7 +2848,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1564,
+            "line": 1571,
             "effects": []
           },
           "effects": [],
@@ -2908,7 +2908,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 957,
+            "line": 964,
             "effects": []
           },
           "effects": [],
@@ -2929,7 +2929,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 956,
+            "line": 963,
             "effects": []
           },
           "effects": [],
@@ -2950,7 +2950,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 951,
+            "line": 958,
             "effects": []
           },
           "effects": [],
@@ -2971,7 +2971,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 952,
+            "line": 959,
             "effects": []
           },
           "effects": [],
@@ -2992,7 +2992,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1060,
+            "line": 1067,
             "effects": [
               "submitReview"
             ]
@@ -3017,7 +3017,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1039,
+            "line": 1046,
             "effects": []
           },
           "effects": [],
@@ -3066,7 +3066,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1564,
+            "line": 1571,
             "effects": []
           },
           "effects": [],
@@ -3087,7 +3087,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1564,
+            "line": 1571,
             "effects": []
           },
           "effects": [],
@@ -3108,7 +3108,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1564,
+            "line": 1571,
             "effects": []
           },
           "effects": [],
@@ -3129,7 +3129,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1564,
+            "line": 1571,
             "effects": []
           },
           "effects": [],
@@ -3150,7 +3150,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1564,
+            "line": 1571,
             "effects": []
           },
           "effects": [],
@@ -3205,7 +3205,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1398,
+            "line": 1405,
             "effects": [
               "validateDiagnosis"
             ]
@@ -3275,7 +3275,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1049,
+            "line": 1056,
             "effects": [
               "confirmDiagnosis"
             ]
@@ -3328,7 +3328,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1405,
+            "line": 1412,
             "effects": [
               "requestCorrection"
             ]
@@ -3381,7 +3381,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1411,
+            "line": 1418,
             "effects": [
               "checkFailure"
             ]
@@ -3621,7 +3621,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 913,
+            "line": 920,
             "effects": []
           },
           "effects": [],
@@ -3670,7 +3670,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1377,
+            "line": 1384,
             "effects": [
               "startAuth"
             ]
@@ -3695,7 +3695,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1564,
+            "line": 1571,
             "effects": []
           },
           "effects": [],
@@ -3727,7 +3727,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1210,
+            "line": 1217,
             "effects": []
           },
           "effects": [],
@@ -3776,7 +3776,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1259,
+            "line": 1266,
             "effects": [
               "setPrivate",
               "privateMode"
@@ -3831,7 +3831,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1460,
+            "line": 1467,
             "effects": [
               "checkFailure"
             ]
@@ -3856,7 +3856,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1564,
+            "line": 1571,
             "effects": []
           },
           "effects": [],
@@ -3877,7 +3877,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1564,
+            "line": 1571,
             "effects": []
           },
           "effects": [],
@@ -3932,7 +3932,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1105,
+            "line": 1112,
             "effects": []
           },
           "effects": [],
@@ -3981,7 +3981,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1158,
+            "line": 1165,
             "effects": [
               "unhide"
             ]
@@ -4096,7 +4096,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1466,
+            "line": 1473,
             "effects": [
               "report"
             ]
@@ -4121,7 +4121,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1564,
+            "line": 1571,
             "effects": []
           },
           "effects": [],
@@ -4170,7 +4170,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1473,
+            "line": 1480,
             "effects": [
               "appeal"
             ]
@@ -4195,7 +4195,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1564,
+            "line": 1571,
             "effects": []
           },
           "effects": [],
@@ -4244,7 +4244,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1295,
+            "line": 1302,
             "effects": []
           },
           "effects": [],
@@ -4289,7 +4289,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1102,
+            "line": 1109,
             "effects": []
           },
           "effects": [],
@@ -4310,7 +4310,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 966,
+            "line": 973,
             "effects": []
           },
           "effects": [],
@@ -4365,7 +4365,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1105,
+            "line": 1112,
             "effects": []
           },
           "effects": [],
@@ -4386,7 +4386,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 978,
+            "line": 985,
             "effects": []
           },
           "effects": [],
@@ -4407,7 +4407,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 978,
+            "line": 985,
             "effects": []
           },
           "effects": [],
@@ -4428,7 +4428,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1564,
+            "line": 1571,
             "effects": []
           },
           "effects": [],
@@ -4449,7 +4449,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1217,
+            "line": 1224,
             "effects": []
           },
           "effects": [],
@@ -4470,7 +4470,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1226,
+            "line": 1233,
             "effects": []
           },
           "effects": [],
@@ -4491,7 +4491,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1210,
+            "line": 1217,
             "effects": []
           },
           "effects": [],
@@ -4512,7 +4512,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1223,
+            "line": 1230,
             "effects": []
           },
           "effects": [],
@@ -4533,7 +4533,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1242,
+            "line": 1249,
             "effects": [
               "purchase"
             ]
@@ -4558,7 +4558,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1223,
+            "line": 1230,
             "effects": []
           },
           "effects": [],
@@ -4579,7 +4579,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1303,
+            "line": 1310,
             "effects": [
               "reregister"
             ]
@@ -4604,7 +4604,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1473,
+            "line": 1480,
             "effects": [
               "appeal"
             ]
@@ -4629,7 +4629,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1564,
+            "line": 1571,
             "effects": []
           },
           "effects": [],
@@ -4650,7 +4650,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 994,
+            "line": 1001,
             "effects": []
           },
           "effects": [],
@@ -4671,7 +4671,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1564,
+            "line": 1571,
             "effects": []
           },
           "effects": [],
@@ -4709,7 +4709,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1017,
+            "line": 1024,
             "effects": [
               "advance"
             ]
@@ -4734,7 +4734,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1564,
+            "line": 1571,
             "effects": []
           },
           "effects": [],
@@ -4755,7 +4755,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1056,
+            "line": 1063,
             "effects": [
               "decideCorrection"
             ]
@@ -4780,7 +4780,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1263,
+            "line": 1270,
             "effects": [
               "eligible",
               "canView",
@@ -4815,7 +4815,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1271,
+            "line": 1278,
             "effects": [
               "outgoing",
               "acceptLike"
@@ -4842,7 +4842,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1279,
+            "line": 1286,
             "effects": [
               "canView",
               "visit"
@@ -4869,7 +4869,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1287,
+            "line": 1294,
             "effects": [
               "discover",
               "emit"
@@ -4896,7 +4896,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1564,
+            "line": 1571,
             "effects": []
           },
           "effects": [],
@@ -4917,7 +4917,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1005,
+            "line": 1012,
             "effects": []
           },
           "effects": [],
@@ -4925,7 +4925,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 868,
+          "line": 875,
           "owner": "render",
           "kind": "action",
           "target": "registration-exit",
@@ -4934,11 +4934,11 @@
           "id": "68d25e0c5fd4dacf",
           "source": {
             "file": "dist/app.js",
-            "line": 868
+            "line": 875
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 921,
+            "line": 928,
             "effects": []
           },
           "effects": [],
@@ -4946,7 +4946,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 887,
+          "line": 894,
           "owner": "render",
           "kind": "navigation",
           "target": null,
@@ -4955,7 +4955,7 @@
           "id": "bc5d3969cd42cc34",
           "source": {
             "file": "dist/app.js",
-            "line": 887
+            "line": 894
           },
           "handler": null,
           "effects": [],
@@ -4963,7 +4963,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 894,
+          "line": 901,
           "owner": "render",
           "kind": "action",
           "target": "logout",
@@ -4972,11 +4972,11 @@
           "id": "819545f4e0f4f455",
           "source": {
             "file": "dist/app.js",
-            "line": 894
+            "line": 901
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 994,
+            "line": 1001,
             "effects": []
           },
           "effects": [],
@@ -4984,7 +4984,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 894,
+          "line": 901,
           "owner": "render",
           "kind": "action",
           "target": "go",
@@ -4993,11 +4993,11 @@
           "id": "df33d0d502b7d655",
           "source": {
             "file": "dist/app.js",
-            "line": 894
+            "line": 901
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 978,
+            "line": 985,
             "effects": []
           },
           "effects": [],
@@ -5005,7 +5005,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 894,
+          "line": 901,
           "owner": "render",
           "kind": "action",
           "target": "home",
@@ -5014,11 +5014,11 @@
           "id": "3bbbd2ed6854f008",
           "source": {
             "file": "dist/app.js",
-            "line": 894
+            "line": 901
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 974,
+            "line": 981,
             "effects": []
           },
           "effects": [],
@@ -5026,7 +5026,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 916,
+          "line": 923,
           "owner": "action",
           "kind": "transition",
           "target": "registration-demo",
@@ -5035,7 +5035,7 @@
           "id": "b3f1fbb1d083cada",
           "source": {
             "file": "dist/app.js",
-            "line": 916
+            "line": 923
           },
           "handler": null,
           "effects": [],
@@ -5043,7 +5043,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 926,
+          "line": 933,
           "owner": "action",
           "kind": "transition",
           "target": null,
@@ -5052,7 +5052,7 @@
           "id": "874028191bef8b34",
           "source": {
             "file": "dist/app.js",
-            "line": 926
+            "line": 933
           },
           "handler": null,
           "effects": [],
@@ -5060,7 +5060,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 975,
+          "line": 982,
           "owner": "action",
           "kind": "transition",
           "target": null,
@@ -5069,7 +5069,7 @@
           "id": "874028191bef8b34",
           "source": {
             "file": "dist/app.js",
-            "line": 975
+            "line": 982
           },
           "handler": null,
           "effects": [],
@@ -5077,7 +5077,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 984,
+          "line": 991,
           "owner": "action",
           "kind": "transition",
           "target": null,
@@ -5086,7 +5086,7 @@
           "id": "874028191bef8b34",
           "source": {
             "file": "dist/app.js",
-            "line": 984
+            "line": 991
           },
           "handler": null,
           "effects": [],
@@ -5094,7 +5094,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 1002,
+          "line": 1009,
           "owner": "action",
           "kind": "transition",
           "target": "start",
@@ -5103,7 +5103,7 @@
           "id": "92fff09b54ffded3",
           "source": {
             "file": "dist/app.js",
-            "line": 1002
+            "line": 1009
           },
           "handler": null,
           "effects": [],
@@ -5111,7 +5111,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 1006,
+          "line": 1013,
           "owner": "action",
           "kind": "action",
           "target": "confirm-reset",
@@ -5120,11 +5120,11 @@
           "id": "244a560fcd51ba3d",
           "source": {
             "file": "dist/app.js",
-            "line": 1006
+            "line": 1013
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1009,
+            "line": 1016,
             "effects": [
               "reset"
             ]
@@ -5136,7 +5136,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 1014,
+          "line": 1021,
           "owner": "action",
           "kind": "transition",
           "target": "start",
@@ -5145,7 +5145,7 @@
           "id": "92fff09b54ffded3",
           "source": {
             "file": "dist/app.js",
-            "line": 1014
+            "line": 1021
           },
           "handler": null,
           "effects": [],
@@ -5153,7 +5153,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 1036,
+          "line": 1043,
           "owner": "action",
           "kind": "transition",
           "target": "reviews",
@@ -5162,7 +5162,7 @@
           "id": "3794b58bc4d4af6e",
           "source": {
             "file": "dist/app.js",
-            "line": 1036
+            "line": 1043
           },
           "handler": null,
           "effects": [],
@@ -5170,7 +5170,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 1042,
+          "line": 1049,
           "owner": "action",
           "kind": "transition",
           "target": null,
@@ -5179,7 +5179,7 @@
           "id": "874028191bef8b34",
           "source": {
             "file": "dist/app.js",
-            "line": 1042
+            "line": 1049
           },
           "handler": null,
           "effects": [],
@@ -5187,7 +5187,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 1053,
+          "line": 1060,
           "owner": "action",
           "kind": "transition",
           "target": "discover",
@@ -5196,7 +5196,7 @@
           "id": "f8462541238b084d",
           "source": {
             "file": "dist/app.js",
-            "line": 1053
+            "line": 1060
           },
           "handler": null,
           "effects": [],
@@ -5204,7 +5204,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 1067,
+          "line": 1074,
           "owner": "action",
           "kind": "transition",
           "target": "detail",
@@ -5213,11 +5213,11 @@
           "id": "d8a3421c7ffbc436",
           "source": {
             "file": "dist/app.js",
-            "line": 1067
+            "line": 1074
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1064,
+            "line": 1071,
             "effects": [
               "visit"
             ]
@@ -5229,7 +5229,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 1099,
+          "line": 1106,
           "owner": "action",
           "kind": "transition",
           "target": null,
@@ -5238,7 +5238,7 @@
           "id": "874028191bef8b34",
           "source": {
             "file": "dist/app.js",
-            "line": 1099
+            "line": 1106
           },
           "handler": null,
           "effects": [],
@@ -5246,7 +5246,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 1150,
+          "line": 1157,
           "owner": "action",
           "kind": "action",
           "target": "confirm-hide",
@@ -5255,11 +5255,11 @@
           "id": "93e8fca2fb7e6e31",
           "source": {
             "file": "dist/app.js",
-            "line": 1150
+            "line": 1157
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1152,
+            "line": 1159,
             "effects": [
               "hide"
             ]
@@ -5271,7 +5271,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 1155,
+          "line": 1162,
           "owner": "action",
           "kind": "transition",
           "target": "messages",
@@ -5280,7 +5280,7 @@
           "id": "94b5b7f376371899",
           "source": {
             "file": "dist/app.js",
-            "line": 1155
+            "line": 1162
           },
           "handler": null,
           "effects": [],
@@ -5288,7 +5288,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 1163,
+          "line": 1170,
           "owner": "action",
           "kind": "action",
           "target": "confirm-block",
@@ -5297,11 +5297,11 @@
           "id": "eef298d9558e30b3",
           "source": {
             "file": "dist/app.js",
-            "line": 1163
+            "line": 1170
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1188,
+            "line": 1195,
             "effects": [
               "block"
             ]
@@ -5313,7 +5313,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 1167,
+          "line": 1174,
           "owner": "action",
           "kind": "action",
           "target": "confirm-message-block",
@@ -5322,11 +5322,11 @@
           "id": "ca2bca171060e5f6",
           "source": {
             "file": "dist/app.js",
-            "line": 1167
+            "line": 1174
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1169,
+            "line": 1176,
             "effects": [
               "pendingMessageApproval",
               "conversation",
@@ -5342,30 +5342,13 @@
         },
         {
           "file": "dist/app.js",
-          "line": 1184,
+          "line": 1191,
           "owner": "action",
           "kind": "transition",
           "target": "messages",
           "label": "処理後の遷移",
           "dynamic": false,
           "id": "94b5b7f376371899",
-          "source": {
-            "file": "dist/app.js",
-            "line": 1184
-          },
-          "handler": null,
-          "effects": [],
-          "group": "shared"
-        },
-        {
-          "file": "dist/app.js",
-          "line": 1191,
-          "owner": "action",
-          "kind": "transition",
-          "target": "safety",
-          "label": "処理後の遷移",
-          "dynamic": false,
-          "id": "c53af584198efb18",
           "source": {
             "file": "dist/app.js",
             "line": 1191
@@ -5376,7 +5359,24 @@
         },
         {
           "file": "dist/app.js",
-          "line": 1296,
+          "line": 1198,
+          "owner": "action",
+          "kind": "transition",
+          "target": "safety",
+          "label": "処理後の遷移",
+          "dynamic": false,
+          "id": "c53af584198efb18",
+          "source": {
+            "file": "dist/app.js",
+            "line": 1198
+          },
+          "handler": null,
+          "effects": [],
+          "group": "shared"
+        },
+        {
+          "file": "dist/app.js",
+          "line": 1303,
           "owner": "action",
           "kind": "action",
           "target": "withdraw",
@@ -5385,11 +5385,11 @@
           "id": "0991dd6ded7afb66",
           "source": {
             "file": "dist/app.js",
-            "line": 1296
+            "line": 1303
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1298,
+            "line": 1305,
             "effects": [
               "withdraw"
             ]
@@ -5401,7 +5401,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 1301,
+          "line": 1308,
           "owner": "action",
           "kind": "transition",
           "target": "account",
@@ -5410,7 +5410,7 @@
           "id": "490c1d34ca6e9b1c",
           "source": {
             "file": "dist/app.js",
-            "line": 1301
+            "line": 1308
           },
           "handler": null,
           "effects": [],
@@ -5418,7 +5418,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 1306,
+          "line": 1313,
           "owner": "action",
           "kind": "transition",
           "target": "login",
@@ -5427,7 +5427,7 @@
           "id": "52c6c171d036d7b6",
           "source": {
             "file": "dist/app.js",
-            "line": 1306
+            "line": 1313
           },
           "handler": null,
           "effects": [],
@@ -5435,7 +5435,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 1335,
+          "line": 1342,
           "owner": "submitForm",
           "kind": "transition",
           "target": "sms",
@@ -5444,7 +5444,7 @@
           "id": "a42c7c69a1d6428f",
           "source": {
             "file": "dist/app.js",
-            "line": 1335
+            "line": 1342
           },
           "handler": null,
           "effects": [],
@@ -5452,7 +5452,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 1384,
+          "line": 1391,
           "owner": "submitForm",
           "kind": "transition",
           "target": "sms",
@@ -5461,7 +5461,7 @@
           "id": "a42c7c69a1d6428f",
           "source": {
             "file": "dist/app.js",
-            "line": 1384
+            "line": 1391
           },
           "handler": null,
           "effects": [],
@@ -5469,7 +5469,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 1394,
+          "line": 1401,
           "owner": "submitForm",
           "kind": "transition",
           "target": null,
@@ -5478,7 +5478,7 @@
           "id": "0d4ab2d8ec2473b4",
           "source": {
             "file": "dist/app.js",
-            "line": 1394
+            "line": 1401
           },
           "handler": null,
           "effects": [],
@@ -5486,7 +5486,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 1402,
+          "line": 1409,
           "owner": "submitForm",
           "kind": "transition",
           "target": "diagnosis-confirm",
@@ -5495,7 +5495,7 @@
           "id": "4ea113f287eff17f",
           "source": {
             "file": "dist/app.js",
-            "line": 1402
+            "line": 1409
           },
           "handler": null,
           "effects": [],
@@ -5503,7 +5503,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 1407,
+          "line": 1414,
           "owner": "submitForm",
           "kind": "transition",
           "target": "diagnosis",
@@ -5512,7 +5512,7 @@
           "id": "09760e389ba06a9f",
           "source": {
             "file": "dist/app.js",
-            "line": 1407
+            "line": 1414
           },
           "handler": null,
           "effects": [],
@@ -5520,7 +5520,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 1420,
+          "line": 1427,
           "owner": "submitForm",
           "kind": "transition",
           "target": "diagnosis",
@@ -5529,7 +5529,7 @@
           "id": "09760e389ba06a9f",
           "source": {
             "file": "dist/app.js",
-            "line": 1420
+            "line": 1427
           },
           "handler": null,
           "effects": [],
@@ -5537,7 +5537,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 1469,
+          "line": 1476,
           "owner": "submitForm",
           "kind": "transition",
           "target": "reports",
@@ -5546,7 +5546,7 @@
           "id": "dfd936b651108098",
           "source": {
             "file": "dist/app.js",
-            "line": 1469
+            "line": 1476
           },
           "handler": null,
           "effects": [],
@@ -5554,7 +5554,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 1640,
+          "line": 1647,
           "owner": "共通",
           "kind": "action",
           "target": "message-section",
@@ -5563,11 +5563,11 @@
           "id": "027cddcb839b3d72",
           "source": {
             "file": "dist/app.js",
-            "line": 1640
+            "line": 1647
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1102,
+            "line": 1109,
             "effects": []
           },
           "effects": [],
@@ -5575,7 +5575,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 1725,
+          "line": 1732,
           "owner": "refreshRuntimeState",
           "kind": "action",
           "target": "message-section",
@@ -5584,11 +5584,11 @@
           "id": "9826a188b8f591c1",
           "source": {
             "file": "dist/app.js",
-            "line": 1725
+            "line": 1732
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1102,
+            "line": 1109,
             "effects": []
           },
           "effects": [],
@@ -5596,7 +5596,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 1727,
+          "line": 1734,
           "owner": "refreshRuntimeState",
           "kind": "action",
           "target": "message-section",
@@ -5605,11 +5605,11 @@
           "id": "9826a188b8f591c1",
           "source": {
             "file": "dist/app.js",
-            "line": 1727
+            "line": 1734
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1102,
+            "line": 1109,
             "effects": []
           },
           "effects": [],
@@ -5630,7 +5630,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1217,
+            "line": 1224,
             "effects": []
           },
           "effects": [],
@@ -5651,7 +5651,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1254,
+            "line": 1261,
             "effects": [
               "stopRenewal"
             ]
@@ -5676,7 +5676,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1231,
+            "line": 1238,
             "effects": [
               "subscription"
             ]
@@ -5701,7 +5701,7 @@
           },
           "handler": {
             "file": "dist/app.js",
-            "line": 1231,
+            "line": 1238,
             "effects": [
               "subscription"
             ]
@@ -5978,7 +5978,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 1012,
+          "line": 1019,
           "owner": "action"
         }
       ]
@@ -6147,7 +6147,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 894,
+          "line": 901,
           "owner": "render"
         }
       ]
@@ -6429,17 +6429,22 @@
         },
         {
           "file": "dist/app.js",
-          "line": 884,
+          "line": 862,
           "owner": "render"
         },
         {
           "file": "dist/app.js",
-          "line": 892,
+          "line": 891,
           "owner": "render"
         },
         {
           "file": "dist/app.js",
-          "line": 1709,
+          "line": 899,
+          "owner": "render"
+        },
+        {
+          "file": "dist/app.js",
+          "line": 1716,
           "owner": "quotaSnapshot"
         }
       ]
@@ -6490,12 +6495,12 @@
         },
         {
           "file": "dist/app.js",
-          "line": 1264,
+          "line": 1271,
           "owner": "action"
         },
         {
           "file": "dist/app.js",
-          "line": 1332,
+          "line": 1339,
           "owner": "submitForm"
         }
       ]
@@ -6635,7 +6640,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 1234,
+          "line": 1241,
           "owner": "action"
         }
       ]
@@ -6749,7 +6754,7 @@
       "callers": [
         {
           "file": "dist/app.js",
-          "line": 1245,
+          "line": 1252,
           "owner": "action"
         }
       ]
@@ -6765,7 +6770,7 @@
       "callers": [
         {
           "file": "dist/app.js",
-          "line": 1255,
+          "line": 1262,
           "owner": "action"
         }
       ]
@@ -6811,7 +6816,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 1260,
+          "line": 1267,
           "owner": "action"
         }
       ]
@@ -6827,7 +6832,7 @@
       "callers": [
         {
           "file": "dist/app.js",
-          "line": 1260,
+          "line": 1267,
           "owner": "action"
         }
       ]
@@ -6858,7 +6863,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 1264,
+          "line": 1271,
           "owner": "action"
         },
         {
@@ -6889,7 +6894,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 1264,
+          "line": 1271,
           "owner": "action"
         }
       ]
@@ -6972,7 +6977,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 1264,
+          "line": 1271,
           "owner": "action"
         }
       ]
@@ -7028,12 +7033,12 @@
         },
         {
           "file": "dist/app.js",
-          "line": 1264,
+          "line": 1271,
           "owner": "action"
         },
         {
           "file": "dist/app.js",
-          "line": 1280,
+          "line": 1287,
           "owner": "action"
         }
       ]
@@ -7106,12 +7111,12 @@
         },
         {
           "file": "dist/app.js",
-          "line": 1083,
+          "line": 1090,
           "owner": "action"
         },
         {
           "file": "dist/app.js",
-          "line": 1709,
+          "line": 1716,
           "owner": "quotaSnapshot"
         }
       ]
@@ -7168,7 +7173,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 1425,
+          "line": 1432,
           "owner": "submitForm"
         }
       ]
@@ -7200,7 +7205,7 @@
       "callers": [
         {
           "file": "dist/app.js",
-          "line": 1427,
+          "line": 1434,
           "owner": "submitForm"
         }
       ]
@@ -7216,7 +7221,7 @@
       "callers": [
         {
           "file": "dist/app.js",
-          "line": 961,
+          "line": 968,
           "owner": "action"
         }
       ]
@@ -7232,12 +7237,12 @@
       "callers": [
         {
           "file": "dist/app.js",
-          "line": 1288,
+          "line": 1295,
           "owner": "action"
         },
         {
           "file": "dist/app.js",
-          "line": 1675,
+          "line": 1682,
           "owner": "共通"
         }
       ]
@@ -7300,7 +7305,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 1272,
+          "line": 1279,
           "owner": "action"
         }
       ]
@@ -7396,12 +7401,12 @@
       "callers": [
         {
           "file": "dist/app.js",
-          "line": 1117,
+          "line": 1124,
           "owner": "action"
         },
         {
           "file": "dist/app.js",
-          "line": 1275,
+          "line": 1282,
           "owner": "action"
         },
         {
@@ -7422,7 +7427,7 @@
       "callers": [
         {
           "file": "dist/app.js",
-          "line": 1119,
+          "line": 1126,
           "owner": "action"
         }
       ]
@@ -7453,12 +7458,12 @@
         },
         {
           "file": "dist/app.js",
-          "line": 1166,
+          "line": 1173,
           "owner": "action"
         },
         {
           "file": "dist/app.js",
-          "line": 1171,
+          "line": 1178,
           "owner": "action"
         }
       ]
@@ -7474,7 +7479,7 @@
       "callers": [
         {
           "file": "dist/app.js",
-          "line": 1129,
+          "line": 1136,
           "owner": "action"
         }
       ]
@@ -7490,7 +7495,7 @@
       "callers": [
         {
           "file": "dist/app.js",
-          "line": 1131,
+          "line": 1138,
           "owner": "action"
         }
       ]
@@ -7506,12 +7511,12 @@
       "callers": [
         {
           "file": "dist/app.js",
-          "line": 1081,
+          "line": 1088,
           "owner": "action"
         },
         {
           "file": "dist/app.js",
-          "line": 1267,
+          "line": 1274,
           "owner": "action"
         },
         {
@@ -7532,7 +7537,7 @@
       "callers": [
         {
           "file": "dist/app.js",
-          "line": 1074,
+          "line": 1081,
           "owner": "action"
         }
       ]
@@ -7548,7 +7553,7 @@
       "callers": [
         {
           "file": "dist/app.js",
-          "line": 1390,
+          "line": 1397,
           "owner": "submitForm"
         }
       ]
@@ -7637,7 +7642,7 @@
       "callers": [
         {
           "file": "dist/app.js",
-          "line": 1354,
+          "line": 1361,
           "owner": "submitForm"
         }
       ]
@@ -7653,7 +7658,7 @@
       "callers": [
         {
           "file": "dist/app.js",
-          "line": 1362,
+          "line": 1369,
           "owner": "submitForm"
         },
         {
@@ -7684,7 +7689,7 @@
       "callers": [
         {
           "file": "dist/app.js",
-          "line": 1371,
+          "line": 1378,
           "owner": "submitForm"
         }
       ]
@@ -7700,7 +7705,7 @@
       "callers": [
         {
           "file": "dist/app.js",
-          "line": 1348,
+          "line": 1355,
           "owner": "submitForm"
         },
         {
@@ -7721,7 +7726,7 @@
       "callers": [
         {
           "file": "dist/app.js",
-          "line": 1061,
+          "line": 1068,
           "owner": "action"
         }
       ]
@@ -7794,7 +7799,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 1173,
+          "line": 1180,
           "owner": "action"
         },
         {
@@ -7825,7 +7830,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 1143,
+          "line": 1150,
           "owner": "action"
         }
       ]
@@ -7882,7 +7887,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 894,
+          "line": 901,
           "owner": "render"
         }
       ]
@@ -8065,7 +8070,7 @@
       "callers": [
         {
           "file": "dist/app.js",
-          "line": 1441,
+          "line": 1448,
           "owner": "submitForm"
         },
         {
@@ -8121,7 +8126,7 @@
         },
         {
           "file": "dist/app.js",
-          "line": 1147,
+          "line": 1154,
           "owner": "action"
         }
       ]
@@ -8157,7 +8162,7 @@
       "callers": [
         {
           "file": "dist/app.js",
-          "line": 1153,
+          "line": 1160,
           "owner": "action"
         }
       ]
@@ -8173,7 +8178,7 @@
       "callers": [
         {
           "file": "dist/app.js",
-          "line": 1159,
+          "line": 1166,
           "owner": "action"
         }
       ]
@@ -8199,12 +8204,12 @@
       "callers": [
         {
           "file": "dist/app.js",
-          "line": 1174,
+          "line": 1181,
           "owner": "action"
         },
         {
           "file": "dist/app.js",
-          "line": 1189,
+          "line": 1196,
           "owner": "action"
         }
       ]
@@ -8236,7 +8241,7 @@
       "callers": [
         {
           "file": "dist/app.js",
-          "line": 1467,
+          "line": 1474,
           "owner": "submitForm"
         }
       ]
@@ -8252,12 +8257,12 @@
       "callers": [
         {
           "file": "dist/app.js",
-          "line": 1065,
+          "line": 1072,
           "owner": "action"
         },
         {
           "file": "dist/app.js",
-          "line": 1283,
+          "line": 1290,
           "owner": "action"
         }
       ]
@@ -8372,7 +8377,7 @@
       "callers": [
         {
           "file": "dist/app.js",
-          "line": 1291,
+          "line": 1298,
           "owner": "action"
         }
       ]
@@ -8404,17 +8409,17 @@
       "callers": [
         {
           "file": "dist/app.js",
-          "line": 860,
+          "line": 867,
           "owner": "render"
         },
         {
           "file": "dist/app.js",
-          "line": 879,
+          "line": 886,
           "owner": "render"
         },
         {
           "file": "dist/app.js",
-          "line": 1713,
+          "line": 1720,
           "owner": "refreshRuntimeState"
         }
       ]
@@ -8430,7 +8435,7 @@
       "callers": [
         {
           "file": "dist/app.js",
-          "line": 1018,
+          "line": 1025,
           "owner": "action"
         }
       ]
@@ -8446,17 +8451,17 @@
       "callers": [
         {
           "file": "dist/app.js",
-          "line": 1026,
+          "line": 1033,
           "owner": "action"
         },
         {
           "file": "dist/app.js",
-          "line": 1333,
+          "line": 1340,
           "owner": "submitForm"
         },
         {
           "file": "dist/app.js",
-          "line": 1382,
+          "line": 1389,
           "owner": "submitForm"
         }
       ]
@@ -8472,7 +8477,7 @@
       "callers": [
         {
           "file": "dist/app.js",
-          "line": 1341,
+          "line": 1348,
           "owner": "submitForm"
         }
       ]
@@ -8498,7 +8503,7 @@
       "callers": [
         {
           "file": "dist/app.js",
-          "line": 1050,
+          "line": 1057,
           "owner": "action"
         }
       ]
@@ -8524,7 +8529,7 @@
       "callers": [
         {
           "file": "dist/app.js",
-          "line": 1400,
+          "line": 1407,
           "owner": "submitForm"
         }
       ]
@@ -8540,7 +8545,7 @@
       "callers": [
         {
           "file": "dist/app.js",
-          "line": 1406,
+          "line": 1413,
           "owner": "submitForm"
         }
       ]
@@ -8556,7 +8561,7 @@
       "callers": [
         {
           "file": "dist/app.js",
-          "line": 1057,
+          "line": 1064,
           "owner": "action"
         }
       ]
@@ -8634,7 +8639,7 @@
       "callers": [
         {
           "file": "dist/app.js",
-          "line": 1450,
+          "line": 1457,
           "owner": "submitForm"
         }
       ]
@@ -8650,7 +8655,7 @@
       "callers": [
         {
           "file": "dist/app.js",
-          "line": 1195,
+          "line": 1202,
           "owner": "action"
         }
       ]
@@ -8666,7 +8671,7 @@
       "callers": [
         {
           "file": "dist/app.js",
-          "line": 1199,
+          "line": 1206,
           "owner": "action"
         }
       ]
@@ -8682,7 +8687,7 @@
       "callers": [
         {
           "file": "dist/app.js",
-          "line": 1203,
+          "line": 1210,
           "owner": "action"
         }
       ]
@@ -8698,7 +8703,7 @@
       "callers": [
         {
           "file": "dist/app.js",
-          "line": 1207,
+          "line": 1214,
           "owner": "action"
         }
       ]
@@ -8714,7 +8719,7 @@
       "callers": [
         {
           "file": "dist/app.js",
-          "line": 1456,
+          "line": 1463,
           "owner": "submitForm"
         }
       ]
@@ -8762,7 +8767,7 @@
       "callers": [
         {
           "file": "dist/app.js",
-          "line": 1299,
+          "line": 1306,
           "owner": "action"
         }
       ]
@@ -8778,7 +8783,7 @@
       "callers": [
         {
           "file": "dist/app.js",
-          "line": 1304,
+          "line": 1311,
           "owner": "action"
         }
       ]
@@ -8794,7 +8799,7 @@
       "callers": [
         {
           "file": "dist/app.js",
-          "line": 1630,
+          "line": 1637,
           "owner": "共通"
         }
       ]
@@ -8810,7 +8815,7 @@
       "callers": [
         {
           "file": "dist/app.js",
-          "line": 1474,
+          "line": 1481,
           "owner": "submitForm"
         }
       ]
@@ -8826,12 +8831,12 @@
       "callers": [
         {
           "file": "dist/app.js",
-          "line": 1416,
+          "line": 1423,
           "owner": "submitForm"
         },
         {
           "file": "dist/app.js",
-          "line": 1461,
+          "line": 1468,
           "owner": "submitForm"
         }
       ]
@@ -8894,139 +8899,139 @@
     },
     {
       "file": "dist/app.js",
-      "line": 1523,
+      "line": 1530,
       "event": "click",
       "owner": "共通"
     },
     {
       "file": "dist/app.js",
-      "line": 1545,
+      "line": 1552,
       "event": "submit",
       "owner": "共通"
     },
     {
       "file": "dist/app.js",
-      "line": 1564,
+      "line": 1571,
       "event": "input",
       "owner": "共通"
     },
     {
       "file": "dist/app.js",
-      "line": 1572,
+      "line": 1579,
       "event": "change",
       "owner": "共通"
     },
     {
       "file": "dist/app.js",
-      "line": 1639,
+      "line": 1646,
       "event": "keydown",
       "owner": "共通"
     },
     {
       "file": "dist/app.js",
-      "line": 1647,
+      "line": 1654,
       "event": "toggle",
       "owner": "共通"
     },
     {
       "file": "dist/app.js",
-      "line": 1653,
+      "line": 1660,
       "event": "pointerdown",
       "owner": "共通"
     },
     {
       "file": "dist/app.js",
-      "line": 1663,
+      "line": 1670,
       "event": "pointermove",
       "owner": "共通"
     },
     {
       "file": "dist/app.js",
-      "line": 1669,
+      "line": 1676,
       "event": "pointerup",
       "owner": "共通"
     },
     {
       "file": "dist/app.js",
-      "line": 1680,
+      "line": 1687,
       "event": "pointercancel",
       "owner": "共通"
     },
     {
       "file": "dist/app.js",
-      "line": 1681,
+      "line": 1688,
       "event": "lostpointercapture",
       "owner": "共通"
     },
     {
       "file": "dist/app.js",
-      "line": 1683,
+      "line": 1690,
       "event": "scroll",
       "owner": "共通"
     },
     {
       "file": "dist/app.js",
-      "line": 1687,
+      "line": 1694,
       "event": "cancel",
       "owner": "共通"
     },
     {
       "file": "dist/app.js",
-      "line": 1690,
+      "line": 1697,
       "event": "close",
       "owner": "共通"
     },
     {
       "file": "dist/app.js",
-      "line": 1691,
+      "line": 1698,
       "event": "visibilitychange",
       "owner": "共通"
     },
     {
       "file": "dist/app.js",
-      "line": 1694,
+      "line": 1701,
       "event": "resize",
       "owner": "共通"
     },
     {
       "file": "dist/app.js",
-      "line": 1695,
+      "line": 1702,
       "event": "pagehide",
       "owner": "共通"
     },
     {
       "file": "dist/app.js",
-      "line": 1701,
+      "line": 1708,
       "event": "pageshow",
       "owner": "共通"
     },
     {
       "file": "dist/app.js",
-      "line": 1735,
+      "line": 1742,
       "event": "pageshow",
       "owner": "共通"
     },
     {
       "file": "dist/app.js",
-      "line": 1736,
+      "line": 1743,
       "event": "focus",
       "owner": "共通"
     },
     {
       "file": "dist/app.js",
-      "line": 1752,
+      "line": 1759,
       "event": "focusin",
       "owner": "共通"
     },
     {
       "file": "dist/app.js",
-      "line": 1755,
+      "line": 1762,
       "event": "resize",
       "owner": "共通"
     },
     {
       "file": "dist/app.js",
-      "line": 1756,
+      "line": 1763,
       "event": "resize",
       "owner": "共通"
     }
@@ -9041,7 +9046,7 @@
     },
     {
       "file": "dist/app.js",
-      "line": 1734,
+      "line": 1741,
       "type": "setInterval",
       "delay": 1000,
       "owner": "共通"
@@ -9312,7 +9317,7 @@
       "description": "render / navigation：入力や状態により対象が変わるため、静的解析では断定できません。",
       "source": {
         "file": "dist/app.js",
-        "line": 887
+        "line": 894
       }
     },
     {
@@ -9322,7 +9327,7 @@
       "description": "action / transition：入力や状態により対象が変わるため、静的解析では断定できません。",
       "source": {
         "file": "dist/app.js",
-        "line": 1099
+        "line": 1106
       }
     },
     {
@@ -9332,7 +9337,7 @@
       "description": "submitForm / transition：入力や状態により対象が変わるため、静的解析では断定できません。",
       "source": {
         "file": "dist/app.js",
-        "line": 1394
+        "line": 1401
       }
     },
     {
@@ -9386,11 +9391,14 @@
     "baseline": false,
     "added": 0,
     "removed": 0,
-    "files": [],
+    "files": [
+      "dist/app.js",
+      "dist/indigo-ito.css"
+    ],
     "removedFiles": []
   },
   "fileHashes": {
-    "dist/app.js": "83c2acad5e75ecfb94676851651bdc32e4253fd70ea0c43b4e8e32e56801cec0",
+    "dist/app.js": "dfd6b336269f27261d8ad779f10fb031dd8cc9b40ff64ebb0ab433fb67a1b4c0",
     "dist/compatibility.js": "b3b9264cac766f8a3fd87a676960b2ac9112263fefdbbb8c13c053d246a42b48",
     "dist/cover-ito.css": "ce83f617503c5037ac1607793044b662c46bb901a305588b5450c53a4985a405",
     "dist/data.js": "84f3beffe00e497a5bb08028b22cfc91a6807b7aa2b0e512b2de26ff55b7f752",
@@ -9401,7 +9409,7 @@
     "dist/help-ui.js": "2bb57fb6dfcd518519362b630d893633f8bc135f8a995cfe407315c3dd7e0ad1",
     "dist/identity-submission.js": "f3d8f4130e4b084104d3c1874fc8e38f1a9cd2ecb0257d85bfaf116643467c83",
     "dist/index.html": "2e20ea1f5efa0ff194743d2c2f1731665eb4338a64b6bdb54f43b6ce54a9e093",
-    "dist/indigo-ito.css": "4a3a1024a0be430ebddae119b8a7b50fcabd97a718df8dca2f03062866f046c3",
+    "dist/indigo-ito.css": "85cfc7643056f1acb9c3ed39d8263033d4d27de948d9d06923fcbe256901f6a0",
     "dist/ito-theme.css": "0cea30c5ad07f0da3008e5856d875098d4dedee819e076508fca3835eefb2970",
     "dist/model.js": "b4c2b65440af6bdca7a894842f924cd66653864dd2d0b0c4e2485daad71d40f9",
     "dist/panda-personality/compatibility-source-manifest.js": "0077483da4b7befe17aaa4943cdff0398c3b5f9261586bc7b5b40692d2fff259",
@@ -9519,106 +9527,15 @@
   ],
   "tests": {
     "unit": {
-      "status": "failed",
-      "fingerprint": "fbbc367f1b43828fed8bb873d09cb10b297178d11c5295ef63bb2149e7369271",
-      "startedAt": "2026-12-15T03:18:00.204Z",
-      "finishedAt": "2026-12-15T03:18:11.107Z",
-      "total": 2368,
-      "passed": 2364,
-      "failed": 4,
-      "skipped": 0,
-      "failures": [
-        {
-          "name": "every picture the cover names is shipped",
-          "source": {
-            "file": "tests/cover.test.mjs",
-            "line": 9
-          }
-        },
-        {
-          "name": "every picture the search screen names is shipped",
-          "source": {
-            "file": "tests/discover-sample.test.mjs",
-            "line": 10
-          }
-        },
-        {
-          "name": "each of the twenty numbered pictures is shipped and named by the search-card style",
-          "source": {
-            "file": "tests/face-silhouette.test.mjs",
-            "line": 47
-          }
-        },
-        {
-          "name": "every picture the indigo style sheet names is shipped",
-          "source": {
-            "file": "tests/indigo-skin.test.mjs",
-            "line": 19
-          }
-        }
-      ],
-      "reason": null
+      "status": "pending",
+      "fingerprint": "dd4790a68913952c742dccd52ef8ab92342a79a8413473973577b376cf6b6b06"
     },
     "browser": {
-      "status": "running",
-      "fingerprint": "fbbc367f1b43828fed8bb873d09cb10b297178d11c5295ef63bb2149e7369271",
-      "startedAt": "2026-12-15T03:18:11.122Z",
-      "total": 28,
-      "passed": 21,
-      "failed": 6,
-      "failures": [
-        {
-          "name": "tests/browser-cover.cjs",
-          "source": {
-            "file": "tests/browser-cover.cjs",
-            "line": 1
-          },
-          "reason": "ブラウザ検証が失敗しました"
-        },
-        {
-          "name": "tests/browser-discover-sample.cjs",
-          "source": {
-            "file": "tests/browser-discover-sample.cjs",
-            "line": 1
-          },
-          "reason": "ブラウザ検証が失敗しました"
-        },
-        {
-          "name": "tests/browser-face-silhouette.cjs",
-          "source": {
-            "file": "tests/browser-face-silhouette.cjs",
-            "line": 1
-          },
-          "reason": "ブラウザ検証が失敗しました"
-        },
-        {
-          "name": "tests/browser-layout.cjs",
-          "source": {
-            "file": "tests/browser-layout.cjs",
-            "line": 1
-          },
-          "reason": "ブラウザ検証が失敗しました"
-        },
-        {
-          "name": "tests/browser-message-access.cjs",
-          "source": {
-            "file": "tests/browser-message-access.cjs",
-            "line": 1
-          },
-          "reason": "実行時間の上限を超えました"
-        },
-        {
-          "name": "tests/browser-partner-profile.cjs",
-          "source": {
-            "file": "tests/browser-partner-profile.cjs",
-            "line": 1
-          },
-          "reason": "ブラウザ検証が失敗しました"
-        }
-      ],
-      "completed": 27
+      "status": "pending",
+      "fingerprint": "dd4790a68913952c742dccd52ef8ab92342a79a8413473973577b376cf6b6b06"
     }
   },
-  "heartbeatAt": "2026-12-15T03:37:13.628Z",
-  "publishError": null
+  "heartbeatAt": "2026-12-15T03:37:53.544Z",
+  "publishError": null,
+  "pendingSource": true
 }
