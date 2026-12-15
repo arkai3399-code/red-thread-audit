@@ -9570,7 +9570,7 @@
       "startedAt": "2026-12-15T03:40:06.851Z",
       "total": 28,
       "passed": 2,
-      "failed": 3,
+      "failed": 4,
       "failures": [
         {
           "name": "tests/browser-billing-footprints-quota.cjs",
@@ -9595,11 +9595,19 @@
             "line": 1
           },
           "reason": "ブラウザ検証が失敗しました"
+        },
+        {
+          "name": "tests/browser-discover-sample.cjs",
+          "source": {
+            "file": "tests/browser-discover-sample.cjs",
+            "line": 1
+          },
+          "reason": "ブラウザ検証が失敗しました"
         }
       ],
-      "completed": 5
+      "completed": 6
     }
   },
-  "heartbeatAt": "2026-12-15T03:44:20.896Z",
+  "heartbeatAt": "2026-12-15T03:44:58.253Z",
   "publishError": null
 }
