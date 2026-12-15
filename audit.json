@@ -3,8 +3,8 @@
   "title": "赤い糸 / 全経路点検",
   "fingerprint": "6981bc586c0c241c4e95d2a4ea219837021dc6d95078b80bdb2ba127f925023f",
   "toolHash": "b163787541e1ee78d3ba95cf8b20378541aabc2e4426f77b3201b0f683625235",
-  "checkedAt": "2026-12-15T06:12:13.843Z",
-  "workerStatus": "queued",
+  "checkedAt": "2026-12-15T06:17:27.863Z",
+  "workerStatus": "testing",
   "syncMode": "local",
   "source": {
     "commit": "b87fa5af46657ba429cc79195026edc5aa9ed018",
@@ -9481,9 +9481,7 @@
     "baseline": false,
     "added": 0,
     "removed": 0,
-    "files": [
-      "dist/indigo-ito.css"
-    ],
+    "files": [],
     "removedFiles": []
   },
   "fileHashes": {
@@ -9617,15 +9615,59 @@
   ],
   "tests": {
     "unit": {
-      "status": "pending",
-      "fingerprint": "6981bc586c0c241c4e95d2a4ea219837021dc6d95078b80bdb2ba127f925023f"
+      "status": "failed",
+      "fingerprint": "6981bc586c0c241c4e95d2a4ea219837021dc6d95078b80bdb2ba127f925023f",
+      "startedAt": "2026-12-15T06:17:34.866Z",
+      "finishedAt": "2026-12-15T06:17:45.272Z",
+      "total": 2371,
+      "passed": 2366,
+      "failed": 5,
+      "skipped": 0,
+      "failures": [
+        {
+          "name": "every picture the cover names is shipped",
+          "source": {
+            "file": "tests/cover.test.mjs",
+            "line": 9
+          }
+        },
+        {
+          "name": "every picture the search screen names is shipped",
+          "source": {
+            "file": "tests/discover-sample.test.mjs",
+            "line": 10
+          }
+        },
+        {
+          "name": "each of the twenty numbered pictures is shipped and named by the search-card style",
+          "source": {
+            "file": "tests/face-silhouette.test.mjs",
+            "line": 47
+          }
+        },
+        {
+          "name": "every picture the indigo style sheet names is shipped",
+          "source": {
+            "file": "tests/indigo-skin.test.mjs",
+            "line": 19
+          }
+        },
+        {
+          "name": "the likes tabs only choose which list is on show and use the supplied plaques",
+          "source": {
+            "file": "tests/indigo-skin.test.mjs",
+            "line": 50
+          }
+        }
+      ],
+      "reason": null
     },
     "browser": {
-      "status": "pending",
-      "fingerprint": "6981bc586c0c241c4e95d2a4ea219837021dc6d95078b80bdb2ba127f925023f"
+      "status": "running",
+      "fingerprint": "6981bc586c0c241c4e95d2a4ea219837021dc6d95078b80bdb2ba127f925023f",
+      "total": 0,
+      "completed": 0
     }
   },
-  "heartbeatAt": "2026-12-15T06:12:20.029Z",
-  "publishError": null,
-  "pendingSource": true
+  "heartbeatAt": "2026-12-15T06:17:45.292Z"
 }
