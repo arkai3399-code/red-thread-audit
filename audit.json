@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "title": "赤い糸 / 全経路点検",
-  "fingerprint": "031dee352e93520bdf94a67dce448001ac3887b4c2c7b34408f4cf1a6445fcda",
+  "fingerprint": "6981bc586c0c241c4e95d2a4ea219837021dc6d95078b80bdb2ba127f925023f",
   "toolHash": "b163787541e1ee78d3ba95cf8b20378541aabc2e4426f77b3201b0f683625235",
-  "checkedAt": "2026-12-15T06:11:01.435Z",
+  "checkedAt": "2026-12-15T06:12:13.843Z",
   "workerStatus": "queued",
   "syncMode": "local",
   "source": {
@@ -9482,7 +9482,6 @@
     "added": 0,
     "removed": 0,
     "files": [
-      "dist/discover-ito.css",
       "dist/indigo-ito.css"
     ],
     "removedFiles": []
@@ -9499,7 +9498,7 @@
     "dist/help-ui.js": "2bb57fb6dfcd518519362b630d893633f8bc135f8a995cfe407315c3dd7e0ad1",
     "dist/identity-submission.js": "f3d8f4130e4b084104d3c1874fc8e38f1a9cd2ecb0257d85bfaf116643467c83",
     "dist/index.html": "2e20ea1f5efa0ff194743d2c2f1731665eb4338a64b6bdb54f43b6ce54a9e093",
-    "dist/indigo-ito.css": "34239989d24700bad515e3ee94b90eb991ca16e9a6667d4c9c2b98c7764f71cf",
+    "dist/indigo-ito.css": "1d09902eb318f3e082e3c53ad47cc0aa6413ad5526408969badaaa7bf630225c",
     "dist/ito-theme.css": "0cea30c5ad07f0da3008e5856d875098d4dedee819e076508fca3835eefb2970",
     "dist/model.js": "b4c2b65440af6bdca7a894842f924cd66653864dd2d0b0c4e2485daad71d40f9",
     "dist/panda-personality/compatibility-source-manifest.js": "0077483da4b7befe17aaa4943cdff0398c3b5f9261586bc7b5b40692d2fff259",
@@ -9619,14 +9618,14 @@
   "tests": {
     "unit": {
       "status": "pending",
-      "fingerprint": "031dee352e93520bdf94a67dce448001ac3887b4c2c7b34408f4cf1a6445fcda"
+      "fingerprint": "6981bc586c0c241c4e95d2a4ea219837021dc6d95078b80bdb2ba127f925023f"
     },
     "browser": {
       "status": "pending",
-      "fingerprint": "031dee352e93520bdf94a67dce448001ac3887b4c2c7b34408f4cf1a6445fcda"
+      "fingerprint": "6981bc586c0c241c4e95d2a4ea219837021dc6d95078b80bdb2ba127f925023f"
     }
   },
-  "heartbeatAt": "2026-12-15T06:11:07.311Z",
+  "heartbeatAt": "2026-12-15T06:12:20.029Z",
   "publishError": null,
   "pendingSource": true
 }
