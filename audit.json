@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "title": "赤い糸 / 全経路点検",
-  "fingerprint": "e3bc3bafdae67c9172aecddff70e65055fe64010d023480ff7d74563da556354",
+  "fingerprint": "c1580f6a6691bc4cc56517070ca010ce66fe1328f4161a0ac503218d68f19d2c",
   "toolHash": "b163787541e1ee78d3ba95cf8b20378541aabc2e4426f77b3201b0f683625235",
-  "checkedAt": "2026-12-15T05:18:29.056Z",
+  "checkedAt": "2026-12-15T05:18:52.340Z",
   "workerStatus": "queued",
   "syncMode": "local",
   "source": {
@@ -9468,10 +9468,10 @@
   ],
   "changes": {
     "baseline": false,
-    "added": 3,
+    "added": 0,
     "removed": 0,
     "files": [
-      "dist/app.js"
+      "dist/indigo-ito.css"
     ],
     "removedFiles": []
   },
@@ -9487,7 +9487,7 @@
     "dist/help-ui.js": "2bb57fb6dfcd518519362b630d893633f8bc135f8a995cfe407315c3dd7e0ad1",
     "dist/identity-submission.js": "f3d8f4130e4b084104d3c1874fc8e38f1a9cd2ecb0257d85bfaf116643467c83",
     "dist/index.html": "2e20ea1f5efa0ff194743d2c2f1731665eb4338a64b6bdb54f43b6ce54a9e093",
-    "dist/indigo-ito.css": "85cfc7643056f1acb9c3ed39d8263033d4d27de948d9d06923fcbe256901f6a0",
+    "dist/indigo-ito.css": "234d5ec8db0370fd5e1afe71c517145d00ec31e351b0d2df621fc65673dc16c3",
     "dist/ito-theme.css": "0cea30c5ad07f0da3008e5856d875098d4dedee819e076508fca3835eefb2970",
     "dist/model.js": "b4c2b65440af6bdca7a894842f924cd66653864dd2d0b0c4e2485daad71d40f9",
     "dist/panda-personality/compatibility-source-manifest.js": "0077483da4b7befe17aaa4943cdff0398c3b5f9261586bc7b5b40692d2fff259",
@@ -9606,14 +9606,14 @@
   "tests": {
     "unit": {
       "status": "pending",
-      "fingerprint": "e3bc3bafdae67c9172aecddff70e65055fe64010d023480ff7d74563da556354"
+      "fingerprint": "c1580f6a6691bc4cc56517070ca010ce66fe1328f4161a0ac503218d68f19d2c"
     },
     "browser": {
       "status": "pending",
-      "fingerprint": "e3bc3bafdae67c9172aecddff70e65055fe64010d023480ff7d74563da556354"
+      "fingerprint": "c1580f6a6691bc4cc56517070ca010ce66fe1328f4161a0ac503218d68f19d2c"
     }
   },
-  "heartbeatAt": "2026-12-15T05:18:35.946Z",
+  "heartbeatAt": "2026-12-15T05:18:58.941Z",
   "publishError": null,
   "pendingSource": true
 }
