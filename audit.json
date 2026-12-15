@@ -9667,12 +9667,21 @@
       "fingerprint": "de3316c19bd4388fc828d707789fd067b2cdfc7a136a7f0734f41232a256919f",
       "startedAt": "2026-12-15T06:43:59.640Z",
       "total": 29,
-      "passed": 2,
-      "failed": 0,
-      "failures": [],
-      "completed": 2
+      "passed": 3,
+      "failed": 1,
+      "failures": [
+        {
+          "name": "tests/browser-cover.cjs",
+          "source": {
+            "file": "tests/browser-cover.cjs",
+            "line": 1
+          },
+          "reason": "ブラウザ検証が失敗しました"
+        }
+      ],
+      "completed": 4
     }
   },
-  "heartbeatAt": "2026-12-15T06:46:25.084Z",
+  "heartbeatAt": "2026-12-15T06:47:05.988Z",
   "publishError": null
 }
