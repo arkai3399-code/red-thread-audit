@@ -9567,9 +9567,14 @@
     "browser": {
       "status": "running",
       "fingerprint": "50d9937175ab0252a51dfa02a6505860438988d27f330dfbf8818bde48c9ef56",
-      "total": 0,
-      "completed": 0
+      "startedAt": "2026-12-15T05:03:24.205Z",
+      "total": 28,
+      "passed": 1,
+      "failed": 0,
+      "failures": [],
+      "completed": 1
     }
   },
-  "heartbeatAt": "2026-12-15T05:03:24.198Z"
+  "heartbeatAt": "2026-12-15T05:04:24.454Z",
+  "publishError": null
 }
