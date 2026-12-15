@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "title": "赤い糸 / 全経路点検",
-  "fingerprint": "7cfc9b944c8a3f73be77ec944e90cd19931ed9bf66abbe499eb6924db3e56668",
+  "fingerprint": "bd0b9ebb55bf6fa732038c9594eb26c6a58b203d044276889ff3ffc847f05c26",
   "toolHash": "b163787541e1ee78d3ba95cf8b20378541aabc2e4426f77b3201b0f683625235",
-  "checkedAt": "2026-12-15T07:01:58.126Z",
+  "checkedAt": "2026-12-15T07:02:12.487Z",
   "workerStatus": "queued",
   "syncMode": "local",
   "source": {
@@ -9559,7 +9559,7 @@
     "tests/browser-compatibility.cjs": "44e39f8ee1d2acb58c66e18bb6042635d1a2617e5d6bf749e1c940845e373286",
     "tests/browser-cover.cjs": "224bd90cda70e2be04adbc6f343cbab6adbe524da1e768ca3fee0d161a25d420",
     "tests/browser-diagnosis.cjs": "de31022e3afbf94cc934d7fcdaf7e36b02e21519f290cbe6c3219e1bfdd01362",
-    "tests/browser-discover-sample.cjs": "9f1ba7a01a59b4a89059f040783271fc31d818408a2e690561a882746ec834bb",
+    "tests/browser-discover-sample.cjs": "d2f8755956fe8fb949f658040510bcfa598ea90f5902a0de907e07bc3805e990",
     "tests/browser-endless.cjs": "e616ac4bd393fe145f18b3c588bbc1c84aea09747c52c9b4cebcf214572d75eb",
     "tests/browser-entry.cjs": "0755dd83de5c597d02e6e3089f782592a56deeefced4e421dd492f6c54cf77bc",
     "tests/browser-face-silhouette.cjs": "7e633c52c03ee364b19e6205ad00ed227b5b2e6f33d8caf20aacab9a2476a539",
@@ -9649,14 +9649,14 @@
   "tests": {
     "unit": {
       "status": "pending",
-      "fingerprint": "7cfc9b944c8a3f73be77ec944e90cd19931ed9bf66abbe499eb6924db3e56668"
+      "fingerprint": "bd0b9ebb55bf6fa732038c9594eb26c6a58b203d044276889ff3ffc847f05c26"
     },
     "browser": {
       "status": "pending",
-      "fingerprint": "7cfc9b944c8a3f73be77ec944e90cd19931ed9bf66abbe499eb6924db3e56668"
+      "fingerprint": "bd0b9ebb55bf6fa732038c9594eb26c6a58b203d044276889ff3ffc847f05c26"
     }
   },
-  "heartbeatAt": "2026-12-15T07:02:04.478Z",
+  "heartbeatAt": "2026-12-15T07:02:17.853Z",
   "publishError": null,
   "pendingSource": true
 }
