@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "title": "赤い糸 / 全経路点検",
-  "fingerprint": "7935a08149287759e19d1edc24dda97bb8255b890c08488365233df2d6d100c0",
+  "fingerprint": "65ecd9f7e3e6a6f54207d75bdc64d87dd4da19d70c2de8bef434cb58877a3852",
   "toolHash": "b163787541e1ee78d3ba95cf8b20378541aabc2e4426f77b3201b0f683625235",
-  "checkedAt": "2026-12-15T05:30:14.773Z",
+  "checkedAt": "2026-12-15T05:31:02.622Z",
   "workerStatus": "queued",
   "syncMode": "local",
   "source": {
@@ -9487,8 +9487,7 @@
     "added": 0,
     "removed": 0,
     "files": [
-      "tests/browser-likes-tabs.cjs",
-      "tests/indigo-skin.test.mjs"
+      "tests/browser-likes-tabs.cjs"
     ],
     "removedFiles": []
   },
@@ -9542,7 +9541,7 @@
     "tests/browser-identity-submission.cjs": "153ccb92f3cb744c8dacf8a175452a002eb360ae99c509c322a3d618f143f813",
     "tests/browser-journey.cjs": "5e00d57484831d92dc586a763fb110d2a07f57f759640a20ed86ed66174434e8",
     "tests/browser-layout.cjs": "c92c4b3c6892b0b3766c4516c3af16c3561f35af39e0ebc083a1687e87a23bc1",
-    "tests/browser-likes-tabs.cjs": "66e51ea474b964c12a26c125d8c61c3cc50d673443d8fa88b72bf094eff137f7",
+    "tests/browser-likes-tabs.cjs": "dc75431fb04728fb257f2560806030ddf213104b97cc196e2c24f8dcd439a5f6",
     "tests/browser-message-access.cjs": "f81f1145c18b4bd799b126db86e4092d550535a44fa1804330aa564e34de9930",
     "tests/browser-message-approval.cjs": "8908d98bbe8c8e7ce9ac47cd839c06a95a91b92b8ca271f3758f421e376f6a03",
     "tests/browser-message-sections.cjs": "df86f2e6c0b4c3d54917e5c5681fbc1a4b10f997ef82cb9c847ab179c7e3ed78",
@@ -9624,14 +9623,14 @@
   "tests": {
     "unit": {
       "status": "pending",
-      "fingerprint": "7935a08149287759e19d1edc24dda97bb8255b890c08488365233df2d6d100c0"
+      "fingerprint": "65ecd9f7e3e6a6f54207d75bdc64d87dd4da19d70c2de8bef434cb58877a3852"
     },
     "browser": {
       "status": "pending",
-      "fingerprint": "7935a08149287759e19d1edc24dda97bb8255b890c08488365233df2d6d100c0"
+      "fingerprint": "65ecd9f7e3e6a6f54207d75bdc64d87dd4da19d70c2de8bef434cb58877a3852"
     }
   },
-  "heartbeatAt": "2026-12-15T05:30:20.400Z",
+  "heartbeatAt": "2026-12-15T05:31:08.460Z",
   "publishError": null,
   "pendingSource": true
 }
