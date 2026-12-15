@@ -3,8 +3,8 @@
   "title": "赤い糸 / 全経路点検",
   "fingerprint": "48c3330bc66569541ec3f1fdbd78169b104db1c1f10ad958de6e6044587944ce",
   "toolHash": "b163787541e1ee78d3ba95cf8b20378541aabc2e4426f77b3201b0f683625235",
-  "checkedAt": "2026-12-15T02:40:56.735Z",
-  "workerStatus": "queued",
+  "checkedAt": "2026-12-15T02:55:36.339Z",
+  "workerStatus": "testing",
   "syncMode": "local",
   "source": {
     "commit": "b87fa5af46657ba429cc79195026edc5aa9ed018",
@@ -9386,18 +9386,7 @@
     "baseline": false,
     "added": 0,
     "removed": 0,
-    "files": [
-      "dist/app.js",
-      "dist/discover-ito.css",
-      "dist/index.html",
-      "dist/indigo-ito.css",
-      "tests/browser-cover.cjs",
-      "tests/browser-discover-sample.cjs",
-      "tests/browser-face-silhouette.cjs",
-      "tests/browser-layout.cjs",
-      "tests/discover-sample.test.mjs",
-      "tests/indigo-skin.test.mjs"
-    ],
+    "files": [],
     "removedFiles": []
   },
   "fileHashes": {
@@ -9530,15 +9519,52 @@
   ],
   "tests": {
     "unit": {
-      "status": "pending",
-      "fingerprint": "48c3330bc66569541ec3f1fdbd78169b104db1c1f10ad958de6e6044587944ce"
+      "status": "failed",
+      "fingerprint": "48c3330bc66569541ec3f1fdbd78169b104db1c1f10ad958de6e6044587944ce",
+      "startedAt": "2026-12-15T02:55:42.132Z",
+      "finishedAt": "2026-12-15T02:55:51.694Z",
+      "total": 2367,
+      "passed": 2363,
+      "failed": 4,
+      "skipped": 0,
+      "failures": [
+        {
+          "name": "every picture the cover names is shipped",
+          "source": {
+            "file": "tests/cover.test.mjs",
+            "line": 9
+          }
+        },
+        {
+          "name": "every picture the search screen names is shipped",
+          "source": {
+            "file": "tests/discover-sample.test.mjs",
+            "line": 10
+          }
+        },
+        {
+          "name": "each of the twenty numbered pictures is shipped and named by the search-card style",
+          "source": {
+            "file": "tests/face-silhouette.test.mjs",
+            "line": 47
+          }
+        },
+        {
+          "name": "every picture the indigo style sheet names is shipped",
+          "source": {
+            "file": "tests/indigo-skin.test.mjs",
+            "line": 19
+          }
+        }
+      ],
+      "reason": null
     },
     "browser": {
-      "status": "pending",
-      "fingerprint": "48c3330bc66569541ec3f1fdbd78169b104db1c1f10ad958de6e6044587944ce"
+      "status": "running",
+      "fingerprint": "48c3330bc66569541ec3f1fdbd78169b104db1c1f10ad958de6e6044587944ce",
+      "total": 0,
+      "completed": 0
     }
   },
-  "heartbeatAt": "2026-12-15T02:41:19.609Z",
-  "publishError": null,
-  "pendingSource": true
+  "heartbeatAt": "2026-12-15T02:55:51.701Z"
 }
