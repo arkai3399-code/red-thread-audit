@@ -9524,14 +9524,53 @@
   ],
   "tests": {
     "unit": {
-      "status": "running",
-      "fingerprint": "50d9937175ab0252a51dfa02a6505860438988d27f330dfbf8818bde48c9ef56"
+      "status": "failed",
+      "fingerprint": "50d9937175ab0252a51dfa02a6505860438988d27f330dfbf8818bde48c9ef56",
+      "startedAt": "2026-12-15T03:39:34.155Z",
+      "finishedAt": "2026-12-15T03:40:06.832Z",
+      "total": 2369,
+      "passed": 2365,
+      "failed": 4,
+      "skipped": 0,
+      "failures": [
+        {
+          "name": "every picture the cover names is shipped",
+          "source": {
+            "file": "tests/cover.test.mjs",
+            "line": 9
+          }
+        },
+        {
+          "name": "every picture the search screen names is shipped",
+          "source": {
+            "file": "tests/discover-sample.test.mjs",
+            "line": 10
+          }
+        },
+        {
+          "name": "each of the twenty numbered pictures is shipped and named by the search-card style",
+          "source": {
+            "file": "tests/face-silhouette.test.mjs",
+            "line": 47
+          }
+        },
+        {
+          "name": "every picture the indigo style sheet names is shipped",
+          "source": {
+            "file": "tests/indigo-skin.test.mjs",
+            "line": 19
+          }
+        }
+      ],
+      "reason": null
     },
     "browser": {
-      "status": "not-run",
+      "status": "running",
       "fingerprint": "50d9937175ab0252a51dfa02a6505860438988d27f330dfbf8818bde48c9ef56",
-      "reason": "この版のブラウザ検証は未実行です"
+      "total": 0,
+      "completed": 0
     }
   },
-  "heartbeatAt": "2026-12-15T03:39:33.950Z"
+  "heartbeatAt": "2026-12-15T03:40:06.840Z",
+  "publishError": null
 }
