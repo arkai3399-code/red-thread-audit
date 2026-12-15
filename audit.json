@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "title": "赤い糸 / 全経路点検",
-  "fingerprint": "f07b420fb49e8ade8a042213743267a1b22cf056bc4b350ade82683e8e484f9d",
+  "fingerprint": "d318e3ff9db5e7b68616559811817eb11491cba5e71f0f98cf174edea9b9350d",
   "toolHash": "b163787541e1ee78d3ba95cf8b20378541aabc2e4426f77b3201b0f683625235",
-  "checkedAt": "2026-12-15T03:00:51.329Z",
+  "checkedAt": "2026-12-15T03:01:13.191Z",
   "workerStatus": "queued",
   "syncMode": "local",
   "source": {
@@ -9403,7 +9403,7 @@
     "dist/help-ui.js": "2bb57fb6dfcd518519362b630d893633f8bc135f8a995cfe407315c3dd7e0ad1",
     "dist/identity-submission.js": "f3d8f4130e4b084104d3c1874fc8e38f1a9cd2ecb0257d85bfaf116643467c83",
     "dist/index.html": "2e20ea1f5efa0ff194743d2c2f1731665eb4338a64b6bdb54f43b6ce54a9e093",
-    "dist/indigo-ito.css": "aa984565702c3ee28225ce76b06aeb80f5b9731e4aff52023dc35b16312113f3",
+    "dist/indigo-ito.css": "4a3a1024a0be430ebddae119b8a7b50fcabd97a718df8dca2f03062866f046c3",
     "dist/ito-theme.css": "0cea30c5ad07f0da3008e5856d875098d4dedee819e076508fca3835eefb2970",
     "dist/model.js": "b4c2b65440af6bdca7a894842f924cd66653864dd2d0b0c4e2485daad71d40f9",
     "dist/panda-personality/compatibility-source-manifest.js": "0077483da4b7befe17aaa4943cdff0398c3b5f9261586bc7b5b40692d2fff259",
@@ -9522,14 +9522,14 @@
   "tests": {
     "unit": {
       "status": "pending",
-      "fingerprint": "f07b420fb49e8ade8a042213743267a1b22cf056bc4b350ade82683e8e484f9d"
+      "fingerprint": "d318e3ff9db5e7b68616559811817eb11491cba5e71f0f98cf174edea9b9350d"
     },
     "browser": {
       "status": "pending",
-      "fingerprint": "f07b420fb49e8ade8a042213743267a1b22cf056bc4b350ade82683e8e484f9d"
+      "fingerprint": "d318e3ff9db5e7b68616559811817eb11491cba5e71f0f98cf174edea9b9350d"
     }
   },
-  "heartbeatAt": "2026-12-15T03:00:57.031Z",
+  "heartbeatAt": "2026-12-15T03:01:19.911Z",
   "publishError": null,
   "pendingSource": true
 }
