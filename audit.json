@@ -9569,8 +9569,8 @@
       "fingerprint": "50d9937175ab0252a51dfa02a6505860438988d27f330dfbf8818bde48c9ef56",
       "startedAt": "2026-12-15T03:40:06.851Z",
       "total": 28,
-      "passed": 0,
-      "failed": 2,
+      "passed": 1,
+      "failed": 3,
       "failures": [
         {
           "name": "tests/browser-billing-footprints-quota.cjs",
@@ -9587,11 +9587,19 @@
             "line": 1
           },
           "reason": "ブラウザ検証が失敗しました"
+        },
+        {
+          "name": "tests/browser-cover.cjs",
+          "source": {
+            "file": "tests/browser-cover.cjs",
+            "line": 1
+          },
+          "reason": "ブラウザ検証が失敗しました"
         }
       ],
-      "completed": 2
+      "completed": 4
     }
   },
-  "heartbeatAt": "2026-12-15T03:43:08.394Z",
+  "heartbeatAt": "2026-12-15T03:43:56.321Z",
   "publishError": null
 }
