@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "title": "赤い糸 / 全経路点検",
-  "fingerprint": "ca4c6bd83902f87f5e545563bdcc24e11399f7fd1375b9297691bbf39b48cc8a",
+  "fingerprint": "031dee352e93520bdf94a67dce448001ac3887b4c2c7b34408f4cf1a6445fcda",
   "toolHash": "b163787541e1ee78d3ba95cf8b20378541aabc2e4426f77b3201b0f683625235",
-  "checkedAt": "2026-12-15T06:08:36.772Z",
+  "checkedAt": "2026-12-15T06:11:01.435Z",
   "workerStatus": "queued",
   "syncMode": "local",
   "source": {
@@ -9482,6 +9482,7 @@
     "added": 0,
     "removed": 0,
     "files": [
+      "dist/discover-ito.css",
       "dist/indigo-ito.css"
     ],
     "removedFiles": []
@@ -9492,13 +9493,13 @@
     "dist/cover-ito.css": "5e7e0499a242d3d677c8424c0b9e3e9a429cc7aa92e58fd60b2945651865084b",
     "dist/data.js": "84f3beffe00e497a5bb08028b22cfc91a6807b7aa2b0e512b2de26ff55b7f752",
     "dist/demo-public-profiles.js": "c96d141023e116fd27cbf31f3150aebe9d86e778e350f8b817510dc4f40a7ae8",
-    "dist/discover-ito.css": "83be9efce95fdbd3e10f8b18610cb60e0fdabbf187cc373c3c9cbb489996751d",
+    "dist/discover-ito.css": "d8ef50bc105a674bacfe1fbf6128f721ea00fde3dbf93acdf47d5172a3dad996",
     "dist/domain.js": "efd46f69891219e82fc4177ceada50c278edcf7009c234934dd4cbea4d1af216",
     "dist/face-silhouette.js": "43809a21947814ee2dd6391b686237c582bb01162a777b504ea1a5e595401b42",
     "dist/help-ui.js": "2bb57fb6dfcd518519362b630d893633f8bc135f8a995cfe407315c3dd7e0ad1",
     "dist/identity-submission.js": "f3d8f4130e4b084104d3c1874fc8e38f1a9cd2ecb0257d85bfaf116643467c83",
     "dist/index.html": "2e20ea1f5efa0ff194743d2c2f1731665eb4338a64b6bdb54f43b6ce54a9e093",
-    "dist/indigo-ito.css": "992a7484d6114f73fd1ff8118cc95cbbf9dfd6c48896077b7c3ef3aebfe8bda2",
+    "dist/indigo-ito.css": "34239989d24700bad515e3ee94b90eb991ca16e9a6667d4c9c2b98c7764f71cf",
     "dist/ito-theme.css": "0cea30c5ad07f0da3008e5856d875098d4dedee819e076508fca3835eefb2970",
     "dist/model.js": "b4c2b65440af6bdca7a894842f924cd66653864dd2d0b0c4e2485daad71d40f9",
     "dist/panda-personality/compatibility-source-manifest.js": "0077483da4b7befe17aaa4943cdff0398c3b5f9261586bc7b5b40692d2fff259",
@@ -9618,14 +9619,14 @@
   "tests": {
     "unit": {
       "status": "pending",
-      "fingerprint": "ca4c6bd83902f87f5e545563bdcc24e11399f7fd1375b9297691bbf39b48cc8a"
+      "fingerprint": "031dee352e93520bdf94a67dce448001ac3887b4c2c7b34408f4cf1a6445fcda"
     },
     "browser": {
       "status": "pending",
-      "fingerprint": "ca4c6bd83902f87f5e545563bdcc24e11399f7fd1375b9297691bbf39b48cc8a"
+      "fingerprint": "031dee352e93520bdf94a67dce448001ac3887b4c2c7b34408f4cf1a6445fcda"
     }
   },
-  "heartbeatAt": "2026-12-15T06:08:42.592Z",
+  "heartbeatAt": "2026-12-15T06:11:07.311Z",
   "publishError": null,
   "pendingSource": true
 }
