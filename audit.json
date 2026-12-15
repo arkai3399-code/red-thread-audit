@@ -3,8 +3,8 @@
   "title": "赤い糸 / 全経路点検",
   "fingerprint": "50d9937175ab0252a51dfa02a6505860438988d27f330dfbf8818bde48c9ef56",
   "toolHash": "b163787541e1ee78d3ba95cf8b20378541aabc2e4426f77b3201b0f683625235",
-  "checkedAt": "2026-12-15T03:38:46.716Z",
-  "workerStatus": "queued",
+  "checkedAt": "2026-12-15T03:39:20.844Z",
+  "workerStatus": "testing",
   "syncMode": "local",
   "source": {
     "commit": "b87fa5af46657ba429cc79195026edc5aa9ed018",
@@ -9391,9 +9391,7 @@
     "baseline": false,
     "added": 0,
     "removed": 0,
-    "files": [
-      "tests/indigo-skin.test.mjs"
-    ],
+    "files": [],
     "removedFiles": []
   },
   "fileHashes": {
@@ -9526,15 +9524,14 @@
   ],
   "tests": {
     "unit": {
-      "status": "pending",
+      "status": "running",
       "fingerprint": "50d9937175ab0252a51dfa02a6505860438988d27f330dfbf8818bde48c9ef56"
     },
     "browser": {
-      "status": "pending",
-      "fingerprint": "50d9937175ab0252a51dfa02a6505860438988d27f330dfbf8818bde48c9ef56"
+      "status": "not-run",
+      "fingerprint": "50d9937175ab0252a51dfa02a6505860438988d27f330dfbf8818bde48c9ef56",
+      "reason": "この版のブラウザ検証は未実行です"
     }
   },
-  "heartbeatAt": "2026-12-15T03:39:10.876Z",
-  "publishError": null,
-  "pendingSource": true
+  "heartbeatAt": "2026-12-15T03:39:33.950Z"
 }
