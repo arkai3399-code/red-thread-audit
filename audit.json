@@ -3,7 +3,7 @@
   "title": "赤い糸 / 全経路点検",
   "fingerprint": "3d0a3bf76f86c77684fb52d52e24b64ed2a31432b617803d9ecc48c6081a6dfd",
   "toolHash": "b163787541e1ee78d3ba95cf8b20378541aabc2e4426f77b3201b0f683625235",
-  "checkedAt": "2026-12-16T00:40:29.381Z",
+  "checkedAt": "2026-12-16T02:08:57.684Z",
   "workerStatus": "idle",
   "syncMode": "local",
   "source": {
@@ -9217,7 +9217,7 @@
       "automatic": true,
       "stale": false,
       "title": "ブラウザ操作のテストが失敗",
-      "description": "12件の失敗を検出しました。テスト欄の失敗箇所を確認してください。",
+      "description": "13件の失敗を検出しました。テスト欄の失敗箇所を確認してください。",
       "source": {
         "file": "tests/browser-chat-layout.cjs",
         "line": 1
@@ -9672,8 +9672,8 @@
     "unit": {
       "status": "failed",
       "fingerprint": "3d0a3bf76f86c77684fb52d52e24b64ed2a31432b617803d9ecc48c6081a6dfd",
-      "startedAt": "2026-12-16T00:40:36.499Z",
-      "finishedAt": "2026-12-16T00:40:46.700Z",
+      "startedAt": "2026-12-16T02:09:04.823Z",
+      "finishedAt": "2026-12-16T02:09:15.121Z",
       "total": 2371,
       "passed": 2366,
       "failed": 5,
@@ -9720,10 +9720,10 @@
     "browser": {
       "status": "failed",
       "fingerprint": "3d0a3bf76f86c77684fb52d52e24b64ed2a31432b617803d9ecc48c6081a6dfd",
-      "startedAt": "2026-12-16T00:40:46.715Z",
+      "startedAt": "2026-12-16T02:09:15.143Z",
       "total": 29,
-      "passed": 17,
-      "failed": 12,
+      "passed": 16,
+      "failed": 13,
       "failures": [
         {
           "name": "tests/browser-chat-layout.cjs",
@@ -9798,6 +9798,14 @@
           "reason": "実行時間の上限を超えました"
         },
         {
+          "name": "tests/browser-message-sections.cjs",
+          "source": {
+            "file": "tests/browser-message-sections.cjs",
+            "line": 1
+          },
+          "reason": "ブラウザ検証が失敗しました"
+        },
+        {
           "name": "tests/browser-partner-profile.cjs",
           "source": {
             "file": "tests/browser-partner-profile.cjs",
@@ -9823,10 +9831,10 @@
         }
       ],
       "completed": 29,
-      "finishedAt": "2026-12-16T01:08:54.481Z"
+      "finishedAt": "2026-12-16T02:37:08.839Z"
     }
   },
-  "heartbeatAt": "2026-12-16T01:08:54.482Z",
+  "heartbeatAt": "2026-12-16T03:13:17.289Z",
   "publishError": null,
   "pendingSource": false
 }
