@@ -9698,8 +9698,8 @@
       "fingerprint": "3d0a3bf76f86c77684fb52d52e24b64ed2a31432b617803d9ecc48c6081a6dfd",
       "startedAt": "2026-12-17T18:42:56.185Z",
       "total": 29,
-      "passed": 15,
-      "failed": 6,
+      "passed": 16,
+      "failed": 7,
       "failures": [
         {
           "name": "tests/browser-cover.cjs",
@@ -9748,11 +9748,19 @@
             "line": 1
           },
           "reason": "ブラウザ検証が失敗しました"
+        },
+        {
+          "name": "tests/browser-prematch.cjs",
+          "source": {
+            "file": "tests/browser-prematch.cjs",
+            "line": 1
+          },
+          "reason": "実行時間の上限を超えました"
         }
       ],
-      "completed": 21
+      "completed": 23
     }
   },
-  "heartbeatAt": "2026-12-17T19:00:04.499Z",
+  "heartbeatAt": "2026-12-17T19:02:30.240Z",
   "publishError": null
 }
