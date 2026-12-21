@@ -3,7 +3,7 @@
   "title": "赤い糸 / 全経路点検",
   "fingerprint": "3d0a3bf76f86c77684fb52d52e24b64ed2a31432b617803d9ecc48c6081a6dfd",
   "toolHash": "b163787541e1ee78d3ba95cf8b20378541aabc2e4426f77b3201b0f683625235",
-  "checkedAt": "2026-12-21T00:21:14.089Z",
+  "checkedAt": "2026-12-21T01:49:25.061Z",
   "workerStatus": "idle",
   "syncMode": "local",
   "source": {
@@ -9672,8 +9672,8 @@
     "unit": {
       "status": "failed",
       "fingerprint": "3d0a3bf76f86c77684fb52d52e24b64ed2a31432b617803d9ecc48c6081a6dfd",
-      "startedAt": "2026-12-21T00:21:20.488Z",
-      "finishedAt": "2026-12-21T00:21:35.149Z",
+      "startedAt": "2026-12-21T01:49:32.215Z",
+      "finishedAt": "2026-12-21T01:49:42.056Z",
       "total": 2371,
       "passed": 2366,
       "failed": 5,
@@ -9720,7 +9720,7 @@
     "browser": {
       "status": "failed",
       "fingerprint": "3d0a3bf76f86c77684fb52d52e24b64ed2a31432b617803d9ecc48c6081a6dfd",
-      "startedAt": "2026-12-21T00:21:35.159Z",
+      "startedAt": "2026-12-21T01:49:42.070Z",
       "total": 29,
       "passed": 19,
       "failed": 10,
@@ -9731,7 +9731,7 @@
             "file": "tests/browser-chat-layout.cjs",
             "line": 1
           },
-          "reason": "実行時間の上限を超えました"
+          "reason": "ブラウザ検証が失敗しました"
         },
         {
           "name": "tests/browser-cover.cjs",
@@ -9807,10 +9807,10 @@
         }
       ],
       "completed": 29,
-      "finishedAt": "2026-12-21T00:49:20.844Z"
+      "finishedAt": "2026-12-21T02:16:20.769Z"
     }
   },
-  "heartbeatAt": "2026-12-21T00:49:20.844Z",
+  "heartbeatAt": "2026-12-21T02:41:04.418Z",
   "publishError": null,
   "pendingSource": false
 }
