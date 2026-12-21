@@ -9699,7 +9699,7 @@
       "startedAt": "2026-12-21T03:16:42.621Z",
       "total": 29,
       "passed": 4,
-      "failed": 1,
+      "failed": 2,
       "failures": [
         {
           "name": "tests/browser-cover.cjs",
@@ -9708,11 +9708,19 @@
             "line": 1
           },
           "reason": "ブラウザ検証が失敗しました"
+        },
+        {
+          "name": "tests/browser-discover-sample.cjs",
+          "source": {
+            "file": "tests/browser-discover-sample.cjs",
+            "line": 1
+          },
+          "reason": "ブラウザ検証が失敗しました"
         }
       ],
-      "completed": 5
+      "completed": 6
     }
   },
-  "heartbeatAt": "2026-12-21T03:20:16.301Z",
+  "heartbeatAt": "2026-12-21T03:20:56.953Z",
   "publishError": null
 }
