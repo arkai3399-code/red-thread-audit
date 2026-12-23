@@ -3,7 +3,7 @@
   "title": "赤い糸 / 全経路点検",
   "fingerprint": "3d0a3bf76f86c77684fb52d52e24b64ed2a31432b617803d9ecc48c6081a6dfd",
   "toolHash": "b163787541e1ee78d3ba95cf8b20378541aabc2e4426f77b3201b0f683625235",
-  "checkedAt": "2026-12-22T09:54:40.446Z",
+  "checkedAt": "2026-12-23T01:22:03.345Z",
   "workerStatus": "testing",
   "syncMode": "local",
   "source": {
@@ -9646,161 +9646,14 @@
   ],
   "tests": {
     "unit": {
-      "status": "failed",
-      "fingerprint": "3d0a3bf76f86c77684fb52d52e24b64ed2a31432b617803d9ecc48c6081a6dfd",
-      "startedAt": "2026-12-22T09:54:47.781Z",
-      "finishedAt": "2026-12-22T09:54:58.103Z",
-      "total": 2371,
-      "passed": 2366,
-      "failed": 5,
-      "skipped": 0,
-      "failures": [
-        {
-          "name": "every picture the cover names is shipped",
-          "source": {
-            "file": "tests/cover.test.mjs",
-            "line": 9
-          }
-        },
-        {
-          "name": "every picture the search screen names is shipped",
-          "source": {
-            "file": "tests/discover-sample.test.mjs",
-            "line": 10
-          }
-        },
-        {
-          "name": "each of the twenty numbered pictures is shipped and named by the search-card style",
-          "source": {
-            "file": "tests/face-silhouette.test.mjs",
-            "line": 47
-          }
-        },
-        {
-          "name": "every picture the indigo style sheet names is shipped",
-          "source": {
-            "file": "tests/indigo-skin.test.mjs",
-            "line": 19
-          }
-        },
-        {
-          "name": "the likes tabs only choose which list is on show and use the supplied plaques",
-          "source": {
-            "file": "tests/indigo-skin.test.mjs",
-            "line": 50
-          }
-        }
-      ],
-      "reason": null
+      "status": "running",
+      "fingerprint": "3d0a3bf76f86c77684fb52d52e24b64ed2a31432b617803d9ecc48c6081a6dfd"
     },
     "browser": {
-      "status": "running",
+      "status": "not-run",
       "fingerprint": "3d0a3bf76f86c77684fb52d52e24b64ed2a31432b617803d9ecc48c6081a6dfd",
-      "startedAt": "2026-12-22T09:54:58.120Z",
-      "total": 29,
-      "passed": 7,
-      "failed": 12,
-      "failures": [
-        {
-          "name": "tests/browser-chat-layout.cjs",
-          "source": {
-            "file": "tests/browser-chat-layout.cjs",
-            "line": 1
-          },
-          "reason": "ブラウザ検証が失敗しました"
-        },
-        {
-          "name": "tests/browser-cover.cjs",
-          "source": {
-            "file": "tests/browser-cover.cjs",
-            "line": 1
-          },
-          "reason": "ブラウザ検証が失敗しました"
-        },
-        {
-          "name": "tests/browser-discover-sample.cjs",
-          "source": {
-            "file": "tests/browser-discover-sample.cjs",
-            "line": 1
-          },
-          "reason": "ブラウザ検証が失敗しました"
-        },
-        {
-          "name": "tests/browser-endless.cjs",
-          "source": {
-            "file": "tests/browser-endless.cjs",
-            "line": 1
-          },
-          "reason": "実行時間の上限を超えました"
-        },
-        {
-          "name": "tests/browser-face-silhouette.cjs",
-          "source": {
-            "file": "tests/browser-face-silhouette.cjs",
-            "line": 1
-          },
-          "reason": "ブラウザ検証が失敗しました"
-        },
-        {
-          "name": "tests/browser-help.cjs",
-          "source": {
-            "file": "tests/browser-help.cjs",
-            "line": 1
-          },
-          "reason": "実行時間の上限を超えました"
-        },
-        {
-          "name": "tests/browser-identity-submission.cjs",
-          "source": {
-            "file": "tests/browser-identity-submission.cjs",
-            "line": 1
-          },
-          "reason": "実行時間の上限を超えました"
-        },
-        {
-          "name": "tests/browser-layout.cjs",
-          "source": {
-            "file": "tests/browser-layout.cjs",
-            "line": 1
-          },
-          "reason": "ブラウザ検証が失敗しました"
-        },
-        {
-          "name": "tests/browser-message-access.cjs",
-          "source": {
-            "file": "tests/browser-message-access.cjs",
-            "line": 1
-          },
-          "reason": "実行時間の上限を超えました"
-        },
-        {
-          "name": "tests/browser-message-approval.cjs",
-          "source": {
-            "file": "tests/browser-message-approval.cjs",
-            "line": 1
-          },
-          "reason": "実行時間の上限を超えました"
-        },
-        {
-          "name": "tests/browser-message-sections.cjs",
-          "source": {
-            "file": "tests/browser-message-sections.cjs",
-            "line": 1
-          },
-          "reason": "実行時間の上限を超えました"
-        },
-        {
-          "name": "tests/browser-partner-profile.cjs",
-          "source": {
-            "file": "tests/browser-partner-profile.cjs",
-            "line": 1
-          },
-          "reason": "ブラウザ検証が失敗しました"
-        }
-      ],
-      "completed": 19
+      "reason": "この版のブラウザ検証は未実行です"
     }
   },
-  "heartbeatAt": "2026-12-22T10:15:13.758Z",
-  "publishError": null
+  "heartbeatAt": "2026-12-23T01:22:18.088Z"
 }
