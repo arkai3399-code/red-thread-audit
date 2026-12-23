@@ -9646,14 +9646,59 @@
   ],
   "tests": {
     "unit": {
-      "status": "running",
-      "fingerprint": "3d0a3bf76f86c77684fb52d52e24b64ed2a31432b617803d9ecc48c6081a6dfd"
+      "status": "failed",
+      "fingerprint": "3d0a3bf76f86c77684fb52d52e24b64ed2a31432b617803d9ecc48c6081a6dfd",
+      "startedAt": "2026-12-23T01:22:18.323Z",
+      "finishedAt": "2026-12-23T01:22:51.949Z",
+      "total": 2371,
+      "passed": 2366,
+      "failed": 5,
+      "skipped": 0,
+      "failures": [
+        {
+          "name": "every picture the cover names is shipped",
+          "source": {
+            "file": "tests/cover.test.mjs",
+            "line": 9
+          }
+        },
+        {
+          "name": "every picture the search screen names is shipped",
+          "source": {
+            "file": "tests/discover-sample.test.mjs",
+            "line": 10
+          }
+        },
+        {
+          "name": "each of the twenty numbered pictures is shipped and named by the search-card style",
+          "source": {
+            "file": "tests/face-silhouette.test.mjs",
+            "line": 47
+          }
+        },
+        {
+          "name": "every picture the indigo style sheet names is shipped",
+          "source": {
+            "file": "tests/indigo-skin.test.mjs",
+            "line": 19
+          }
+        },
+        {
+          "name": "the likes tabs only choose which list is on show and use the supplied plaques",
+          "source": {
+            "file": "tests/indigo-skin.test.mjs",
+            "line": 50
+          }
+        }
+      ],
+      "reason": null
     },
     "browser": {
-      "status": "not-run",
+      "status": "running",
       "fingerprint": "3d0a3bf76f86c77684fb52d52e24b64ed2a31432b617803d9ecc48c6081a6dfd",
-      "reason": "この版のブラウザ検証は未実行です"
+      "total": 0,
+      "completed": 0
     }
   },
-  "heartbeatAt": "2026-12-23T01:22:18.088Z"
+  "heartbeatAt": "2026-12-23T01:22:51.958Z"
 }
