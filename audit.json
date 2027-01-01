@@ -9699,11 +9699,20 @@
       "startedAt": "2027-01-01T05:52:32.117Z",
       "total": 29,
       "passed": 1,
-      "failed": 0,
-      "failures": [],
-      "completed": 1
+      "failed": 1,
+      "failures": [
+        {
+          "name": "tests/browser-chat-layout.cjs",
+          "source": {
+            "file": "tests/browser-chat-layout.cjs",
+            "line": 1
+          },
+          "reason": "実行時間の上限を超えました"
+        }
+      ],
+      "completed": 2
     }
   },
-  "heartbeatAt": "2027-01-01T05:53:35.598Z",
+  "heartbeatAt": "2027-01-01T05:55:35.610Z",
   "publishError": null
 }
